@@ -1,5 +1,5 @@
 {
- "run_utc": "2026-12-01 07:42",
+ "run_utc": "2026-12-01 07:49",
  "pdfs": {
   "2019-load-report.pdf": {
    "ok": true,
@@ -74,5 +74,107 @@
   "EIA930_SUBREGION_2026_Jan_Jun.csv",
   "EIA930_SUBREGION_2026_Jul_Dec.csv"
  ],
- "eia_last_hour_local": "2026-11-30 00:00:00"
+ "eia_cleaning": {
+  "AE": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "AEP": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "AP": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "ATSI": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "BC": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "CE": {
+   "hours_reported": 69043,
+   "hours_flagged": 2,
+   "share_flagged_pct": 0.003
+  },
+  "DAY": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "DEOK": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "DOM": {
+   "hours_reported": 69043,
+   "hours_flagged": 2,
+   "share_flagged_pct": 0.003
+  },
+  "DPL": {
+   "hours_reported": 69043,
+   "hours_flagged": 1,
+   "share_flagged_pct": 0.001
+  },
+  "DUQ": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "EKPC": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "JC": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "ME": {
+   "hours_reported": 69043,
+   "hours_flagged": 2,
+   "share_flagged_pct": 0.003
+  },
+  "PE": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "PEP": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "PL": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "PN": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "PS": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "RECO": {
+   "hours_reported": 69043,
+   "hours_flagged": 8897,
+   "share_flagged_pct": 12.886
+  }
+ },
+ "eia_last_hour_et": "2026-11-28 23:00:00-05:00"
 }
