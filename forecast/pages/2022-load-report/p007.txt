@@ -1,0 +1,42 @@
+2022 PJM LOAD FORECAST REPORT
+EXECUTIVE SUMMARY
+• This report presents an independent load forecast prepared by PJM staff.
+• The report includes long-term forecasts of peak loads, net energy, load management,
+distributed solar generation, plug-in electric vehicles, and battery storage for each
+PJM zone, region, locational deliverability area (LDA), and the total RTO.
+• New to the report this year are tables for the peak load impact of battery storage
+(Table B-8b) and the net energy impact of plug-in electric vehicles (Table E-4).
+• Since the 2021 Load Report, PJM made significant revisions to the load forecast
+model, to better capture granularity in the sector models and weather response in the
+summer and winter seasons. These enhancements are described in the supplemental
+report which is available with the other published materials.
+• The Non-Weather Sensitive model was estimated with historical data from January
+2011 through August 2021, while the Residential, Commercial, and Industrial sector
+models were estimated with data from 1998 through 2020. Weather scenarios were
+simulated with data from years 1994 through 2020, generating 351 scenarios.
+• The economic forecast used was Moody’s Analytics’ September 2021 release.
+• The 2021 update of Itron’s end-use data provides the basis for appliance saturation
+rates, efficiency, and intensity and is consistent with the Energy Information
+Administration's 2021 Annual Energy Outlook. PJM obtained additional
+information from certain zones on Residential saturation rates based on their own
+load research. Details on zones providing information are presented in the
+supplement.
+• The forecasts of the following zones have been adjusted to account for large,
+unanticipated load changes (see Table B-9 and the supplement for details):
+The forecast of the APS zone has been adjusted to account for accelerating load
+o
+related to natural gas processing plants;
+The forecast of the ATSI zone has been adjusted to account for the growth in
+o
+primary metals facilities;
+The forecast of the COMED zone has been adjusted to account for the
+o
+implementation of a voltage optimization program;
+The forecast of the DOM zone has been adjusted to account for substantial on
+o
+going growth in data center construction.
+‐
+• Summer peak load growth for the PJM RTO is projected to average 0.4% per year
+over the next 10 years, and 0.4% over the next 15 years. The PJM RTO summer
+peak is forecasted to be 154,381 MW in 2032, a 10-year increase of 5,443 MW, and
+1

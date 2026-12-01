@@ -1,0 +1,44 @@
+Weather - Annual Average 1994-2024 RCI Makeup
+5,000
+Avg Summer Daily Temp 74.7
+Residential Commercial
+42% 15%
+4,000 Avg Summer Max Temp 95.7
+Avg Winter Daily Temp 34.6
+3,000 Industrial
+Avg Winter Min Temp 6.7 43%
+Zonal 10/15/20 Year Load Growth LDAs
+2,000
+PJM MID-ATLANTIC
+SUMMER 1.6% 1.7% 1.6%
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045 CENTRAL MID-ATLANTIC
+Delivery Year WESTERN MID-ATLANTIC
+WINTER 1.9% 1.8% 1.8% GPU
+Peak WN peak Forecast 2025 Forecast 2026
+PJM RTO
+Metropolitan Statistical Areas and Weather Stations
+ABE
+PHL
+© 2026 Mapbox © OpenStreetMap
+)WM(
+daoL
+Summer Peak
+5,000
+4,000
+3,000
+2,000
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+METED Metropolitan Edison (METED)
+n
+n
+Winter Peak
+n
+n
+MSA
+Allentown-Bethlehem-Easton, PA-NJ METED - Non-metro
+Gettysburg, PA Reading, PA
+Lebanon, PA York-Hanover, PA
+PJM © 2026 www.pjm.com │ For Public Use 18 │ Page

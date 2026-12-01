@@ -1,0 +1,38 @@
+TTaabbllee BB--1111 ((CCoonnttiinnuueedd))
+PPJJMM CCOONNTTRROOLL AARREEAA -- JJAANNUUAARRYY 22002211
+SSUUMMMMEERR TTOOTTAALL IINNTTEERRNNAALL DDEEMMAANNDD FFOORREECCAASSTT ((MMWW)) FFOORR EEAACCHH NNEERRCC RREEGGIIOONN
+22002211 -- 22003366
+Annual
+Growth Rate
+2032 2033 2034 2035 2036 (15 yr)
+PJM - RELIABILITY FIRST
+TOTAL INTERNAL DEMAND 131,044 131,205 131,323 131,294 131,334 0.2%
+% GROWTH TOTAL 0.1% 0.1% 0.1% -0.0% 0.0%
+CONTRACTUALLY INTERRUPTIBLE 7,940 7,950 7,946 7,950 7,954
+DIRECT CONTROL 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 7,940 7,950 7,946 7,950 7,954
+NET INTERNAL DEMAND 123,104 123,255 123,377 123,344 123,380 0.2%
+% GROWTH NET 0.1% 0.1% 0.1% -0.0% 0.0%
+PJM - SERC
+TOTAL INTERNAL DEMAND 23,001 23,118 23,238 23,326 23,394 0.5%
+% GROWTH TOTAL 0.5% 0.5% 0.5% 0.4% 0.3%
+CONTRACTUALLY INTERRUPTIBLE 1,057 1,063 1,067 1,072 1,077
+DIRECT CONTROL 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 1,057 1,063 1,067 1,072 1,077
+NET INTERNAL DEMAND 21,944 22,055 22,171 22,254 22,317 0.5%
+% GROWTH NET 0.5% 0.5% 0.5% 0.4% 0.3%
+PJM RTO
+TOTAL INTERNAL DEMAND 154,045 154,323 154,561 154,620 154,728 0.2%
+% GROWTH TOTAL 0.2% 0.2% 0.2% 0.0% 0.1%
+CONTRACTUALLY INTERRUPTIBLE 8,997 9,013 9,013 9,022 9,031
+DIRECT CONTROL 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 8,997 9,013 9,013 9,022 9,031
+NET INTERNAL DEMAND 145,048 145,310 145,548 145,598 145,697 0.2%
+% GROWTH NET 0.2% 0.2% 0.2% 0.0% 0.1%
+NNootteess::
+SSEERRCC iinncclluuddeess EEKKPPCC aanndd DDOOMM zzoonneess aanndd RReelliiaabbiilliittyy FFiirrsstt iinncclluuddeess aallll ootthheerr zzoonneess..
+TToottaall IInntteerrnnaall DDeemmaanndd == pprroojjeecctteedd PPJJMM sseeaassoonnaall ppeeaakk llooaadd aatt nnoorrmmaall ppeeaakk wweeaatthheerr ccoonnddiittiioonnss iinn tthhee aabbsseennccee ooff aannyy llooaadd rreedduuccttiioonnss dduuee ttoo llooaadd mmaannaaggeemmeenntt,, vvoollttaaggee rreedduuccttiioonnss oorr vvoolluunnttaarryy ccuurrttaaiillmmeennttss..
+CCoonnttrraaccttuuaallllyy IInntteerrrruuppttiibbllee == FFiirrmm SSeerrvviiccee LLeevveell ++ GGuuaarraanntteeeedd LLooaadd DDrroopp
+TThhee aabboovvee ffoorreeccaassttss iinnccoorrppoorraattee aallll llooaadd iinn tthhee PPJJMM CCoonnttrrooll AArreeaa,, iinncclluuddiinngg mmeemmbbeerrss aanndd nnoonn--mmeemmbbeerrss
+AAllll aavveerraaggee ggrroowwtthh rraatteess aarree ccaallccuullaatteedd ffrroomm tthhee ffiirrsstt yyeeaarr ooff tthhee ffoorreeccaasstt ((22002211))..
+59

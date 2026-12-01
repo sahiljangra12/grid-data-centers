@@ -1,0 +1,42 @@
+Weather - Annual Average 1994-2024 RCI Makeup
+5,000
+Avg Summer Daily Temp 75.5
+Residential
+48% Commercial
+Avg Summer Max Temp 95.0 37%
+4,000
+Avg Winter Daily Temp 37.3
+Industrial
+3,000 Avg Winter Min Temp 9.7 15%
+Zonal 10/15/20 Year Load Growth LDAs
+2,000 PJM MID-ATLANTIC
+SUMMER 0.0% 0.3% 0.4%
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045 EASTERN MID-ATLANTIC
+Delivery Year PJM RTO
+WINTER 0.1% 0.2% 0.3%
+Peak WN peak Forecast 2025 Forecast 2026
+Metropolitan Statistical Areas and Weather Stations
+ILG
+WAL
+© 2026 Mapbox © OpenStreetMap
+)WM(
+daoL
+Summer Peak
+5,000
+4,000
+3,000
+2,000
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+DPL Delmarva Power & Light (DPL)
+n
+n
+Winter Peak
+n
+n
+MSA
+Dover, DE Salisbury, MD
+DPL - Non-Metro Wilmington, DE-MD-NJ
+PJM © 2026 www.pjm.com │ For Public Use 16 │ Page

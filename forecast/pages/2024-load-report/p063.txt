@@ -1,0 +1,36 @@
+Table B-9
+ADJUSTMENTS ABOVE EMBEDDED TO SUMMER PEAK LOAD (MW) FOR
+EACH PJM ZONE AND RTO
+2024 - 2039
+2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036 2037 2038 2039
+AE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+BGE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+DPL 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+JCPL 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+METED 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PECO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PENLC 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+PEPCO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PL 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+PS 16 49 83 142 197 252 295 298 312 329 347 364 383 401 420 439
+RECO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+UGI 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+AEP 767 1,738 2,419 2,871 3,218 3,432 3,544 3,638 3,626 3,627 3,634 3,621 3,641 3,647 3,638 3,624
+APS 73 213 566 803 803 803 803 803 803 803 803 803 803 803 803 803
+ATSI 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+COMED 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+DAYTON 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+DEOK 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+DLCO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+EKPC -5 -5 -5 -5 -5 -5 -5 -5 -5 -5 -5 -5 -5 -5 -5 -5
+OVEC 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+DOM 1,801 2,666 4,482 6,241 8,417 10,263 11,831 13,118 14,319 15,491 16,605 17,610 18,521 19,514 20,533 21,563
+PJM RTO 2,664 4,673 7,557 10,064 12,643 14,757 16,480 17,864 19,067 20,258 21,397 22,406 23,355 24,372 25,403 26,436
+Notes:
+Adjustment values presented here are reflected in summer peak forecasts.
+Adjustments due to NRBTMG (Non-Retail Behind the Meter Generation) transitioning to DR are in AEP, ATSI, DAYTON, DEOK, PL, and PENLC.
+Adjustments due to data center load growth are in AEP, APS, DOM, and PS.
+Adjustments due to planned chip processing plant in AEP.
+Adjustments due to Port Electrification are in PS.
+57
+An adjustment due to peak shaving program is in EKPC.

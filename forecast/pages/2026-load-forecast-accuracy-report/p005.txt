@@ -1,0 +1,22 @@
+Load Forecast Accuracy Report – May 2026
+Overview
+This document presents an accuracy report prepared by PJM staff of the large load adjustments included in the PJM Long-Term Load Forecast to
+evaluate how the forecasted large load values compare to available operational data.
+Load Distribution Comparison Dashboard
+Two pie graphs compare the actual historical peak values observed in summer 2025 according to the large load adjustment historical data
+provided to PJM by EDCs/LSEs to the summer peaks from the PJM 2025 Long-Term Load Forecast large load adjustments.
+Distribution of Large Load Adjustments at July Peak Dashboard
+• The stacked bar graph shows the breakdown of load adjustments among PJM zones observed in summer 2025, as well as a
+select number of forecast years according to the PJM 2026 Long-Term Load Forecast.
+• The 2025 bar is shown shaded in a different color to signify that it is based on historical observed data, where the other bars
+represent forecast data.
+Monthly Data Center Load Peak & Annual Summer Large Load Adjustments by Zone/EDC/LSE Dashboards
+• These dashboards show two graphs per zone/EDC/LSE:
+− Monthly Data Center Load Peak (top): monthly peak value from the 2024 and 2025 Long-Term Load Forecasts prepared by
+PJM. The data in this graph is filtered to show data centers only. Historical data is shown if provided to PJM by the EDC/LSE.
+− Annual Summer Large Load Adjustment (bottom): shows the summer peak for all applicable PJM Long-Term Load
+Forecasts from 2022 through 2026. Historical data is shown if provided to PJM by the EDC/LSE.
+Note: Data is available on the Load Forecast Development web page on the PJM website.
+• The actual peak represents the true peak value for a given month or year, and the average daily peak by month represents the
+average of all of the daily peak values observed in a given month.
+PJM © 2026 www.pjm.com | For Public Use 3 | Page

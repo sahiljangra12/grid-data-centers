@@ -1,0 +1,46 @@
+TTaabbllee BB--66
+MMOONNTTHHLLYY PPEEAAKK FFOORREECCAASSTT ((MMWW)) FFOORR
+FFEE--EEAASSTT AANNDD PPLLGGRRPP
+FE_EAST PLGRP
+Jan 2019 9,136 7,431
+Feb 2019 8,968 7,097
+Mar 2019 7,767 6,414
+Apr 2019 7,214 5,713
+May 2019 8,723 6,040
+Jun 2019 10,724 6,831
+Jul 2019 11,517 7,286
+Aug 2019 10,844 6,909
+Sep 2019 9,431 6,383
+Oct 2019 7,479 5,671
+Nov 2019 7,710 6,099
+Dec 2019 8,966 6,979
+FE_EAST PLGRP
+Jan 2020 9,092 7,419
+Feb 2020 8,877 7,070
+Mar 2020 7,712 6,391
+Apr 2020 7,125 5,686
+May 2020 8,503 5,904
+Jun 2020 10,685 6,840
+Jul 2020 11,438 7,272
+Aug 2020 10,801 6,885
+Sep 2020 9,448 6,352
+Oct 2020 7,357 5,592
+Nov 2020 7,647 6,055
+Dec 2020 8,975 7,014
+FE_EAST PLGRP
+Jan 2021 9,060 7,397
+Feb 2021 8,840 7,097
+Mar 2021 7,683 6,392
+Apr 2021 7,098 5,643
+May 2021 8,485 5,826
+Jun 2021 10,678 6,855
+Jul 2021 11,430 7,295
+Aug 2021 10,809 6,917
+Sep 2021 9,421 6,356
+Oct 2021 7,344 5,578
+Nov 2021 7,666 6,107
+Dec 2021 9,026 7,008
+NNootteess::
+AAllll ffoorreeccaasstt vvaalluueess rreepprreesseenntt uunnrreessttrriicctteedd ppeeaakkss,, aafftteerr rreedduuccttiioonnss ffoorr ddiissttrriibbuutteedd ssoollaarr ggeenneerraattiioonn aanndd pprriioorr ttoo rreedduuccttiioonnss ffoorr llooaadd mmaannaaggeemmeenntt..
+FFEE__EEAASSTT ccoonnttaaiinnss JJCCPPLL,, MMEETTEEDD aanndd PPEENNLLCC zzoonneess.. PPLLGGRRPP ccoonnttaaiinnss PPLL aanndd UUGGII zzoonneess..
+57

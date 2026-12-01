@@ -1,0 +1,63 @@
+Dominion (DOM)
+29,000
+28,000
+27,000
+26,000
+25,000
+24,000
+23,000
+22,000
+21,000
+20,000
+19,000
+18,000
+17,000
+16,000
+15,000
+14,000
+1996 2001 2006 2011 2016 2021 2026 2031 2036
+Virginia Commonwealth Economics
+)WM(
+daoL
+Summer Peak
+29,000
+28,000
+27,000
+26,000
+25,000
+24,000
+23,000
+22,000
+21,000
+20,000
+19,000
+18,000
+17,000
+16,000
+15,000
+14,000
+13,000
+12,000
+1996 2001 2006 2011 2016 2021 2026 2031 2036
+)WM(
+daoL
+Weather - Annual Average 1994-2020 RCI Makeup
+Cooling Degree Days 1,403
+Heating Degree Days 2,749
+Temperature-Humidity Index 84.7
+40%
+Wind-Adjusted Temperature 20.5 Residential 48%
+Commercial
+Zonal 10/15 Year Load Growth
+SUMMER 2.2% 2.0% 12%
+Industrial
+WINTER 2.6% 2.2%
+LDAs
+PJM RTO
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+IAD
+RIC
+ORF
+© 2021 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2021 Forecast 2022
+28

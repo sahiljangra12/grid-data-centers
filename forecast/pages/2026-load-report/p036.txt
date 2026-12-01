@@ -1,0 +1,46 @@
+Weather - Annual Average 1994-2024 RCI Makeup
+60,000
+Avg Summer Daily Temp 77.0 Residential
+34%
+50,000
+Avg Summer Max Temp 96.9
+Commercial
+40,000 56%
+Avg Winter Daily Temp 40.6
+30,000 Industrial
+Avg Winter Min Temp 12.6 10%
+20,000
+Zonal 10/15/20 Year Load Growth LDAs
+10,000 PJM RTO
+SUMMER 5.4% 4.9% 4.1%
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+WINTER 5.1% 4.7% 3.9%
+Peak WN peak Forecast 2025 Forecast 2026
+Metropolitan Statistical Areas and Weather Stations
+IAD
+RIC
+ORF
+© 2026 Mapbox © OpenStreetMap
+)WM(
+daoL
+Summer Peak
+60,000
+50,000
+40,000
+30,000
+20,000
+10,000
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+DOM Dominion (DOM)
+n
+n
+Winter Peak
+n
+n
+MSA
+Virginia Commonwealth Economics
+PJM © 2026 www.pjm.com │ For Public Use 34 │ Page

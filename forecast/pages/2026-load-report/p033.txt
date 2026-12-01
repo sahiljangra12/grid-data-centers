@@ -1,0 +1,43 @@
+Weather - Annual Average 1994-2024 RCI Makeup
+7,000
+Avg Summer Daily Temp 74.4
+Residential
+38%
+Commercial
+Avg Summer Max Temp 94.1 38%
+6,000
+Avg Winter Daily Temp 34.2
+Industrial
+5,000 Avg Winter Min Temp -1.1 24%
+Zonal 10/15/20 Year Load Growth LDAs
+4,000 PJM WESTERN
+SUMMER 0.6% 0.8% 0.9%
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045 PJM RTO
+Delivery Year
+WINTER 0.6% 0.8% 0.9%
+Peak WN peak Forecast 2025 Forecast 2026
+Metropolitan Statistical Areas and Weather Stations
+CVG
+© 2026 Mapbox © OpenStreetMap
+)WM(
+daoL
+Summer Peak
+6,000
+5,500
+5,000
+4,500
+4,000
+3,500
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+DEOK Duke Energy Ohio & Kentucky (DEOK)
+n
+n
+Winter Peak
+n
+n
+MSA
+Cincinnati, OH-KY-IN DEOK - Non-Metro
+PJM © 2026 www.pjm.com │ For Public Use 31 │ Page

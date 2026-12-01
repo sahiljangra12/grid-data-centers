@@ -1,0 +1,50 @@
+30,000
+27,500
+25,000
+22,500
+20,000
+18,000
+16,500
+15,000
+19952000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+MSA
+Chicago-Naperville-Arlington Heights, IL Kankakee, IL
+Chicago-Naperville-Elgin, IL-IN-WI Lake County-Kenosha County, IL-WI
+COMED - Non-Metro Rockford, IL
+)WM(
+daoL
+Summer Peak Weather - Annual Average 1993-2023 RCI Makeup
+Avg Summer Daily Temp 73.0
+Avg Summer Max Temp 95.5
+33%
+36% Avg Winter Daily Temp 27.8 Residential
+Commercial
+Avg Winter Min Temp -7.1
+Zonal 10/15/20 Year Load Growth
+SUMMER 1.6% 1.2% 0.9% 31%
+Industrial
+WINTER 2.9% 2.2% 1.8%
+LDAs
+PJM RTOPJM WESTERN
+Metropolitan Statistical Areas and Weather Stations
+21,000
+20,000
+19,000
+18,000
+ORD 17,000
+16,000
+15,000
+14,000
+13,000
+12,000
+11,000
+10,000
+19952000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year © 2025 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2024 Forecast 2025
+)WM(
+daoL
+Commonwealth Edison (COMED)
+Winter Peak
+PJM © 2025 www.pjm.com | For Public Use 29 | Page

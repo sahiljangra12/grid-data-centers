@@ -1,0 +1,31 @@
+PS
+400
+300
+200
+100
+0
+Feb 2024 May 2024 Aug 2024 Nov 2024 Feb 2025May 2025 Aug 2025 Nov 2025 Feb 2026May 2026 Aug 2026 Nov 2026
+)WM(
+daoL
+retneC
+ataD
+Monthly Data Center Load Peak
+2,500
+2,000
+1,500
+1,000
+500
+2019 2020 2021 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035
+)WM(
+tnemtsujdA
+daoL
+egraL
+Public Service Electric & Gas (PS)
+Annual Summer Large Load Adjustment
+In 2024, PJM did not have the hourly historical data for data
+centers to remove from history. Therefore only the forecasted
+additional data center values were shown in the report. In the
+graphs no monthly breakdown is shown for 2024 and an estimate
+of existing data center load is included in the annual graph.
+/ Average Daily Peak by Month n Actual Monthly Peak (top); Actual July Peak (bottom)Load Forecast: / 2023 / 2024 / 2025 / 2026
+PJM © 2026 www.pjm.com | For Public Use 30 | Page

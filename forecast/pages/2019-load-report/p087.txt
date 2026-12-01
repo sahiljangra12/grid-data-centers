@@ -1,0 +1,35 @@
+TTaabbllee EE--11 ((CCoonnttiinnuueedd))
+AANNNNUUAALL NNEETT EENNEERRGGYY ((GGWWhh)) AANNDD GGRROOWWTTHH RRAATTEESS FFOORR
+EEAACCHH PPJJMM WWEESSTTEERRNN AANNDD PPJJMM SSOOUUTTHHEERRNN ZZOONNEE,, GGEEOOGGRRAAPPHHIICC RREEGGIIOONN AANNDD RRTTOO
+22001199 -- 22002299
+Annual
+Growth Rate
+2030 2031 2032 2033 2034 (15 yr)
+AEP 140,861 141,596 142,798 143,317 144,178 0.5%
+0.3% 0.5% 0.8% 0.4% 0.6%
+APS 54,531 54,761 55,238 55,412 55,715 0.7%
+0.4% 0.4% 0.9% 0.3% 0.5%
+ATSI 70,470 70,663 71,068 71,068 71,197 0.2%
+0.0% 0.3% 0.6% 0.0% 0.2%
+COMED 105,112 105,447 106,174 106,374 106,736 0.4%
+0.1% 0.3% 0.7% 0.2% 0.3%
+DAYTON 18,388 18,452 18,583 18,616 18,681 0.4%
+0.0% 0.3% 0.7% 0.2% 0.3%
+DEOK 29,132 29,259 29,474 29,560 29,707 0.5%
+0.3% 0.4% 0.7% 0.3% 0.5%
+DLCO 14,685 14,694 14,756 14,737 14,748 0.1%
+-0.1% 0.1% 0.4% -0.1% 0.1%
+EKPC 11,418 11,455 11,522 11,533 11,574 0.3%
+0.2% 0.3% 0.6% 0.1% 0.4%
+OVEC 570 570 570 570 570 0.0%
+0.0% 0.0% 0.0% 0.0% 0.0%
+PJM WESTERN 445,167 446,897 450,183 451,187 453,106 0.4%
+0.2% 0.4% 0.7% 0.2% 0.4%
+DOM 109,267 109,999 111,072 111,491 112,341 0.9%
+0.5% 0.7% 1.0% 0.4% 0.8%
+PJM RTO 837,863 840,832 846,579 847,956 851,403 0.4%
+0.2% 0.4% 0.7% 0.2% 0.4%
+NNootteess::
+AAllll ffoorreeccaasstt vvaalluueess rreepprreesseenntt mmeetteerreedd eenneerrggyy,, aafftteerr rreedduuccttiioonnss ffoorr ddiissttrriibbuutteedd ssoollaarr ggeenneerraattiioonn..
+AAllll aavveerraaggee ggrroowwtthh rraatteess aarree ccaallccuullaatteedd ffrroomm tthhee ffiirrsstt yyeeaarr ooff tthhee ffoorreeccaasstt ((22001199))..
+82

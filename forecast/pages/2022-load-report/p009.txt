@@ -1,0 +1,34 @@
+PJM RTO
+Summer Peak Weather - Annual Average 1994-2020 RCI Makeup
+170,000 Cooling Degree Days 1,075
+Heating Degree Days 3,851
+160,000 Temperature-Humidity Index 82.7 37% 37%
+Wind-Adjusted Temperature 11.7 Residential Commercial
+Zonal 10/15 Year Load Growth
+150,000
+SUMMER 0.4% 0.4%
+26%
+WINTER 0.7% 0.6% Industrial
+140,000
+130,000
+1996 2001 2006 2011 2016 2021 2026 2031 2036
+Winter Peak LDAs
+150,000
+PJM Mid-Atlantic Central MAAC
+Eastern MAAC
+Western MAAC
+140,000
+Southern MAAC
+PJM West
+130,000
+Zones
+120,000 AE DAYTON JCPL PEPCO
+AEP DEOK METED PL
+APS DLCO OVEC PS
+110,000
+ATSI DOM PECO RECO
+BGE DPL PENLC UGI
+100,000 COMED EKPC
+1996 2001 2006 2011 2016 2021 2026 2031 2036
+Peak WN peak Forecast 2021 Forecast 2022
+3

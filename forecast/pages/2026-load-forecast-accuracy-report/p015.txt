@@ -1,0 +1,28 @@
+ATSI
+200
+150
+100
+50
+0
+Feb 2025 Apr 2025 Jun 2025 Aug 2025 Oct 2025 Dec 2025 Feb 2026Apr 2026 Jun 2026 Aug 2026 Oct 2026 Dec 2026
+)WM(
+daoL
+retneC
+ataD
+Monthly Data Center Load Peak
+2,500
+2,000
+1,500
+1,000
+500
+0
+2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036
+)WM(
+tnemtsujdA
+daoL
+egraL
+American Transmission Systems, Inc. (ATSI)
+Annual Summer Large Load Adjustment
+This zone does not have historical large load data.
+/ Average Daily Peak by Month n Actual Monthly Peak (top); Actual July Peak (bottom)Load Forecast: / 2023 / 2024 / 2025 / 2026
+PJM © 2026 www.pjm.com | For Public Use 13 | Page

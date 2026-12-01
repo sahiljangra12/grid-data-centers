@@ -1,0 +1,45 @@
+Weather - Annual Average 1994-2024 RCI Makeup
+9,000
+Avg Summer Daily Temp 75.7
+8,000 Residential
+Avg Summer Max Temp 97.9 49% Commercial
+42%
+7,000
+Avg Winter Daily Temp 36.2
+6,000 Industrial
+Avg Winter Min Temp 7.7 9%
+5,000
+Zonal 10/15/20 Year Load Growth LDAs
+4,000 PJM MID-ATLANTIC
+SUMMER 1.0% 1.4% 1.4%
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045 EASTERN MID-ATLANTIC
+Delivery Year GPU
+WINTER 2.1% 2.2% 2.2% PJM RTO
+Peak WN peak Forecast 2025 Forecast 2026
+Metropolitan Statistical Areas and Weather Stations
+EWR
+© 2026 Mapbox © OpenStreetMap ACY
+)WM(
+daoL
+Summer Peak
+8,000
+7,000
+6,000
+5,000
+4,000
+3,000
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+JCPL Jersey Central Power & Light (JCPL)
+n
+n
+Winter Peak
+n
+n
+MSA
+Camden, NJ Newark, NJ
+JCPL - Non-Metro Trenton, NJ
+Lakewood-New Brunswick, NJ
+PJM © 2026 www.pjm.com │ For Public Use 17 │ Page

@@ -1,0 +1,59 @@
+41,000
+39,000
+37,000
+35,000
+33,000
+31,000
+29,000
+27,000
+25,000
+23,000
+21,000
+19,000
+19952000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Year of Delivery Year
+)WM(
+daoL
+Winter Peak
+9991 1002 3002 5002 7002 9002 1102 3102 5102 7102 9102 1202 3202 5202 7202 9202 1302 3302 5302 7302 9302 1402 3402 5402
+42,000
+40,000
+38,000
+36,000
+34,000
+32,000
+30,000
+28,000
+26,000
+24,000
+22,000
+20,000
+)WM(
+daoL
+American Electric Power (AEP)
+Summer Peak Weather - Annual Average 1993-2023 RCI Makeup
+Avg Summer Daily Temp 73.2
+Avg Summer Max Temp 92.3 28%
+35%
+Avg Winter Daily Temp 33.4 Residential Commercial
+Avg Winter Min Temp 2.9
+Zonal 10/15/20 Year Load Growth
+SUMMER 5.5% 3.7% 2.9% 37%
+Industrial
+WINTER 5.9% 4.0% 3.1%
+LDAs
+PJM RTOPJM WESTERN
+Metropolitan Statistical Areas and Weather Stations
+FWA CAK
+CMH
+CRW
+ROA
+© 2025 Mapbox © OpenStreetMap
+Peak MSA
+WN peak AEP - Non-Metro Elkhart-Goshen, IN Niles-Benton Harbor, MI
+Forecast 2024 Beckley, WV Fort Wayne, IN Roanoke, VA
+Forecast 2025 Blacksburg-Christiansburg-Radford, VA Huntington-Ashland, WV-KY-OH South Bend-Mishawaka, IN-MI
+Canton-Massillon, OH Kingsport-Bristol-Bristol, TN-VA Weirton-Steubenville, WV-OH
+Charleston, WV Lynchburg, VA
+Columbus, OH Muncie, IN
+PJM © 2025 www.pjm.com | For Public Use 26 | Page

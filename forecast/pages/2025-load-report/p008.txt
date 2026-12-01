@@ -1,0 +1,25 @@
+Long-Term Load Forecast Report – January 2025
+Summer & Winter Summary
+Summer peak load growth for the PJM RTO
+• Projected to average 3.1% per year over the next 10-year period and 2.0% over the next 20 years.
+• Summer peak is forecasted to be 209,923 MW in 2035, a 10-year increase of 55,779 MW, and reaches 228,544 MW in 2045, a 20-year increase of
+74,400 MW.
+• Annualized 10-year growth rates for individual zones range from 0.1% to 6.3%; median of 0.7%.
+Winter Peak Load Growth – PJM RTO
+• Projected to average 3.8% per year over the next 10-year period, and 2.4% over the next 20 years.
+• The PJM RTO winter peak load in 2034/35 is forecasted to be 198,175 MW, a 10-year increase of 62,048 MW, and reaches 218,760 MW in 2044/45,
+a 20-year increase of 82,633 MW.
+• Annualized 10-year growth rates for individual zones range from 0.1% to 6.0%; median of 1.6%.
+Net Energy Load Growth – PJM RTO
+• Projected to average 4.8% per year over the next 10-year period, and 2.9% over the next 20-years. NOTE:
+Unless noted otherwise, all peak and energy values are
+• Total PJM RTO energy is forecasted to be 1,328,045 GWh in 2035, a 10-year increase of 495,264
+non-coincident, unrestricted peaks, which represent the
+GWh, and reaches 1,482,068 GWh in 2045, a 20-year increase of 649,287 GWh.
+peak load or net energy after reductions for distributed
+• Annualized 10- year growth rates for individual zones range from 0.2% to 8.4%; median of 1.6%. solar generation and battery storage (in summer peak),
+additions for plug-in electric vehicles, and prior to
+reductions for load management impacts.
+All compound growth rates are calculated from the first
+year of the forecast.
+PJM © 2025 www.pjm.com | For Public Use 6 | Page

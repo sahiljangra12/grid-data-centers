@@ -1,0 +1,38 @@
+TTaabbllee BB--1111
+PPJJMM CCOONNTTRROOLL AARREEAA -- JJAANNUUAARRYY 22002200
+SSUUMMMMEERR TTOOTTAALL IINNTTEERRNNAALL DDEEMMAANNDD FFOORREECCAASSTT ((MMWW)) FFOORR EEAACCHH NNEERRCC RREEGGIIOONN
+22002200 -- 22003355
+Annual
+Growth Rate
+2020 2021 2022 2023 2024 2025 2026 2027 2028 2029 2030 (10 yr)
+PJM - RELIABILITY FIRST
+TOTAL INTERNAL DEMAND 126,993 128,171 129,219 129,694 129,930 130,578 131,499 132,214 132,579 132,939 133,316 0.5%
+% GROWTH TOTAL 0.9% 0.8% 0.4% 0.2% 0.5% 0.7% 0.5% 0.3% 0.3% 0.3%
+CONTRACTUALLY INTERRUPTIBLE 8,010 8,022 8,085 8,102 8,143 8,179 8,207 8,243 8,272 8,308 8,334
+DIRECT CONTROL 0 0 0 0 0 0 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 8,010 8,022 8,085 8,102 8,143 8,179 8,207 8,243 8,272 8,308 8,334
+NET INTERNAL DEMAND 118,983 120,149 121,134 121,592 121,787 122,399 123,292 123,971 124,307 124,631 124,982 0.5%
+% GROWTH NET 1.0% 0.8% 0.4% 0.2% 0.5% 0.7% 0.6% 0.3% 0.3% 0.3%
+PJM - SERC
+TOTAL INTERNAL DEMAND 21,099 21,445 21,832 22,204 22,513 22,737 23,000 23,227 23,435 23,617 23,816 1.2%
+% GROWTH TOTAL 1.6% 1.8% 1.7% 1.4% 1.0% 1.2% 1.0% 0.9% 0.8% 0.8%
+CONTRACTUALLY INTERRUPTIBLE 919 933 951 965 982 993 1,002 1,011 1,021 1,030 1,041
+DIRECT CONTROL 0 0 0 0 0 0 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 919 933 951 965 982 993 1,002 1,011 1,021 1,030 1,041
+NET INTERNAL DEMAND 20,180 20,512 20,881 21,239 21,531 21,744 21,998 22,216 22,414 22,587 22,775 1.2%
+% GROWTH NET 1.6% 1.8% 1.7% 1.4% 1.0% 1.2% 1.0% 0.9% 0.8% 0.8%
+PJM RTO
+TOTAL INTERNAL DEMAND 148,092 149,616 151,051 151,898 152,443 153,315 154,499 155,441 156,014 156,556 157,132 0.6%
+% GROWTH TOTAL 1.0% 1.0% 0.6% 0.4% 0.6% 0.8% 0.6% 0.4% 0.3% 0.4%
+CONTRACTUALLY INTERRUPTIBLE 8,929 8,955 9,036 9,067 9,125 9,172 9,209 9,254 9,293 9,338 9,375
+DIRECT CONTROL 0 0 0 0 0 0 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 8,929 8,955 9,036 9,067 9,125 9,172 9,209 9,254 9,293 9,338 9,375
+NET INTERNAL DEMAND 139,163 140,661 142,015 142,831 143,318 144,143 145,290 146,187 146,721 147,218 147,757 0.6%
+% GROWTH NET 1.1% 1.0% 0.6% 0.3% 0.6% 0.8% 0.6% 0.4% 0.3% 0.4%
+NNootteess::
+SSEERRCC iinncclluuddeess EEKKPPCC aanndd DDOOMM zzoonneess aanndd RReelliiaabbiilliittyy FFiirrsstt iinncclluuddeess aallll ootthheerr zzoonneess..
+TToottaall IInntteerrnnaall DDeemmaanndd == pprroojjeecctteedd PPJJMM sseeaassoonnaall ppeeaakk llooaadd aatt nnoorrmmaall ppeeaakk wweeaatthheerr ccoonnddiittiioonnss iinn tthhee aabbsseennccee ooff aannyy llooaadd rreedduuccttiioonnss dduuee ttoo llooaadd mmaannaaggeemmeenntt,, vvoollttaaggee rreedduuccttiioonnss oorr vvoolluunnttaarryy ccuurrttaaiillmmeennttss..
+CCoonnttrraaccttuuaallllyy IInntteerrrruuppttiibbllee == FFiirrmm SSeerrvviiccee LLeevveell ++ GGuuaarraanntteeeedd LLooaadd DDrroopp
+TThhee aabboovvee ffoorreeccaassttss iinnccoorrppoorraattee aallll llooaadd iinn tthhee PPJJMM CCoonnttrrooll AArreeaa,, iinncclluuddiinngg mmeemmbbeerrss aanndd nnoonn--mmeemmbbeerrss
+AAllll aavveerraaggee ggrroowwtthh rraatteess aarree ccaallccuullaatteedd ffrroomm tthhee ffiirrsstt yyeeaarr ooff tthhee ffoorreeccaasstt ((22002200))..
+60

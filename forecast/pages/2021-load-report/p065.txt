@@ -1,0 +1,38 @@
+TTaabbllee BB--1122
+PPJJMM CCOONNTTRROOLL AARREEAA -- JJAANNUUAARRYY 22002211
+WWIINNTTEERR TTOOTTAALL IINNTTEERRNNAALL DDEEMMAANNDD FFOORREECCAASSTT ((MMWW)) FFOORR EEAACCHH NNEERRCC RREEGGIIOONN
+22002200//2211 -- 22003300//3311
+Annual
+Growth Rate
+20/21 21/22 22/23 23/24 24/25 25/26 26/27 27/28 28/29 29/30 30/31 (10 yr)
+PJM - RELIABILITY FIRST
+TOTAL INTERNAL DEMAND 66,817 67,034 66,716 66,766 66,615 66,550 66,585 66,427 65,951 66,031 65,369 ( 0.2%)
+% GROWTH TOTAL 0.3% -0.5% 0.1% -0.2% -0.1% 0.1% -0.2% -0.7% 0.1% -1.0%
+CONTRACTUALLY INTERRUPTIBLE 6,963 6,990 7,014 7,030 7,044 7,062 7,067 7,084 7,097 7,110 7,120
+DIRECT CONTROL 0 0 0 0 0 0 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 6,963 6,990 7,014 7,030 7,044 7,062 7,067 7,084 7,097 7,110 7,120
+NET INTERNAL DEMAND 59,854 60,044 59,702 59,736 59,571 59,488 59,518 59,343 58,854 58,921 58,249 ( 0.3%)
+% GROWTH NET 0.3% -0.6% 0.1% -0.3% -0.1% 0.1% -0.3% -0.8% 0.1% -1.1%
+PJM - SERC
+TOTAL INTERNAL DEMAND 65,210 65,598 66,069 66,761 67,273 67,673 68,214 68,736 69,157 69,798 70,199 0.7%
+% GROWTH TOTAL 0.6% 0.7% 1.0% 0.8% 0.6% 0.8% 0.8% 0.6% 0.9% 0.6%
+CONTRACTUALLY INTERRUPTIBLE 993 998 1,010 1,020 1,030 1,033 1,037 1,040 1,043 1,047 1,050
+DIRECT CONTROL 0 0 0 0 0 0 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 993 998 1,010 1,020 1,030 1,033 1,037 1,040 1,043 1,047 1,050
+NET INTERNAL DEMAND 64,217 64,600 65,059 65,741 66,243 66,640 67,177 67,696 68,114 68,751 69,149 0.7%
+% GROWTH NET 0.6% 0.7% 1.0% 0.8% 0.6% 0.8% 0.8% 0.6% 0.9% 0.6%
+PJM RTO
+TOTAL INTERNAL DEMAND 132,027 132,632 132,785 133,527 133,888 134,223 134,799 135,163 135,108 135,829 135,568 0.3%
+% GROWTH TOTAL 0.5% 0.1% 0.6% 0.3% 0.3% 0.4% 0.3% -0.0% 0.5% -0.2%
+CONTRACTUALLY INTERRUPTIBLE 7,956 7,988 8,024 8,050 8,074 8,095 8,104 8,124 8,140 8,157 8,170
+DIRECT CONTROL 0 0 0 0 0 0 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 7,956 7,988 8,024 8,050 8,074 8,095 8,104 8,124 8,140 8,157 8,170
+NET INTERNAL DEMAND 124,071 124,644 124,761 125,477 125,814 126,128 126,695 127,039 126,968 127,672 127,398 0.3%
+% GROWTH NET 0.5% 0.1% 0.6% 0.3% 0.2% 0.4% 0.3% -0.1% 0.6% -0.2%
+NNootteess::
+SSEERRCC iinncclluuddeess EEKKPPCC aanndd DDOOMM zzoonneess aanndd RReelliiaabbiilliittyy FFiirrsstt iinncclluuddeess aallll ootthheerr zzoonneess..
+TToottaall IInntteerrnnaall DDeemmaanndd == pprroojjeecctteedd PPJJMM sseeaassoonnaall ppeeaakk llooaadd aatt nnoorrmmaall ppeeaakk wweeaatthheerr ccoonnddiittiioonnss iinn tthhee aabbsseennccee ooff aannyy llooaadd rreedduuccttiioonnss dduuee ttoo llooaadd mmaannaaggeemmeenntt,, vvoollttaaggee rreedduuccttiioonnss oorr vvoolluunnttaarryy ccuurrttaaiillmmeennttss..
+CCoonnttrraaccttuuaallllyy IInntteerrrruuppttiibbllee == FFiirrmm SSeerrvviiccee LLeevveell ++ GGuuaarraanntteeeedd LLooaadd DDrroopp
+TThhee aabboovvee ffoorreeccaassttss iinnccoorrppoorraattee aallll llooaadd iinn tthhee PPJJMM CCoonnttrrooll AArreeaa,, iinncclluuddiinngg mmeemmbbeerrss aanndd nnoonn--mmeemmbbeerrss
+AAllll aavveerraaggee ggrroowwtthh rraatteess aarree ccaallccuullaatteedd ffrroomm tthhee ffiirrsstt yyeeaarr ooff tthhee ffoorreeccaasstt ((22002211))..
+60

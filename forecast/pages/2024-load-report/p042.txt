@@ -1,0 +1,39 @@
+Table B-1 (continued)
+SUMMER PEAK LOAD (MW) AND GROWTH RATES FOR
+EACH PJM WESTERN AND PJM SOUTHERN ZONE, GEOGRAPHIC REGION AND RTO
+2035 - 2039
+Annual
+Growth Rate
+2035 2036 2037 2038 2039 (15 yr)
+AEP 26,564 26,756 26,944 27,122 27,331 1.2%
+0.6% 0.7% 0.7% 0.7% 0.8%
+APS 9,803 9,865 9,906 9,947 10,005 0.8%
+0.5% 0.6% 0.4% 0.4% 0.6%
+ATSI 12,684 12,763 12,857 12,942 13,043 0.3%
+0.6% 0.6% 0.7% 0.7% 0.8%
+COMED 20,494 20,679 20,864 21,005 21,188 0.2%
+0.4% 0.9% 0.9% 0.7% 0.9%
+DAYTON 3,400 3,423 3,450 3,473 3,498 0.4%
+0.4% 0.7% 0.8% 0.7% 0.7%
+DEOK 5,496 5,540 5,585 5,625 5,670 0.4%
+0.6% 0.8% 0.8% 0.7% 0.8%
+DLCO 2,888 2,924 2,962 3,004 3,050 0.8%
+1.2% 1.2% 1.3% 1.4% 1.5%
+EKPC 2,231 2,253 2,275 2,291 2,311 0.7%
+0.9% 1.0% 1.0% 0.7% 0.9%
+OVEC 90 90 90 90 90 0.0%
+0.0% 0.0% 0.0% 0.0% 0.0%
+DIVERSITY - WESTERN(-) 1,740 1,853 1,862 1,872 1,842
+PJM WESTERN 81,910 82,440 83,071 83,627 84,344 0.7%
+0.6% 0.6% 0.8% 0.7% 0.9%
+DOM 40,279 41,482 42,742 44,023 45,445 4.7%
+3.2% 3.0% 3.0% 3.0% 3.2%
+DIVERSITY - TOTAL(-) 6,949 6,926 7,232 7,356 7,565
+PJM RTO 179,622 182,487 185,127 187,752 190,752 1.6%
+1.6% 1.6% 1.4% 1.4% 1.6%
+Notes:
+All forecast values are non-coincident as estimated by PJM staff.
+All forecast values represent unrestricted peaks, after reductions for distributed solar generation, reductions for distributed battery storage, additions for plug-in electric vehicles, and prior to reductions for load management.
+All average growth rates are calculated from the first year of the forecast (2024).
+36
+Summer season indicates peak from June, July, August.

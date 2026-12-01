@@ -1,0 +1,23 @@
+TTaabbllee BB--77 ((CCoonnttiinnuueedd))
+PPJJMM WWEESSTTEERRNN RREEGGIIOONN AANNDD PPJJMM SSOOUUTTHHEERRNN RREEGGIIOONN LLOOAADD MMAANNAAGGEEMMEENNTT
+PPLLAACCEEDD UUNNDDEERR PPJJMM CCOOOORRDDIINNAATTIIOONN -- SSUUMMMMEERR ((MMWW))
+2019 2020 2021 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034
+DOM
+BASE 531
+CAPACITY PERFORMANCE 45 770 782 793 804 810 816 819 823 830 837 841 847 849 854 859
+PRD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+SUMMER PERIOD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 576 770 782 793 804 810 816 819 823 830 837 841 847 849 854 859
+PJM RTO
+BASE 7,189
+CAPACITY PERFORMANCE 965 8,233 8,273 8,319 8,341 8,386 8,419 8,453 8,482 8,523 8,564 8,601 8,642 8,674 8,716 8,758
+PRD 0 336 335 336 336 336 337 337 338 340 342 342 344 344 347 350
+SUMMER PERIOD 0 558 510 523 521 521 524 525 523 524 527 526 531 530 530 530
+TOTAL LOAD MANAGEMENT 8,154 9,127 9,118 9,178 9,198 9,243 9,280 9,315 9,343 9,387 9,433 9,469 9,517 9,548 9,593 9,638
+NNootteess::
+DDRR FFoorreeccaasstt aaccccoouunnttss ffoorr tthhee pphhaassee--oouutt ooff LLiimmiitteedd,, EExxtteennddeedd SSuummmmeerr,, AAnnnnuuaall,, aanndd BBaassee DDRR iinn DDYY 22002200..
+DDRR FFoorreeccaasstt ffoorr BBaassee aanndd CCPP DDRR pprriioorr ttoo DDYY 22002200 ((22001199)) iiss bbaasseedd oonn tthhee aavveerraaggee rraattiioo ooff ccoommmmiitttteedd DDRR ((bbyy DDRR pprroodduucctt)) ttoo ppaasstt ffoorreeccaasstteedd ppeeaakkss iinn tthhee llaasstt tthhrreeee DDYYss ((22001166,, 22001177 aanndd 22001188)) mmuullttiipplliieedd bbyy tthhee ffoorreeccaasstteedd ssuummmmeerr ppeeaakkss iinn TTaabbllee BB--11..
+IItt iiss aassssuummeedd tthhaatt hhiissttoorriiccaall LLiimmiitteedd aanndd EExxtteennddeedd SSuummmmeerr DDRR wwiillll bbeeccoommee BBaassee DDRR wwhhiillee hhiissttoorriiccaall AAnnnnuuaall DDRR wwiillll bbeeccoommee CCPP DDRR..
+SSuummmmeerr--PPeerriioodd DDRR rreeffeerrss ttoo DDRR rreessoouurrcceess tthhaatt aaggggrreeggaattee wwiitthh WWiinntteerr--PPeerriioodd rreessoouurrcceess ttoo ffoorrmm aa yyeeaarr--rroouunndd ccoommmmiittmmeenntt..
+DDRR FFoorreeccaasstt ffoorr CCPP DDRR,, SSuummmmeerr--PPeerriioodd DDRR aanndd PPrriiccee RReessppoonnssiivvee DDeemmaanndd ((PPRRDD)) ffoorr DDYY 22002200 aanndd bbeeyyoonndd iiss bbaasseedd oonn aaccttuuaall cclleeaarreedd qquuaannttiittiieess ooff tthhoossee pprroodduuccttss iinn tthhee 22002200//2211 aanndd 22002211//2222 RRPPMM BBaassee RReessiidduuaall AAuuccttiioonn..
+63

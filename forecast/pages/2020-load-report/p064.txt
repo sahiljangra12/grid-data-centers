@@ -1,0 +1,32 @@
+TTaabbllee BB--99
+AADDJJUUSSTTMMEENNTTSS TTOO SSUUMMMMEERR PPEEAAKK LLOOAADD ((MMWW)) FFOORR
+EEAACCHH PPJJMM ZZOONNEE AANNDD RRTTOO
+22002200 -- 22003355
+2020 2021 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035
+AE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+BGE -10 -20 -25 -26 -26 -27 -28 -26 -25 -24 -24 -24 -24 -22 -22 -22
+DPL 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+JCPL 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+METED 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PECO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PENLC 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PEPCO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PL 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PS 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+RECO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+UGI 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+AEP 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+APS 128 258 361 435 465 475 474 481 492 501 505 509 512 514 518 524
+ATSI 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+COMED -60 -118 -168 -218 -252 -286 -291 -292 -292 -293 -294 -294 -294 -294 -294 -294
+DAYTON 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+DEOK 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+DLCO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+EKPC 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+OVEC 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+DOM -96 39 211 373 543 506 510 470 450 413 400 357 331 317 293 234
+PJM RTO -7 209 424 628 713 663 730 712 666 661 628 636 619 508 535 548
+NNootteess::
+AAddjjuussttmmeenntt vvaalluueess pprreesseenntteedd hheerree aarree rreefflleecctteedd iinn ssuummmmeerr ppeeaakk ffoorreeccaassttss..
+AAddjjuussttmmeennttss aarree llaarrggee,, uunnaannttiicciippaatteedd cchhaannggeess ddeeeemmeedd bbyy PPJJMM ttoo nnoott bbee ccaappttuurreedd iinn tthhee llooaadd ffoorreeccaasstt mmooddeell..
+58

@@ -1,0 +1,42 @@
+Weather - Annual Average 1994-2024 RCI Makeup
+6,000
+Avg Summer Daily Temp 73.2
+Residential
+38% Commercial
+5,000 Avg Summer Max Temp 93.2 33%
+Avg Winter Daily Temp 31.5
+4,000
+Industrial
+Avg Winter Min Temp -2.8 29%
+Zonal 10/15/20 Year Load Growth LDAs
+3,000
+PJM WESTERN
+SUMMER 5.2% 3.6% 2.8%
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045 PJM RTO
+Delivery Year
+WINTER 5.8% 3.9% 3.1%
+Peak WN peak Forecast 2025 Forecast 2026
+Metropolitan Statistical Areas and Weather Stations
+DAY
+© 2026 Mapbox © OpenStreetMap
+)WM(
+daoL
+Summer Peak
+6,000
+5,000
+4,000
+3,000
+2,000
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+DAYTON Dayton Power & Light (DAYTON)
+n
+n
+Winter Peak
+n
+n
+MSA
+DAY - Non-Metro Dayton-Kettering-Beavercreek, OH
+PJM © 2026 www.pjm.com │ For Public Use 30 │ Page

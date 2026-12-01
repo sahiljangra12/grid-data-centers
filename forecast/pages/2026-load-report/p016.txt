@@ -1,0 +1,44 @@
+Weather - Annual Average 1994-2024 RCI Makeup
+3,500
+Avg Summer Daily Temp 74.4
+Residential
+45%
+3,000 Avg Summer Max Temp 97.0 Commercial
+45%
+Avg Winter Daily Temp 36.8
+2,500
+Industrial
+Avg Winter Min Temp 6.3 9%
+2,000
+Zonal 10/15/20 Year Load Growth LDAs
+1,500 PJM MID-ATLANTIC
+SUMMER 0.1% 0.5% 0.7%
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045 EASTERN MID-ATLANTIC
+Delivery Year PJM RTO
+WINTER 0.6% 1.0% 1.1%
+Peak WN peak Forecast 2025 Forecast 2026
+Metropolitan Statistical Areas and Weather Stations
+ACY
+© 2026 Mapbox © OpenStreetMap
+)WM(
+daoL
+Summer Peak
+3,000
+2,500
+2,000
+1,500
+1,000
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+AE Atlantic Electric (AE)
+n
+n
+Winter Peak
+n
+n
+MSA
+AE - Non-Metro Vineland-Bridgeton, NJ
+Atlantic City-Hammonton, NJ Lakewood-New Brunswick, NJ
+PJM © 2026 www.pjm.com │ For Public Use 14 │ Page

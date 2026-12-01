@@ -1,0 +1,23 @@
+TTaabbllee BB--77 ((CCoonnttiinnuueedd))
+PPJJMM MMIIDD--AATTLLAANNTTIICC RREEGGIIOONN LLOOAADD MMAANNAAGGEEMMEENNTT
+PPLLAACCEEDD UUNNDDEERR PPJJMM CCOOOORRDDIINNAATTIIOONN -- SSUUMMMMEERR ((MMWW))
+2021 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036
+RECO
+CAPACITY PERFORMANCE 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+SUMMER PERIOD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PRD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+UGI
+CAPACITY PERFORMANCE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+SUMMER PERIOD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PRD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PJM MID-ATLANTIC
+CAPACITY PERFORMANCE 2,288 2,299 2,312 2,323 2,336 2,346 2,352 2,363 2,373 2,382 2,394 2,401 2,411 2,417 2,424 2,431
+SUMMER PERIOD 184 184 184 184 183 182 181 180 180 178 178 176 175 174 174 174
+PRD 510 524 525 527 526 524 520 518 516 514 510 507 506 502 503 504
+TOTAL LOAD MANAGEMENT 2,982 3,007 3,021 3,034 3,045 3,052 3,053 3,061 3,069 3,074 3,082 3,084 3,092 3,093 3,101 3,109
+NNootteess::
+SSuummmmeerr--PPeerriioodd DDRR rreeffeerrss ttoo DDRR rreessoouurrcceess tthhaatt aaggggrreeggaattee wwiitthh WWiinntteerr--PPeerriioodd rreessoouurrcceess ttoo ffoorrmm aa yyeeaarr--rroouunndd ccoommmmiittmmeenntt..
+DDRR FFoorreeccaasstt vvaalluueess ffoorr eeaacchh DDRR PPrroodduucctt TTyyppee aarree bbaasseedd oonn aaccttuuaall ccoommmmiitttteedd qquuaannttiittiieess ffoorr DDeelliivveerryy YYeeaarr 22002200//2211 aanndd aaccttuuaall cclleeaarreedd qquuaannttiittiieess iinn tthhee 22002211//2222 RRPPMM BBaassee RReessiidduuaall AAuuccttiioonn
+50

@@ -1,0 +1,30 @@
+TABLE CHART TABLE
+NUMBER PAGE PAGE
+Seasonal Unrestricted PJM Control Area Peak
+Forecasts of each NERC Region B-11,B-12 58
+LOCATIONAL DELIVERABILITY AREA
+SEASONAL PEAKS:
+Central Mid-Atlantic: BGE, MetEd, PEPCO, PL and
+UGI Seasonal Peaks C-1 62
+Western Mid-Atlantic: MetEd, PENLC, PL and UGI
+Seasonal Peaks C-2 63
+Eastern Mid-Atlantic: AE, DPL, JCPL, PECO, PS
+and RECO Seasonal Peaks C-3 64
+Southern Mid-Atlantic: BGE and PEPCO Seasonal
+Peaks C-4 65
+EXTREME WEATHER (90/10) PEAK LOAD
+FORECASTS:
+Summer 90/10 Peak Forecasts of each Zone,
+Geographic Region and PJM RTO D-1 66
+Winter 90/10 Peak Forecasts of each Zone,
+Geographic Region and PJM RTO D-2 68
+NET ENERGY FORECAST AND ANNUAL
+GROWTH RATES:
+Annual Net Energy Forecasts of each Zone,
+Geographic Region and PJM RTO E-1 70
+Monthly Net Energy Forecasts of each Zone,
+Geographic Region and PJM RTO E-2 74
+Monthly Net Energy Forecasts of FE-East and
+PLGrp E-3 76
+Annual Plug-In Vehicle Net Energy Forecasts of
+each Zone, Geographic Region and PJM RTO E-4 77

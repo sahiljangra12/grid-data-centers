@@ -1,0 +1,37 @@
+RCI Makeup
+250,000
+200,000
+37% 37%
+Residential Commercial
+150,000
+25%
+100,000 Industrial
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+Peak WN peak Forecast 2025 Forecast 2026
+Weather - Annual Average 1994-2024
+Avg Summer Daily Temp 74.3
+Avg Summer Max Temp 95.2
+Avg Winter Daily Temp 34.4
+Avg Winter Min Temp 4.2
+Zonal 10/15/20 Year Load Growth
+SUMMER 3.6% 2.9% 2.4%
+WINTER 4.0% 3.3% 2.7%
+)WM(
+daoL
+Summer Peak
+250,000
+200,000
+150,000
+100,000
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+PJM RTO PJM RTO
+n
+n
+Winter Peak
+n
+n
+PJM © 2026 www.pjm.com │ For Public Use 9 │ Page

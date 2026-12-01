@@ -1,0 +1,47 @@
+PJM RTO
+Summer Peak Weather - Annual Average 1993-2023 RCI Makeup
+230,000 Avg Summer Daily Temp 74.3
+220,000
+Avg Summer Max Temp 95.2
+210,000
+200,000
+Avg Winter Daily Temp 34.3
+190,000
+180,000 Avg Winter Min Temp 4.1 37% 37%
+Residential Commercial
+170,000
+160,000 Zonal 10/15/20 Year Load Growth
+150,000
+140,000
+SUMMER 3.1% 2.4% 2.0%
+130,000
+26%
+120,000 Industrial
+110,000
+WINTER 3.8% 2.9% 2.4%
+19952000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+Winter Peak LDAs
+PJM Mid-Atlantic Central MAAC
+230,000
+Eastern MAAC Western MAAC
+220,000
+Southern MAAC PJM West
+210,000
+200,000
+190,000 Zones
+180,000
+AE DAYTON JCPL PEPCO
+170,000
+160,000 AEP DEOK METED PL
+150,000 APS DLCO OVEC PS
+140,000 ATSI DOM PECO RECO
+130,000
+BGE DPL PENLC UGI
+120,000
+COMED EKPC
+110,000
+19952000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+Peak WN peak Forecast 2024 Forecast 2025
+PJM © 2025 www.pjm.com | For Public Use 9 | Page

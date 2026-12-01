@@ -1,0 +1,47 @@
+Weather - Annual Average 1994-2024 RCI Makeup
+4,000
+Avg Summer Daily Temp 71.1
+Residential
+Commercial
+37%
+3,500 19%
+Avg Summer Max Temp 91.7
+3,000
+Avg Winter Daily Temp 30.6
+2,500 Industrial
+Avg Winter Min Temp 2.3 45%
+2,000
+Zonal 10/15/20 Year Load Growth LDAs
+1,500 PJM MID-ATLANTIC
+SUMMER 0.1% 0.4% 0.5%
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045 WESTERN MID-ATLANTIC
+Delivery Year GPU
+WINTER 0.2% 0.4% 0.5% PJM RTO
+Peak WN peak Forecast 2025 Forecast 2026
+Metropolitan Statistical Areas and Weather Stations
+ERI
+IPT
+© 2026 Mapbox © OpenStreetMap
+)WM(
+daoL
+Summer Peak
+4,000
+3,500
+3,000
+2,500
+2,000
+1,500
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+PENLC Pennsylvania Electric Company (PENLC)
+n
+n
+Winter Peak
+n
+n
+MSA
+Altoona, PA Johnstown, PA
+Erie, PA PENLC - Non-Metro
+PJM © 2026 www.pjm.com │ For Public Use 20 │ Page

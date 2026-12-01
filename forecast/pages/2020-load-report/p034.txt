@@ -1,0 +1,47 @@
+East Kentucky Power Cooperative (EKPC)
+2,600
+2,400
+2,200
+2,000
+1,800
+1,600
+1,400
+1,200
+1,000
+2001 2006 2011 2016 2021 2026 2031 2036
+Bowling Green, KY Huntington-Ashland, WV-KY-OH
+Cincinnati, OH-KY-IN Lexington-Fayette, KY
+EKPC - Non-Metro Louisville/Jefferson County, KY-IN
+Elizabethtown-Fort Knox, KY
+)WM(
+daoL
+Summer Peak
+3,500
+3,000
+2,500
+2,000
+1,500
+1,000
+2001 2006 2011 2016 2021 2026 2031 2036
+)WM(
+daoL
+Weather - Annual Average 1994-2018 RCI Makeup
+Cooling Degree Days 1,231
+Heating Degree Days 3,456 14%
+Commercial
+Temperature-Humidity Index 84.0
+Wind-Adjusted Temperature 11.8
+57% 29%
+Zonal 10/15 Year Load Growth
+Residential Industrial
+SUMMER 1.5% 1.4%
+WINTER 1.4% 1.2%
+LDAs
+PJM RTOPJM WESTERN
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+CVG
+SDF
+LEX
+© 2019 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2019 Forecast 2020
+29

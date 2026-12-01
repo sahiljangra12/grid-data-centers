@@ -1,0 +1,17 @@
+BGE
+Monthly Data Center Load Peak
+300
+200
+100
+0
+2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036
+)WM(
+tnemtsujdA
+daoL
+egraL
+Baltimore Gas & Electric (BGE)
+This data is not shown due to being attributable to a single large load customer.
+Annual Summer Large Load Adjustment
+Historical large load data is not shown for this zone.
+/ Average Daily Peak by Month n Actual Monthly Peak (top); Actual July Peak (bottom)Load Forecast: / 2023 / 2024 / 2025 / 2026
+PJM © 2026 www.pjm.com | For Public Use 14 | Page

@@ -1,0 +1,58 @@
+Jersey Central Power and Light (JCPL)
+9,500
+9,000
+8,500
+8,000
+7,500
+7,000
+6,500
+6,000
+5,500
+5,000
+4,500
+4,000
+3,500
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+Camden, NJ
+JCPL - Non-Metro
+Newark, NJ-PA
+Trenton, NJ
+)WM(
+daoL
+Summer Peak
+8,000
+7,500
+7,000
+6,500
+6,000
+5,500
+5,000
+4,500
+4,000
+3,500
+3,000
+2,500
+2,000
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+)WM(
+daoL
+Weather - Annual Average 1994-2022 RCI Makeup
+Avg Summer Daily Temp 75.6
+Avg Summer Max Temp 98.0
+Avg Winter Daily Temp 35.8
+42% Avg Winter Min Temp 7.6 48% Commercial
+Residential
+Zonal 10/15 Year Load Growth
+SUMMER 1.1% 1.5% 9%
+Industrial
+WINTER 4.7% 4.3%
+LDAs
+EASTERN MID-ATLANTICGPUPJM MID-ATLANTICPJM RTO
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+EWR
+ACY
+© 2024 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2023 Forecast 2024
+11

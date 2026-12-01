@@ -1,0 +1,21 @@
+Load Forecast Report – January 2026
+Summer & Winter Summary
+Summer Peak Load Growth for the PJM RTO
+• Summer peak load growth is projected to average 3.6% per year over the next 10-year period and 2.4% over the next 20 years.
+• Summer peak is forecasted to be 222,106 MW in 2036, a 10-year increase of 65,733 MW, and reaches 253,077 MW in 2046, a 20-year increase of 96,704 MW.
+• Annualized 10-year growth rates for individual zones range from -0.2% to 6.4%, with a median of 1.6%.
+Winter Peak Load Growth – PJM RTO
+• Winter peak load growth is projected to average 4.0% per year over the next 10-year period and 2.7% over the next 20 years.
+• The PJM RTO winter peak load in 2035/2036 is forecasted to be 204,650 MW, a 10-year increase of 66,980 MW, and reaches 236,693 MW in
+2045/2046, a 20-year increase of 99,023 MW.
+• Annualized 10-year growth rates for individual zones range from 0.0% to 6.5%, with a median of 2.1%.
+Net Energy Load Growth – PJM RTO
+• Net energy load growth is projected to average 5.3% per year over the next 10-year period and 3.4% over the next 20 years.
+• Total PJM RTO energy is forecasted to be 1,437,629 GWh in 2036, a 10-year increase of 581,554 GWh, and reaches 1,667,075 GWh in 2046,
+a 20-year increase of 811,000 GWh.
+• Annualized 10-year growth rates for individual zones range from 0.1% to 8.8%, with a median of 2.5%.
+NOTE:
+Unless noted otherwise, all peak and energy values are non-coincident, unrestricted peaks, which represent the peak load or net energy after reductions for
+distributed solar generation and battery storage (in summer peak), after additions for plug-in electric vehicles and before reductions for load management impacts.
+All compound growth rates are calculated from the first year of the forecast.
+PJM © 2026 www.pjm.com | For Public Use 6 | Page

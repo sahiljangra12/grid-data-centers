@@ -1,0 +1,45 @@
+Metropolitan Edison (METED)
+4,000
+3,500
+3,000
+2,500
+2,000
+1,500
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+Allentown-Bethlehem-Easton, PA-NJ METED - Non-Metro
+East Stroudsburg, PA Reading, PA
+Gettysburg, PA York-Hanover, PA
+Lebanon, PA
+)WM(
+daoL
+Summer Peak
+4,000
+3,500
+3,000
+2,500
+2,000
+1,500
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+)WM(
+daoL
+Weather - Annual Average 1993-2021 RCI Makeup
+Avg Summer Daily Temp 74.7
+Avg Summer Max Temp 95.8 16%
+Avg Winter Daily Temp 34.4 Commercial
+42%
+Avg Winter Min Temp 6.6 Residential
+Zonal 10/15 Year Load Growth
+42%
+SUMMER 0.2% 0.3% Industrial
+WINTER 0.3% 0.2%
+LDAs
+CENTRAL MID-ATLANTICFE-EASTPJM MID-ATLANTIC
+PJM RTOWESTERN MID-ATLANTIC
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+ABE
+PHL
+© 2022 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2022 Forecast 2023
+12

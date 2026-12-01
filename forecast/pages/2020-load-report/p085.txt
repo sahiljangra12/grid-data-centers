@@ -1,0 +1,45 @@
+TTaabbllee EE--33
+MMOONNTTHHLLYY NNEETT EENNEERRGGYY FFOORREECCAASSTT ((GGWWhh)) FFOORR
+FFEE--EEAASSTT AANNDD PPLLGGRRPP
+FE_EAST PLGRP
+Jan 2020 5,089 4,122
+Feb 2020 4,588 3,678
+Mar 2020 4,551 3,562
+Apr 2020 3,982 3,040
+May 2020 4,132 3,036
+Jun 2020 4,718 3,301
+Jul 2020 5,504 3,770
+Aug 2020 5,244 3,587
+Sep 2020 4,363 3,151
+Oct 2020 4,103 3,101
+Nov 2020 4,181 3,314
+Dec 2020 4,892 3,890
+FE_EAST PLGRP
+Jan 2021 5,061 4,124
+Feb 2021 4,442 3,584
+Mar 2021 4,598 3,619
+Apr 2021 4,004 3,073
+May 2021 4,159 3,075
+Jun 2021 4,741 3,353
+Jul 2021 5,516 3,815
+Aug 2021 5,288 3,656
+Sep 2021 4,401 3,196
+Oct 2021 4,122 3,132
+Nov 2021 4,239 3,374
+Dec 2021 4,925 3,926
+FE_EAST PLGRP
+Jan 2022 5,111 4,173
+Feb 2022 4,472 3,617
+Mar 2022 4,636 3,655
+Apr 2022 4,019 3,094
+May 2022 4,206 3,120
+Jun 2022 4,783 3,400
+Jul 2022 5,544 3,853
+Aug 2022 5,356 3,724
+Sep 2022 4,447 3,237
+Oct 2022 4,168 3,177
+Nov 2022 4,288 3,418
+Dec 2022 4,962 3,955
+NNootteess::
+AAllll ffoorreeccaasstt vvaalluueess rreepprreesseenntt mmeetteerreedd eenneerrggyy,, aafftteerr rreedduuccttiioonnss ffoorr ddiissttrriibbuutteedd ssoollaarr ggeenneerraattiioonn aanndd aaddddiittiioonnss ffoorr pplluugg--iinn eelleeccttrriicc vveehhiicclleess..
+78

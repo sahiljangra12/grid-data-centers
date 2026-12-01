@@ -1,0 +1,41 @@
+4,000
+3,500
+3,000
+2,500
+2,000
+1,500
+19952000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+Peak WN peak Forecast 2024 Forecast 2025 MSA
+Altoona, PA Johnstown, PA
+Erie, PA PENLC - Non-Metro
+)WM(
+daoL
+Pennsylvania Electric Company (PENLC)
+Summer Peak Weather - Annual Average 1993-2023 RCI Makeup
+Avg Summer Daily Temp 71.1
+Avg Summer Max Temp 91.7 19%
+Commercial
+37%
+Avg Winter Daily Temp 30.5 Residential
+Avg Winter Min Temp 2.1
+Zonal 10/15/20 Year Load Growth
+44%
+SUMMER 0.2% 0.4% 0.5% Industrial
+WINTER 0.3% 0.4% 0.4%
+LDAs
+GPUPJM MID-ATLANTICPJM RTOWESTERN MID-ATLANTIC
+Metropolitan Statistical Areas and Weather Stations
+4,000
+3,500
+3,000
+2,500 ERI
+2,000
+1,500
+IPT
+19952000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year © 2025 Mapbox © OpenStreetMap
+)WM(
+daoL
+Winter Peak
+PJM © 2025 www.pjm.com | For Public Use 20 | Page

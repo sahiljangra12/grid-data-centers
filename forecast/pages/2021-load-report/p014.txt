@@ -1,0 +1,46 @@
+Baltimore Gas and Electric (BGE)
+8,000
+7,500
+7,000
+6,500
+6,000
+5,500
+5,000
+1996 2001 2006 2011 2016 2021 2026 2031 2036
+Baltimore-Columbia-Towson, MD
+BGE - Non-Metro
+)WM(
+daoL
+Summer Peak
+7,500
+7,000
+6,500
+6,000
+5,500
+5,000
+4,500
+4,000
+3,500
+1996 2001 2006 2011 2016 2021 2026 2031 2036
+)WM(
+daoL
+Weather - Annual Average 1994-2019 RCI Makeup
+Cooling Degree Days 1,247
+Heating Degree Days 3,397
+Temperature-Humidity Index 84.8
+43%
+Wind-Adjusted Temperature 15.5
+Residential
+53%
+Zonal 10/15 Year Load Growth Commercial
+SUMMER 0.1% 0.1% 4%
+Industrial
+WINTER 0.5% 0.4%
+LDAs
+CENTRAL MID-ATLANTICPJM MID-ATLANTICPJM RTO
+SOUTHERN MID-ATLANTIC
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+BWI
+© 2020 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2020 Forecast 2021
+9

@@ -1,0 +1,53 @@
+PJM Western
+90,000
+85,000
+80,000
+75,000
+70,000
+65,000
+60,000
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+)WM(
+daoL
+Summer Peak
+80,000
+75,000
+70,000
+65,000
+60,000
+55,000
+50,000
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+)WM(
+daoL
+Weather - Annual Average 1994-2022 RCI Makeup
+Avg Summer Daily Temp 73.2
+Avg Summer Max Temp 93.2
+Avg Winter Daily Temp 32.0 36% 30%
+Commercial
+Avg Winter Min Temp -1.0 Residential
+Zonal 10/15 Year Load Growth
+SUMMER 0.6% 0.7%
+34%
+WINTER 0.9% 0.8% Industrial
+Zones
+AEP COMED DLCO
+APS DAYTON EKPC
+ATSI DEOK OVEC
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+ORD
+TOL
+CLE
+FWA CCAAKK
+PPPIIITTT
+CMH
+CCVVGG IAD
+CRW
+SDF
+LEX
+ROA
+© 2024 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2023 Forecast 2024
+7

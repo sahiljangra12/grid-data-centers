@@ -1,0 +1,46 @@
+600
+500
+400
+300
+LDAs
+200
+19952000 2005 2010 2015 2020 2025 2030 2035 2040 2045 EASTERN MID-ATLANTICPJM MID-ATLANTICPJM RTO
+Delivery Year
+Metropolitan Statistical Areas and Weather Stations
+EWR
+© 2025 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2024 Forecast 2025
+)WM(
+daoL
+Summer Peak
+450
+400
+350
+300
+250
+200
+150
+100
+19952000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+Rockland Electric Company (RECO)
+Weather - Annual Average 1993-2023 RCI Makeup
+Avg Summer Daily Temp 76.1
+Avg Summer Max Temp 98.9
+Avg Winter Daily Temp 35.8
+49%
+Commercial
+Avg Winter Min Temp 7.4
+50%
+Residential
+Zonal 10/15/20 Year Load Growth
+SUMMER 0.1% 0.4% 0.5% 1%
+Industrial
+WINTER 2.6% 2.5% 2.3%
+Winter Peak
+MSA
+New York-Jersey City-White Plains, NY-NJ
+Newark, NJ-PA
+PJM © 2025 www.pjm.com | For Public Use 24 | Page

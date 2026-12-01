@@ -1,0 +1,32 @@
+TTaabbllee BB--99
+AADDJJUUSSTTMMEENNTTSS TTOO SSUUMMMMEERR PPEEAAKK LLOOAADD ((MMWW)) FFOORR
+EEAACCHH PPJJMM ZZOONNEE AANNDD RRTTOO
+22002211 -- 22003366
+2021 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036
+AE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+BGE -12 -16 -17 -16 -15 -16 -12 -15 -12 -13 -7 -12 -10 -6 -8 -7
+DPL 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+JCPL 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+METED 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PECO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PENLC 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PEPCO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PL 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PS 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+RECO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+UGI 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+AEP 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+APS 32 56 76 87 88 91 89 92 92 94 93 86 94 86 86 89
+ATSI 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+COMED -92 -129 -167 -192 -218 -219 -218 -218 -222 -222 -221 -220 -217 -213 -211 -210
+DAYTON 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+DEOK 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+DLCO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+EKPC 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+OVEC 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+DOM -221 -114 11 119 217 204 184 174 152 150 152 151 151 153 126 107
+PJM RTO -268 -184 -82 28 92 59 37 13 -11 -34 -60 -87 -96 -115 -98 -192
+NNootteess::
+AAddjjuussttmmeenntt vvaalluueess pprreesseenntteedd hheerree aarree rreefflleecctteedd iinn ssuummmmeerr ppeeaakk ffoorreeccaassttss..
+AAddjjuussttmmeennttss aarree llaarrggee,, uunnaannttiicciippaatteedd cchhaannggeess ddeeeemmeedd bbyy PPJJMM ttoo nnoott bbee ccaappttuurreedd iinn tthhee llooaadd ffoorreeccaasstt mmooddeell..
+56

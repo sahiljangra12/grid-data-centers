@@ -1,0 +1,52 @@
+8,000
+7,500
+7,000
+6,500
+6,000
+5,500
+5,000
+4,500
+4,000
+19952000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+Metropolitan Statistical Areas and Weather Stations
+DCA
+© 2025 Mapbox © OpenStreetMap
+MSA
+California-Lexington Park, MD Washington-Arlington-Alexandria, DC-VA-..
+PEPCO - Non-Metro
+)WM(
+daoL
+Summer Peak
+7,000
+6,500
+6,000
+5,500
+5,000
+4,500
+4,000
+3,500
+3,000
+19952000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+Potomac Electric Power (PEPCO)
+Weather - Annual Average 1993-2023 RCI Makeup
+Avg Summer Daily Temp 78.1
+Avg Summer Max Temp 98.0
+39%
+Avg Winter Daily Temp 39.2 Residential
+Avg Winter Min Temp 12.8
+59%
+Zonal 10/15/20 Year Load Growth Commercial
+2%
+Industrial
+SUMMER 0.4% 0.5% 0.6%
+WINTER 0.6% 0.6% 0.6%
+LDAs
+CENTRAL MID-ATLANTICPJM MID-ATLANTICPJM RTO
+SOUTHERN MID-ATLANTIC
+Winter Peak
+Peak WN peak Forecast 2024 Forecast 2025
+PJM © 2025 www.pjm.com | For Public Use 21 | Page

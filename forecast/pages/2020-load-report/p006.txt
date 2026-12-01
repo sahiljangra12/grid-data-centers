@@ -1,0 +1,42 @@
+2020 PJM LOAD FORECAST REPORT
+EXECUTIVE SUMMARY
+• This report presents an independent load forecast prepared by PJM staff.
+• The report includes long-term forecasts of peak loads, net energy, load management,
+distributed solar generation, and plug-in electric vehicles for each PJM zone, region,
+locational deliverability area (LDA), and the total RTO.
+• Table B-8b (Impact of Plug-In Electric Vehicles) has been added to the report; Table
+G-1 (Economic Growth Rate) has been removed.
+• A supplemental report has been added to the published materials. Intended as a
+reference, it provides details of the processes used to develop the load forecast and
+the data and assumptions used. It describes the load forecast model that produces the
+base forecast as well as non-model adjustments to it.
+• Since the 2019 Load Report, PJM made significant revisions to the load forecast
+model. This was a response to an issue charge from the Planning Committee to
+“review PJM’s load forecasting methodology to identify any potential issues with
+regard to the accuracy of PJM’s RTO and zonal peak load forecasting for use in
+assessing resource adequacy during the winter season.”
+• All load models were estimated with historical data from January 2010 through
+August 2019. The models were simulated with weather data from years 1994
+through 2018, generating 325 scenarios.
+• The economic forecast used was Moody’s Analytics’ September 2019 release.
+• The 2019 update of Itron’s end-use data provides the basis for appliance saturation
+rates, efficiency, and intensity which is consistent with the Energy Information
+Administration's 2018 Annual Energy Outlook. PJM obtained additional
+information from certain zones on Residential saturation rates based on their own
+load research. Details on zones providing information are as follows:
+American Electric Power (AEP) provided saturation data on all appliance
+o
+categories through 2018;
+Allegheny Power (APS) provided saturation data on all appliance categories
+o
+through 2016;
+American Transmission Systems, Inc (ATSI) provided saturation data on all
+o
+appliance categories through 2016;
+Commonwealth Edison (COMED) provided saturation data on all appliance
+o
+categories for 2012;
+Duke Energy Ohio and Kentucky (DUKE) provided saturation data on all
+o
+appliance categories through 2014;
+1

@@ -1,0 +1,37 @@
+TTaabbllee BB--1122 ((CCoonnttiinnuueedd))
+PPJJMM CCOONNTTRROOLL AARREEAA -- JJAANNUUAARRYY 22001199
+WWIINNTTEERR TTOOTTAALL IINNTTEERRNNAALL DDEEMMAANNDD FFOORREECCAASSTT ((MMWW)) FFOORR EEAACCHH NNEERRCC RREEGGIIOONN
+22001188//1199 -- 22002288//2299
+Annual
+Growth Rate
+29/30 30/31 31/32 32/33 33/34 (15 yr)
+PJM - RELIABILITY FIRST
+TOTAL INTERNAL DEMAND 113,806 113,619 113,966 114,650 114,838 0.3%
+% GROWTH TOTAL 0.5% -0.2% 0.3% 0.6% 0.2%
+CONTRACTUALLY INTERRUPTIBLE 7,616 7,651 7,680 7,716 7,752
+DIRECT CONTROL 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 7,616 7,651 7,680 7,716 7,752
+NET INTERNAL DEMAND 106,190 105,968 106,286 106,934 107,086 ( 0.1%)
+% GROWTH NET 0.5% -0.2% 0.3% 0.6% 0.1%
+PJM - SERC
+TOTAL INTERNAL DEMAND 23,072 23,178 23,314 23,458 23,600 0.9%
+% GROWTH TOTAL 0.6% 0.5% 0.6% 0.6% 0.6%
+CONTRACTUALLY INTERRUPTIBLE 985 991 994 1,000 1,006
+DIRECT CONTROL 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 985 991 994 1,000 1,006
+NET INTERNAL DEMAND 22,087 22,187 22,320 22,458 22,594 0.6%
+% GROWTH NET 0.6% 0.5% 0.6% 0.6% 0.6%
+PJM RTO
+TOTAL INTERNAL DEMAND 136,878 136,797 137,280 138,108 138,438 0.4%
+% GROWTH TOTAL 0.5% -0.1% 0.4% 0.6% 0.2%
+CONTRACTUALLY INTERRUPTIBLE 8,601 8,642 8,674 8,716 8,758
+DIRECT CONTROL 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 8,601 8,642 8,674 8,716 8,758
+NET INTERNAL DEMAND 128,277 128,155 128,606 129,392 129,680 ( 0.0%)
+% GROWTH NET 0.5% -0.1% 0.4% 0.6% 0.2%
+NNootteess::
+TToottaall IInntteerrnnaall DDeemmaanndd == pprroojjeecctteedd PPJJMM sseeaassoonnaall ppeeaakk llooaadd aatt nnoorrmmaall ppeeaakk wweeaatthheerr ccoonnddiittiioonnss iinn tthhee aabbsseennccee ooff aannyy llooaadd rreedduuccttiioonnss dduuee ttoo llooaadd mmaannaaggeemmeenntt,, vvoollttaaggee rreedduuccttiioonnss oorr vvoolluunnttaarryy ccuurrttaaiillmmeennttss..
+CCoonnttrraaccttuuaallllyy IInntteerrrruuppttiibbllee == FFiirrmm SSeerrvviiccee LLeevveell ++ GGuuaarraanntteeeedd LLooaadd DDrroopp
+TThhee aabboovvee ffoorreeccaassttss iinnccoorrppoorraattee aallll llooaadd iinn tthhee PPJJMM CCoonnttrrooll AArreeaa,, iinncclluuddiinngg mmeemmbbeerrss aanndd nnoonn--mmeemmbbeerrss
+AAllll aavveerraaggee ggrroowwtthh rraatteess aarree ccaallccuullaatteedd ffrroomm tthhee ffiirrsstt yyeeaarr ooff tthhee ffoorreeccaasstt ((22001188//1199))..
+70

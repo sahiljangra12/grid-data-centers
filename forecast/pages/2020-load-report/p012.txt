@@ -1,0 +1,39 @@
+PJM Eastern Mid-Atlantic
+40,000
+35,000
+30,000
+25,000
+20,000
+2001 2006 2011 2016 2021 2026 2031 2036
+)WM(
+daoL
+Summer Peak
+30,000
+25,000
+20,000
+15,000
+2001 2006 2011 2016 2021 2026 2031 2036
+)WM(
+daoL
+Weather - Annual Average 1994-2018 RCI Makeup
+Cooling Degree Days 1,224
+Heating Degree Days 3,473
+Temperature-Humidity Index 84.7 39% 41%
+Wind-Adjusted Temperature 13.3 Residential Commercial
+Zonal 10/15 Year Load Growth
+20%
+SUMMER 0.6% 0.5% Industrial
+WINTER 0.7% 0.5%
+Zones
+AE PECO
+DPL PSEG
+JCPL RECO
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+EEEWWWRRR
+PHL
+ILG
+AACCYY
+WAL
+© 2019 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2019 Forecast 2020
+7

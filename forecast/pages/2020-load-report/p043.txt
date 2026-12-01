@@ -1,0 +1,39 @@
+TTaabbllee BB--11
+SSUUMMMMEERR PPEEAAKK LLOOAADD ((MMWW)) AANNDD GGRROOWWTTHH RRAATTEESS FFOORR
+EEAACCHH PPJJMM WWEESSTTEERRNN AANNDD PPJJMM SSOOUUTTHHEERRNN ZZOONNEE,, GGEEOOGGRRAAPPHHIICC RREEGGIIOONN AANNDD RRTTOO
+22002200 -- 22003300
+Annual
+METERED UNRESTRICTED Growth Rate
+2019 2019 2020 2021 2022 2023 2024 2025 2026 2027 2028 2029 2030 (10 yr)
+AEP 21,758 21,758 21,945 22,284 22,605 22,775 23,015 23,212 23,382 23,589 23,755 23,951 24,113 0.9%
+1.5% 1.4% 0.8% 1.1% 0.9% 0.7% 0.9% 0.7% 0.8% 0.7%
+APS 8,446 8,446 8,685 8,845 8,998 9,088 9,149 9,185 9,208 9,247 9,295 9,347 9,373 0.8%
+1.8% 1.7% 1.0% 0.7% 0.4% 0.3% 0.4% 0.5% 0.6% 0.3%
+ATSI 12,573 12,582 12,378 12,469 12,512 12,479 12,484 12,478 12,458 12,448 12,449 12,439 12,428 0.0%
+0.7% 0.3% -0.3% 0.0% -0.0% -0.2% -0.1% 0.0% -0.1% -0.1%
+COMED 20,949 20,949 20,635 20,605 20,644 20,604 20,625 20,662 20,699 20,755 20,790 20,836 20,876 0.1%
+-0.1% 0.2% -0.2% 0.1% 0.2% 0.2% 0.3% 0.2% 0.2% 0.2%
+DAYTON 3,246 3,246 3,236 3,240 3,244 3,230 3,230 3,230 3,227 3,226 3,225 3,226 3,228 ( 0.0%)
+0.1% 0.1% -0.4% 0.0% 0.0% -0.1% -0.0% -0.0% 0.0% 0.1%
+DEOK 5,052 5,052 5,280 5,374 5,440 5,466 5,511 5,541 5,573 5,598 5,615 5,637 5,650 0.7%
+1.8% 1.2% 0.5% 0.8% 0.5% 0.6% 0.4% 0.3% 0.4% 0.2%
+DLCO 2,662 2,662 2,759 2,781 2,797 2,807 2,818 2,824 2,833 2,835 2,843 2,851 2,855 0.3%
+0.8% 0.6% 0.4% 0.4% 0.2% 0.3% 0.1% 0.3% 0.3% 0.1%
+EKPC 2,076 2,076 2,004 2,037 2,072 2,099 2,137 2,173 2,201 2,231 2,263 2,297 2,334 1.5%
+1.6% 1.7% 1.3% 1.8% 1.7% 1.3% 1.4% 1.4% 1.5% 1.6%
+OVEC 93 93 95 95 95 95 95 95 95 95 95 95 95 0.0%
+0.0% 0.0% 0.0% 0.0% 0.0% 0.0% 0.0% 0.0% 0.0% 0.0%
+DIVERSITY - WESTERN(-) 1,377 1,329 1,281 1,204 1,210 1,206 1,187 1,164 1,143 1,198 1,311
+PJM WESTERN 76,286 76,300 75,640 76,401 77,126 77,439 77,854 78,194 78,489 78,860 79,187 79,481 79,641 0.5%
+1.0% 0.9% 0.4% 0.5% 0.4% 0.4% 0.5% 0.4% 0.4% 0.2%
+DOM 19,608 19,608 19,813 20,126 20,500 20,815 21,185 21,397 21,569 21,747 21,955 22,141 22,336 1.2%
+1.6% 1.9% 1.5% 1.8% 1.0% 0.8% 0.8% 1.0% 0.8% 0.9%
+DIVERSITY - TOTAL(-) 5,371 5,277 5,273 5,139 5,683 5,700 5,232 5,101 5,279 5,555 5,644
+PJM RTO 151,240 151,302 148,092 149,616 151,051 151,898 152,443 153,315 154,499 155,441 156,014 156,556 157,132 0.6%
+1.0% 1.0% 0.6% 0.4% 0.6% 0.8% 0.6% 0.4% 0.3% 0.4%
+NNootteess::
+AAllll ffoorreeccaasstt vvaalluueess aarree nnoonn--ccooiinncciiddeenntt aass eessttiimmaatteedd bbyy PPJJMM ssttaaffff..
+AAllll ffoorreeccaasstt vvaalluueess rreepprreesseenntt uunnrreessttrriicctteedd ppeeaakkss,, aafftteerr rreedduuccttiioonnss ffoorr ddiissttrriibbuutteedd ssoollaarr ggeenneerraattiioonn,, aaddddiittiioonnss ffoorr pplluugg--iinn eelleeccttrriicc vveehhiicclleess,, aanndd pprriioorr ttoo rreedduuccttiioonnss ffoorr llooaadd mmaannaaggeemmeenntt..
+AAllll aavveerraaggee ggrroowwtthh rraatteess aarree ccaallccuullaatteedd ffrroomm tthhee ffiirrsstt yyeeaarr ooff tthhee ffoorreeccaasstt ((22002200))..
+SSuummmmeerr sseeaassoonn iinnddiiccaatteess ppeeaakk ffrroomm JJuunnee,, JJuullyy,, AAuugguusstt..
+37

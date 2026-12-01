@@ -1,0 +1,17 @@
+Load Forecast Report – January 2026
+Glossary
+Term / Abbreviation Definition
+Devices that enable generated energy to be stored and then released at a later time
+Battery Storage
+(Also Battery Energy Storage System – BESS)
+Contractually Interruptible Load management from customers responding to direction from a control center
+Cooling Load The weather-sensitive portion of summer peak load
+Direct Control Load management achieved directly by a signal from a control center
+Heating Load The weather-sensitive portion of winter peak load
+Net Energy Net energy for load, measured as net generation of main generating units plus energy receipts minus energy deliveries
+PRD Price Responsive Demand
+RCI Makeup Residential, commercial and industrial breakdown of load
+Unrestricted Peak Peak load prior to any reduction for load management or voltage reduction
+WN Weather-normalized load produced by model run showing median historical seasonal peaks
+Zone Areas within the PJM Control Area, as defined in the PJM Reliability Assurance Agreement
+PJM © 2026 www.pjm.com | For Public Use 3 | Page

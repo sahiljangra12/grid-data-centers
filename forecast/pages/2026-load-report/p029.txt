@@ -1,0 +1,48 @@
+Weather - Annual Average 1994-2024 RCI Makeup
+Avg Summer Daily Temp 72.8
+14,000 Residential
+Commercial
+39%
+21%
+Avg Summer Max Temp 92.6
+12,000
+Avg Winter Daily Temp 33.3
+10,000
+Industrial
+Avg Winter Min Temp 2.6 40%
+8,000
+Zonal 10/15/20 Year Load Growth LDAs
+6,000 PJM WESTERN
+SUMMER 2.9% 2.3% 1.9%
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045 PJM RTO
+Delivery Year
+WINTER 3.0% 2.2% 1.9%
+Peak WN peak Forecast 2025 Forecast 2026
+Metropolitan Statistical Areas and Weather Stations
+PIT
+IAD
+© 2026 Mapbox © OpenStreetMap
+)WM(
+daoL
+Summer Peak
+14,000
+12,000
+10,000
+8,000
+6,000
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+APS Allegheny Power Systems (APS)
+n
+n
+Winter Peak
+n
+n
+MSA
+APS - Non-metro Parkersburg-Vienna, WV
+Chambersburg-Waynesboro, PA State College, PA
+Hagerstown-Martinsburg, MD-WV Winchester, VA-WV
+Morgantown, WV
+PJM © 2026 www.pjm.com │ For Public Use 27 │ Page

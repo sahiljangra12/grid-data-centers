@@ -1,0 +1,25 @@
+REC
+300
+200
+100
+0
+Mar 2024 Jun 2024 Sep 2024Dec 2024Mar 2025 Jun 2025 Sep 2025Dec 2025Mar 2026 Jun 2026 Sep 2026Dec 2026
+)WM(
+daoL
+retneC
+ataD
+Monthly Data Center Load Peak
+3,000
+2,000
+1,000
+0
+2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036
+)WM(
+tnemtsujdA
+daoL
+egraL
+Dominion - REC
+Annual Summer Large Load Adjustment
+This zone does not have historical large load data.
+/ Average Daily Peak by Month n Actual Monthly Peak (top); Actual July Peak (bottom)Load Forecast: / 2023 / 2024 / 2025 / 2026
+PJM © 2026 www.pjm.com | For Public Use 22 | Page

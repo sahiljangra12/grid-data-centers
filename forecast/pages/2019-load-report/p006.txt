@@ -1,0 +1,40 @@
+2019 PJM LOAD FORECAST REPORT
+EXECUTIVE SUMMARY
+• This report presents an independent load forecast prepared by PJM staff.
+• The report includes long-term forecasts of peak loads, net energy, load management
+and distributed solar generation for each PJM zone, region, locational deliverability
+area (LDA), and the total RTO.
+• This year’s report includes the load of the Ohio Valley Electric Corporation (OVEC)
+zone, which integrated on December 1, 2018.
+• Replacing the charts of just zone and LDA seasonal peaks are pages which add
+information on the economics, weather, and customer makeup of each area.
+• Tables B-1, B-2, B-3, B-4, B-5, D-1, and D-2 have been revised to replace
+interregional diversity values with the total RTO diversity.
+• Table B-10 (Summer Coincident Peak Load) will be updated in March 2019 to
+include approved Peak Shaving Load Adjustments. That updated forecast will be
+used in the upcoming Base Residual Auction to be run in August 2019.
+• All load models were estimated with historical data from January 1998 through
+August 2018. The models were simulated with weather data from years 1993
+through 2017, generating 325 scenarios. The economic forecast used was Moody’s
+Analytics’ September 2018 release.
+• Equipment indexes reflect the 2018 update of Itron’s end-use data, which is
+consistent with the Energy Information Administration's 2018 Annual Energy
+Outlook. PJM obtained additional information from certain zones on Residential
+saturation rates based on their own load research. Details on zones providing
+information are as follows:
+American Electric Power (AEP) provided saturation data on all appliance
+o
+categories through 2015;
+Allegheny Power (APS) provided saturation data on all appliance categories
+o
+through 2016;
+American Transmission Systems, Inc (ATSI) provided saturation data on all
+o
+appliance categories through 2016;
+Commonwealth Edison (COMED) provided saturation data on all appliance
+o
+categories for 2012;
+Duke Energy Ohio and Kentucky (DUKE) provided saturation data on all
+o
+appliance categories through 2014;
+1

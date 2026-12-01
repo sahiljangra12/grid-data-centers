@@ -1,0 +1,32 @@
+TTaabbllee BB--99
+AADDJJUUSSTTMMEENNTTSS TTOO SSUUMMMMEERR PPEEAAKK LLOOAADD ((MMWW)) FFOORR
+EEAACCHH PPJJMM ZZOONNEE AANNDD RRTTOO
+22001199 -- 22003344
+2019 2020 2021 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034
+AE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+BGE -40 -50 -50 -50 -50 -50 -50 -50 -50 -50 -50 -50 -50 -50 -50 -50
+DPL 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+JCPL 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+METED 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PECO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PENLC 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PEPCO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PL 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PS 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+RECO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+UGI 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+AEP 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+APS 10 50 280 300 310 320 310 300 290 280 270 260 240 240 230 220
+ATSI 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+COMED -40 -80 -140 -180 -230 -260 -300 -300 -300 -300 -300 -300 -300 -300 -300 -300
+DAYTON 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+DEOK 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+DLCO 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+EKPC 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+OVEC 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+DOM 100 430 740 920 1,090 1,130 1,100 1,070 1,040 1,000 980 940 920 900 860 830
+PJM RTO 30 350 830 990 1,120 1,140 1,060 1,020 980 930 900 850 810 790 740 700
+NNootteess::
+AAddjjuussttmmeenntt vvaalluueess pprreesseenntteedd hheerree aarree rreefflleecctteedd iinn TTaabblleess BB--11 tthhrroouugghh BB--66 aanndd TTaabblleess BB--1100,, BB--1111,, aanndd BB--1122..
+AAddjjuussttmmeennttss aarree llaarrggee,, uunnaannttiicciippaatteedd cchhaannggeess ddeeeemmeedd bbyy PPJJMM ttoo nnoott bbee ccaappttuurreedd iinn tthhee llooaadd ffoorreeccaasstt mmooddeell..
+65

@@ -1,0 +1,25 @@
+PECO
+40
+30
+20
+10
+0
+Aug 2025 Oct 2025 Dec 2025 Feb 2026 Apr 2026 Jun 2026 Aug 2026 Oct 2026 Dec 2026
+)WM(
+daoL
+retneC
+ataD
+Monthly Data Center Load Peak
+1,500
+1,000
+500
+2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 2035 2036
+)WM(
+tnemtsujdA
+daoL
+egraL
+PECO Energy (PECO)
+Annual Summer Large Load Adjustment
+This zone does not have historical large load data.
+/ Average Daily Peak by Month n Actual Monthly Peak (top); Actual July Peak (bottom)Load Forecast: / 2023 / 2024 / 2025 / 2026
+PJM © 2026 www.pjm.com | For Public Use 25 | Page
