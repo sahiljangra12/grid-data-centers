@@ -1,0 +1,164 @@
+{
+ "us-night": {
+  "file": "City_Lights_of_the_United_States_2012.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:City_Lights_of_the_United_States_2012.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "author": "NASA Earth Observatory",
+  "credit": "http://earthobservatory.nasa.gov/NaturalHazards/view.php?id=79800 for GeoTIFF original file. https://www.flickr.com/photos/gsfc/8247975848/in/set-72157632172101342/ for quicker access to the jpeg",
+  "description": "NASA image acquired April 18 - October 23, 2012 This image of the United States of America at night is a composite assembled from data acquired by the Suomi NPP satellite in April and October 2012. The image was made possible by the new satellite’s “day-night band” of the Visible Infrared Imaging Ra",
+  "orig_size": [
+   6646,
+   4430
+  ],
+  "ok": true,
+  "size": [
+   3840,
+   2560
+  ]
+ },
+ "servers": {
+  "file": "Wikimedia_Foundation_Servers-8055_35.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Victor Grigas",
+  "credit": "Own work",
+  "description": "Wikimedia Foundation Servers",
+  "orig_size": [
+   5184,
+   3456
+  ],
+  "ok": true,
+  "size": [
+   3840,
+   2560
+  ]
+ },
+ "servers-2": {
+  "file": "Wikimedia_Foundation_Servers-8055_13.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_13.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Victorgrigas",
+  "credit": "Own work",
+  "description": "Wikimedia Foundation Servers",
+  "orig_size": [
+   5184,
+   2206
+  ],
+  "ok": true,
+  "size": [
+   3840,
+   1634
+  ]
+ },
+ "powerlines-va": {
+  "file": "Power_lines_during_Blue_Hour_BW.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Power_lines_during_Blue_Hour_BW.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "PumpkinSky",
+  "credit": "Own work",
+  "description": "Linear perspective of 230 kV power lines during blue hour in the Castleton part of Virginia Beach, Virginia. Zoom in on the very top of the first right pole and you can read \"147 90\".",
+  "orig_size": [
+   8255,
+   4857
+  ],
+  "ok": true,
+  "size": [
+   3840,
+   2259
+  ]
+ },
+ "gavin": {
+  "file": "Gavin_Power_Plant.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Gavin_Power_Plant.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5",
+  "author": "The original uploader was Analogue Kid at English Wikipedia.",
+  "credit": "Transferred from en.wikipedia to Commons.",
+  "description": "The General James M. Gavin plant on the Ohio River. . Self made photo.",
+  "orig_size": [
+   2048,
+   1536
+  ],
+  "ok": true,
+  "size": [
+   2048,
+   1536
+  ]
+ },
+ "atlantic-night": {
+  "file": "Atlantic_continents_at_night_by_VIIRS.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Atlantic_continents_at_night_by_VIIRS.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "author": "NASA Earth Observatory",
+  "credit": "Earth Observatory",
+  "description": "This view of the Atlantic continents (North and South America, Europe, and Africa) at night is a composite assembled from data acquired by the Suomi National Polar-orbiting Partnership (Suomi NPP) satellite over nine days in April 2012 and thirteen days in October 2012.",
+  "orig_size": [
+   13500,
+   13500
+  ],
+  "ok": true,
+  "size": [
+   3840,
+   3840
+  ]
+ },
+ "pylon-top": {
+  "file": "Top_of_power_line_pole_-_east_side.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Top_of_power_line_pole_-_east_side.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "W.carter",
+  "credit": "Own work",
+  "description": "The top of a pole for high voltage power lines as seen from the east side, Slammerhogen, Brastad, Lysekil Municipality, Sweden.",
+  "orig_size": [
+   4725,
+   3600
+  ],
+  "ok": true,
+  "size": [
+   3840,
+   2926
+  ]
+ },
+ "powerlines-de": {
+  "file": "Raitersaich_SK_DSC_0028.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Raitersaich_SK_DSC_0028.jpg",
+  "license": "CC BY-SA 3.0 de",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+  "author": "Simon Koopmann",
+  "credit": "Own work",
+  "description": "Power lines, electricity pylons at Raitersaich substation, Roßtal, Germany",
+  "orig_size": [
+   4193,
+   2785
+  ],
+  "ok": true,
+  "size": [
+   3840,
+   2551
+  ]
+ },
+ "pylon-up": {
+  "file": "Pylon_1402-0112.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pylon_1402-0112.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Mozzihh",
+  "credit": "Own work",
+  "description": "Pylon of high-voltage line crossing Elbe River at Hetlinger Schanze near Hamburg",
+  "orig_size": [
+   2000,
+   3008
+  ],
+  "ok": true,
+  "size": [
+   2000,
+   3008
+  ]
+ }
+}
