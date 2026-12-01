@@ -1,0 +1,41 @@
+TTaabbllee BB--77 ((CCoonnttiinnuueedd))
+PPJJMM WWEESSTTEERRNN RREEGGIIOONN AANNDD PPJJMM SSOOUUTTHHEERRNN RREEGGIIOONN LLOOAADD MMAANNAAGGEEMMEENNTT
+PPLLAACCEEDD UUNNDDEERR PPJJMM CCOOOORRDDIINNAATTIIOONN -- SSUUMMMMEERR ((MMWW))
+2019 2020 2021 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034
+AEP
+BASE 1,305
+CAPACITY PERFORMANCE 115 1,224 1,228 1,237 1,243 1,251 1,258 1,265 1,272 1,281 1,288 1,297 1,304 1,312 1,320 1,328
+PRD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+SUMMER PERIOD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 1,420 1,224 1,228 1,237 1,243 1,251 1,258 1,265 1,272 1,281 1,288 1,297 1,304 1,312 1,320 1,328
+APS
+BASE 505
+CAPACITY PERFORMANCE 108 761 782 789 791 797 800 803 806 809 812 816 821 824 828 832
+PRD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+SUMMER PERIOD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 613 761 782 789 791 797 800 803 806 809 812 816 821 824 828 832
+ATSI
+BASE 553
+CAPACITY PERFORMANCE 112 829 830 833 834 838 840 842 845 848 850 854 857 859 863 867
+PRD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+SUMMER PERIOD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 665 829 830 833 834 838 840 842 845 848 850 854 857 859 863 867
+COMED
+BASE 1,136
+CAPACITY PERFORMANCE 116 1,462 1,466 1,472 1,474 1,481 1,484 1,490 1,498 1,507 1,513 1,520 1,526 1,534 1,542 1,550
+PRD 0 111 111 112 112 112 113 113 114 114 115 115 116 116 117 118
+SUMMER PERIOD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 1,252 1,573 1,577 1,584 1,586 1,593 1,597 1,603 1,612 1,621 1,628 1,635 1,642 1,650 1,659 1,668
+DAYTON
+BASE 149
+CAPACITY PERFORMANCE 19 177 177 178 178 180 180 181 182 183 184 184 185 186 187 188
+PRD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+SUMMER PERIOD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 168 177 177 178 178 180 180 181 182 183 184 184 185 186 187 188
+NNootteess::
+DDRR FFoorreeccaasstt aaccccoouunnttss ffoorr tthhee pphhaassee--oouutt ooff LLiimmiitteedd,, EExxtteennddeedd SSuummmmeerr,, AAnnnnuuaall,, aanndd BBaassee DDRR iinn DDYY 22002200..
+DDRR FFoorreeccaasstt ffoorr BBaassee aanndd CCPP DDRR pprriioorr ttoo DDYY 22002200 ((22001199)) iiss bbaasseedd oonn tthhee aavveerraaggee rraattiioo ooff ccoommmmiitttteedd DDRR ((bbyy DDRR pprroodduucctt)) ttoo ppaasstt ffoorreeccaasstteedd ppeeaakkss iinn tthhee llaasstt tthhrreeee DDYYss ((22001166,, 22001177 aanndd 22001188)) mmuullttiipplliieedd bbyy tthhee ffoorreeccaasstteedd ssuummmmeerr ppeeaakkss iinn TTaabbllee BB--11..
+IItt iiss aassssuummeedd tthhaatt hhiissttoorriiccaall LLiimmiitteedd aanndd EExxtteennddeedd SSuummmmeerr DDRR wwiillll bbeeccoommee BBaassee DDRR wwhhiillee hhiissttoorriiccaall AAnnnnuuaall DDRR wwiillll bbeeccoommee CCPP DDRR..
+SSuummmmeerr--PPeerriioodd DDRR rreeffeerrss ttoo DDRR rreessoouurrcceess tthhaatt aaggggrreeggaattee wwiitthh WWiinntteerr--PPeerriioodd rreessoouurrcceess ttoo ffoorrmm aa yyeeaarr--rroouunndd ccoommmmiittmmeenntt..
+DDRR FFoorreeccaasstt ffoorr CCPP DDRR,, SSuummmmeerr--PPeerriioodd DDRR aanndd PPrriiccee RReessppoonnssiivvee DDeemmaanndd ((PPRRDD)) ffoorr DDYY 22002200 aanndd bbeeyyoonndd iiss bbaasseedd oonn aaccttuuaall cclleeaarreedd qquuaannttiittiieess ooff tthhoossee pprroodduuccttss iinn tthhee 22002200//2211 aanndd 22002211//2222 RRPPMM BBaassee RReessiidduuaall AAuuccttiioonn..
+61

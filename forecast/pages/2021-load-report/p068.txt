@@ -1,0 +1,46 @@
+TTaabbllee CC--22
+PPJJMM LLOOCCAATTIIOONNAALL DDEELLIIVVEERRAABBIILLIITTYY AARREEAASS
+WWEESSTTEERRNN MMIIDD--AATTLLAANNTTIICC:: MMEETTEEDD,, PPEENNLLCC,, PPLL aanndd UUGGII
+SSEEAASSOONNAALL PPEEAAKKSS -- MMWW
+BBAASSEE ((5500//5500)) FFOORREECCAASSTT
+YEAR SPRING SUMMER FALL WINTER
+2021 11,414 13,229 11,332 13,195
+2022 11,511 13,343 11,390 13,217
+2023 11,589 13,440 11,463 13,227
+2024 11,635 13,523 11,508 13,296
+2025 11,642 13,622 11,621 13,342
+2026 11,715 13,723 11,697 13,381
+2027 11,784 13,812 11,772 13,404
+2028 11,845 13,902 11,818 13,446
+2029 11,888 13,993 11,861 13,482
+2030 11,916 14,108 11,994 13,508
+2031 11,942 14,213 12,116 13,561
+2032 12,038 14,320 12,194 13,593
+2033 12,097 14,421 12,244 13,614
+2034 12,124 14,510 12,229 13,602
+2035 12,147 14,602 12,262 13,639
+2036 12,159 14,706 12,534 13,630
+EXTREME WEATHER (90/10) FORECAST
+YEAR SPRING SUMMER FALL WINTER
+2021 12,392 14,076 12,379 14,053
+2022 12,443 14,195 12,491 14,066
+2023 12,507 14,306 12,577 14,064
+2024 12,515 14,399 12,553 14,117
+2025 12,584 14,529 12,754 14,185
+2026 12,624 14,609 12,841 14,224
+2027 12,659 14,687 12,928 14,244
+2028 12,672 14,799 13,028 14,285
+2029 12,719 14,765 12,986 14,306
+2030 12,748 15,017 13,119 14,341
+2031 12,787 15,127 13,325 14,395
+2032 12,822 15,193 13,420 14,426
+2033 12,865 15,287 13,541 14,442
+2034 12,871 15,377 13,606 14,427
+2035 12,882 15,379 13,572 14,437
+2036 12,906 15,584 13,792 14,449
+NNootteess::
+AAllll ffoorreeccaasstt vvaalluueess rreepprreesseenntt uunnrreessttrriicctteedd ppeeaakkss,, aafftteerr rreedduuccttiioonnss ffoorr ddiissttrriibbuutteedd ssoollaarr ggeenneerraattiioonn,, aaddddiittiioonnss ffoorr pplluugg--iinn eelleeccttrriicc vveehhiicclleess,, aanndd pprriioorr ttoo rreedduuccttiioonnss ffoorr llooaadd mmaannaaggeemmeenntt..
+SSpprriinngg sseeaassoonn iinnddiiccaatteess ppeeaakk ffrroomm MMaarrcchh,, AApprriill,, MMaayy..
+SSuummmmeerr sseeaassoonn iinnddiiccaatteess ppeeaakk ffrroomm JJuunnee,, JJuullyy,, AAuugguusstt..
+FFaallll sseeaassoonn iinnddiiccaatteess ppeeaakk ffrroomm SSeepptteemmbbeerr,, OOccttoobbeerr,, NNoovveemmbbeerr.. 63
+WWiinntteerr sseeaassoonn iinnddiiccaatteess ppeeaakk ffrroomm DDeecceemmbbeerr,, JJaannuuaarryy,, FFeebbrruuaarryy..

@@ -1,0 +1,41 @@
+TTaabbllee BB--77
+PPJJMM MMIIDD--AATTLLAANNTTIICC RREEGGIIOONN LLOOAADD MMAANNAAGGEEMMEENNTT
+PPLLAACCEEDD UUNNDDEERR PPJJMM CCOOOORRDDIINNAATTIIOONN -- SSUUMMMMEERR ((MMWW))
+2019 2020 2021 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034
+AE
+BASE 101
+CAPACITY PERFORMANCE 5 67 66 66 66 66 66 66 66 66 66 66 66 66 66 66
+PRD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+SUMMER PERIOD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 106 67 66 66 66 66 66 66 66 66 66 66 66 66 66 66
+BGE
+BASE 518
+CAPACITY PERFORMANCE 26 168 166 165 165 165 167 167 166 166 167 166 168 167 167 167
+PRD 0 71 70 70 70 70 70 70 70 70 71 70 71 71 71 71
+SUMMER PERIOD 0 330 240 276 275 275 278 278 276 276 279 277 280 279 279 279
+TOTAL LOAD MANAGEMENT 544 569 476 511 510 510 515 515 512 512 517 513 519 517 517 517
+DPL
+BASE 308
+CAPACITY PERFORMANCE 11 168 167 167 166 167 168 168 168 169 170 171 172 172 173 174
+PRD 0 50 50 50 50 50 50 50 50 51 51 51 51 51 52 53
+SUMMER PERIOD 0 58 75 66 66 66 66 66 66 67 67 67 68 68 68 68
+TOTAL LOAD MANAGEMENT 319 276 292 283 282 283 284 284 284 287 288 289 291 291 293 295
+JCPL
+BASE 98
+CAPACITY PERFORMANCE 8 141 140 140 140 140 141 141 141 141 142 142 142 143 143 143
+PRD 0 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+SUMMER PERIOD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 106 143 142 142 142 142 143 143 143 143 144 144 144 145 145 145
+METED
+BASE 186
+CAPACITY PERFORMANCE 8 277 278 279 280 283 286 288 289 289 293 295 297 299 301 303
+PRD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+SUMMER PERIOD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 194 277 278 279 280 283 286 288 289 289 293 295 297 299 301 303
+NNootteess::
+DDRR FFoorreeccaasstt aaccccoouunnttss ffoorr tthhee pphhaassee--oouutt ooff LLiimmiitteedd,, EExxtteennddeedd SSuummmmeerr,, AAnnnnuuaall,, aanndd BBaassee DDRR iinn DDYY 22002200..
+DDRR FFoorreeccaasstt ffoorr BBaassee aanndd CCPP DDRR pprriioorr ttoo DDYY 22002200 ((22001199)) iiss bbaasseedd oonn tthhee aavveerraaggee rraattiioo ooff ccoommmmiitttteedd DDRR ((bbyy DDRR pprroodduucctt)) ttoo ppaasstt ffoorreeccaasstteedd ppeeaakkss iinn tthhee llaasstt tthhrreeee DDYYss ((22001166,, 22001177 aanndd 22001188)) mmuullttiipplliieedd bbyy tthhee ffoorreeccaasstteedd ssuummmmeerr ppeeaakkss iinn TTaabbllee BB--11..
+IItt iiss aassssuummeedd tthhaatt hhiissttoorriiccaall LLiimmiitteedd aanndd EExxtteennddeedd SSuummmmeerr DDRR wwiillll bbeeccoommee BBaassee DDRR wwhhiillee hhiissttoorriiccaall AAnnnnuuaall DDRR wwiillll bbeeccoommee CCPP DDRR..
+SSuummmmeerr--PPeerriioodd DDRR rreeffeerrss ttoo DDRR rreessoouurrcceess tthhaatt aaggggrreeggaattee wwiitthh WWiinntteerr--PPeerriioodd rreessoouurrcceess ttoo ffoorrmm aa yyeeaarr--rroouunndd ccoommmmiittmmeenntt..
+DDRR FFoorreeccaasstt ffoorr CCPP DDRR,, SSuummmmeerr--PPeerriioodd DDRR aanndd PPrriiccee RReessppoonnssiivvee DDeemmaanndd ((PPRRDD)) ffoorr DDYY 22002200 aanndd bbeeyyoonndd iiss bbaasseedd oonn aaccttuuaall cclleeaarreedd qquuaannttiittiieess ooff tthhoossee pprroodduuccttss iinn tthhee 22002200//2211 aanndd 22002211//2222 RRPPMM BBaassee RReessiidduuaall AAuuccttiioonn..
+58

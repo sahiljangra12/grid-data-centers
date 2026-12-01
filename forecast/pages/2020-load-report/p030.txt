@@ -1,0 +1,46 @@
+Commonwealth Edison (COMED)
+25,000
+24,000
+23,000
+22,000
+21,000
+20,000
+19,000
+18,000
+17,000
+16,000
+2001 2006 2011 2016 2021 2026 2031 2036
+Chicago-Naperville-Arlington Heights, IL Lake County-Kenosha County, IL-WI
+Chicago-Naperville-Elgin, IL-IN-WI Rockford, IL
+COMED - Non-Metro
+Kankakee, IL
+)WM(
+daoL
+Summer Peak
+17,000
+16,000
+15,000
+14,000
+13,000
+12,000
+2001 2006 2011 2016 2021 2026 2031 2036
+)WM(
+daoL
+Weather - Annual Average 1994-2018 RCI Makeup
+Cooling Degree Days 915
+Heating Degree Days 4,927
+Temperature-Humidity Index 84.0 31%
+37%
+Residential
+Wind-Adjusted Temperature -0.9 Commercial
+Zonal 10/15 Year Load Growth
+SUMMER 0.1% 0.1% 32%
+Industrial
+WINTER 0.2% 0.1%
+LDAs
+PJM RTOPJM WESTERN
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+ORD
+© 2019 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2019 Forecast 2020
+25

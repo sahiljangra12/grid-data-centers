@@ -1,0 +1,49 @@
+PPL Electric Utilities (PL)
+8,500
+8,000
+7,500
+7,000
+6,500
+6,000
+5,500
+5,000
+1996 2001 2006 2011 2016 2021 2026 2031 2036
+Allentown-Bethlehem-Easton, PA-NJ Lancaster, PA
+Bloomsburg-Berwick, PA PL - Non-Metro
+East Stroudsburg, PA Scranton--Wilkes-Barre--Hazleton, PA
+Harrisburg-Carlisle, PA Williamsport, PA
+)WM(
+daoL
+Summer Peak
+8,500
+8,000
+7,500
+7,000
+6,500
+6,000
+5,500
+5,000
+1996 2001 2006 2011 2016 2021 2026 2031 2036
+)WM(
+daoL
+Weather - Annual Average 1994-2019 RCI Makeup
+Cooling Degree Days 821
+Heating Degree Days 4,357
+Temperature-Humidity Index 82.9
+39% 39%
+Wind-Adjusted Temperature 9.4 Residential Commercial
+Zonal 10/15 Year Load Growth
+SUMMER 0.7% 0.7% 22%
+Industrial
+WINTER 0.3% 0.2%
+LDAs
+CENTRAL MID-ATLANTICPJM MID-ATLANTICPJM RTO
+PLGRPWESTERN MID-ATLANTIC
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+AVP
+IPT
+ABE
+MDT
+© 2020 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2020 Forecast 2021
+16

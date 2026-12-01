@@ -1,0 +1,39 @@
+Table B-2 (Continued)
+WINTER PEAK LOAD (MW) AND GROWTH RATES FOR
+EACH PJM WESTERN AND PJM SOUTHERN ZONE, GEOGRAPHIC REGION AND RTO
+2033/34 - 2037/38
+Annual
+Growth Rate
+33/34 34/35 35/36 36/37 37/38 (15 yr)
+AEP 22,695 22,716 22,778 22,761 22,771 0.1%
+0.1% 0.1% 0.3% -0.1% 0.0%
+APS 10,069 10,081 10,126 10,106 10,131 0.8%
+-0.1% 0.1% 0.4% -0.2% 0.2%
+ATSI 9,582 9,536 9,501 9,445 9,416 ( 0.3%)
+-0.5% -0.5% -0.4% -0.6% -0.3%
+COMED 14,523 14,495 14,509 14,458 14,487 0.1%
+-0.3% -0.2% 0.1% -0.4% 0.2%
+DAYTON 2,856 2,849 2,850 2,838 2,839 ( 0.2%)
+-0.5% -0.2% 0.0% -0.4% 0.0%
+DEOK 4,362 4,349 4,349 4,328 4,315 ( 0.2%)
+-0.4% -0.3% 0.0% -0.5% -0.3%
+DLCO 1,957 1,951 1,952 1,948 1,950 ( 0.2%)
+-0.3% -0.3% 0.1% -0.2% 0.1%
+EKPC 2,697 2,705 2,720 2,717 2,726 0.2%
+0.1% 0.3% 0.6% -0.1% 0.3%
+OVEC 110 110 110 110 110 0.0%
+0.0% 0.0% 0.0% 0.0% 0.0%
+DIVERSITY - WESTERN(-) 1,754 1,738 1,828 1,608 1,635
+PJM WESTERN 67,097 67,054 67,067 67,103 67,110 0.1%
+-0.2% -0.1% 0.0% 0.1% 0.0%
+DOM 35,702 36,800 37,938 38,983 40,145 4.2%
+3.5% 3.1% 3.1% 2.8% 3.0%
+DIVERSITY - TOTAL(-) 5,076 4,928 4,643 4,890 4,990
+PJM RTO 145,978 147,136 148,796 149,379 150,555 0.9%
+0.7% 0.8% 1.1% 0.4% 0.8%
+Notes:
+All forecast values are non-coincident as estimated by PJM staff.
+All forecast values represent unrestricted peaks, after reductions for distributed solar generation, additions for plug-in electric vehicles, and prior to reductions for load management.
+All average growth rates are calculated from the first year of the forecast (2022/23).
+40
+Winter season indicates peak from December, January, February.

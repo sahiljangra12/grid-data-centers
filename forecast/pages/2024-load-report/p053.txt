@@ -1,0 +1,46 @@
+Table B-6
+MONTHLY PEAK FORECAST SCALED to SEASONAL PEAK (MW) FOR
+FE-EAST AND PLGRP
+FE_EAST PLGRP
+Jan 2024 9,303 7,561
+Feb 2024 8,901 7,209
+Mar 2024 7,973 6,448
+Apr 2024 7,233 5,617
+May 2024 8,790 5,893
+Jun 2024 10,899 6,839
+Jul 2024 11,723 7,323
+Aug 2024 11,268 7,004
+Sep 2024 9,616 6,312
+Oct 2024 7,411 5,357
+Nov 2024 7,788 5,969
+Dec 2024 9,019 6,921
+FE_EAST PLGRP
+Jan 2025 9,485 7,541
+Feb 2025 8,920 7,064
+Mar 2025 8,244 6,422
+Apr 2025 7,451 5,621
+May 2025 8,871 5,809
+Jun 2025 11,014 6,891
+Jul 2025 11,791 7,354
+Aug 2025 11,315 7,024
+Sep 2025 9,779 6,340
+Oct 2025 7,528 5,344
+Nov 2025 7,959 5,950
+Dec 2025 9,271 6,968
+FE_EAST PLGRP
+Jan 2026 9,756 7,553
+Feb 2026 9,218 7,152
+Mar 2026 8,605 6,468
+Apr 2026 7,682 5,612
+May 2026 9,008 5,796
+Jun 2026 11,104 6,933
+Jul 2026 11,882 7,394
+Aug 2026 11,431 7,079
+Sep 2026 9,925 6,392
+Oct 2026 7,666 5,353
+Nov 2026 8,298 6,053
+Dec 2026 9,560 7,016
+Notes:
+All forecast values represent unrestricted peaks, after reductions for distributed solar generation, reductions for distributed battery storage, additions for plug-in electric vehicles, and prior to reductions for load management.
+FE_EAST contains JCPL, METED and PENLC zones. PLGRP contains PL and UGI zones.
+47

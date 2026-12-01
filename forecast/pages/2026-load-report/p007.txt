@@ -1,0 +1,30 @@
+Load Forecast Report – January 2026
+Energy Information Administration & Vendor Data
+The Energy Information Administration (EIA) published an Annual Energy Outlook (AEO) update in
+Compared to the 2025 Load Report,
+2025 based on revamped models and improvements to capture emerging technologies. The update of
+Itron’s end-use data provides the basis for appliance saturation rates, efficiency and intensity and is the 2026 PJM RTO summer peak forecast
+consistent with the EIA's 2025 AEO. PJM obtained additional information from certain zones on shows the following changes for
+residential saturation rates based on their own load research. Details on zones providing information three years of interest:
+are presented in the Supplement.
+3rd IA RPM Auction RTEP Study
+Consultant forecasts for behind-the-meter solar/battery and electric vehicles, including light,
+medium and heavy duty, were provided by S&P Global. 2026 2028 2031
+-2,564 MW -4,414 MW -1,630 MW
+• The behind-the-meter solar/battery values were derived by PJM from a forecast
+-1.6% -2.6% -0.8%
+obtained from SPGCI (PDF).
+• The electric vehicle values were derived by PJM from a forecast obtained from SPGCI (PDF).
+Load Adjustments
+The forecasts of the following zones have been adjusted to account for large, unanticipated load changes, market adjustments and peak shaving adjustments (see
+Tables B-9 and B-9b and the Supplement for details):
+Zones Adjusted to account for:
+AEP, ATSI, APS, BGE, COMED, DAYTON,
+Growth in data center load
+DLCO, JCPL, METED, PECO, PEPCO, PL
+Growth in data center load and a voltage optimization program
+DOM
+PS Growth in data center load and port electrification
+A peak shaving program that commenced in the 2023 DY
+EKPC
+PJM © 2026 www.pjm.com | For Public Use 5 | Page

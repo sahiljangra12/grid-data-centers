@@ -1,0 +1,46 @@
+PJM Mid-Atlantic (MAAC)
+65,000
+60,000
+55,000
+50,000
+45,000
+2001 2006 2011 2016 2021 2026 2031 2036
+)WM(
+daoL
+Summer Peak
+55,000
+50,000
+45,000
+40,000
+35,000
+30,000
+2001 2006 2011 2016 2021 2026 2031 2036
+)WM(
+daoL
+Weather - Annual Average 1994-2018 RCI Makeup
+Cooling Degree Days 1,168
+Heating Degree Days 3,642
+Temperature-Humidity Index 84.3 39% 42%
+Wind-Adjusted Temperature 13.2 Residential Commercial
+Zonal 10/15 Year Load Growth
+19%
+SUMMER 0.5% 0.4% Industrial
+WINTER 0.6% 0.4%
+Zones LDAs
+AE JCPL PENLC PSEG
+EMAC CMAC
+BGE METED PEPCO RECO
+SMAC WMAC
+DPL PECO PL UGI
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+ERI
+IIPPTT AVP
+AABBEE EEEWWWRRR
+MDT
+PPHHLL
+ILG
+AACCYY
+WAL
+© 2019 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2019 Forecast 2020
+6

@@ -1,0 +1,39 @@
+Weather - Annual Average 1994-2024 RCI Makeup
+3,500
+Avg Summer Daily Temp 71.7 Residential
+33%
+Avg Summer Max Temp 91.7 Commercial
+3,000 46%
+Avg Winter Daily Temp 31.8
+Industrial
+2,500 Avg Winter Min Temp -0.6 21%
+Zonal 10/15/20 Year Load Growth LDAs
+2,000 PJM WESTERN
+SUMMER 0.6% 0.8% 0.9%
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045 PJM RTO
+Delivery Year
+WINTER 1.0% 1.0% 1.3%
+Peak WN peak Forecast 2025 Forecast 2026
+Metropolitan Statistical Areas and Weather Stations
+PIT
+© 2026 Mapbox © OpenStreetMap
+)WM(
+daoL
+Summer Peak
+3,000
+2,500
+2,000
+1,500
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+DLCO Duquesne Light Company (DLCO)
+n
+n
+Winter Peak
+n
+n
+MSA
+Pittsburgh, PA
+PJM © 2026 www.pjm.com │ For Public Use 32 │ Page

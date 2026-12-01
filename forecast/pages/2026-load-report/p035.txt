@@ -1,0 +1,47 @@
+Weather - Annual Average 1994-2024 RCI Makeup
+3,000
+Avg Summer Daily Temp 75.6
+Commercial
+14%
+Residential
+2,500 Avg Summer Max Temp 94.5 55%
+Avg Winter Daily Temp 36.3
+2,000 Industrial
+31%
+Avg Winter Min Temp 2.3
+1,500
+Zonal 10/15/20 Year Load Growth LDAs
+1,000 PJM WESTERN
+SUMMER 0.4% 0.6% 0.7%
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045 PJM RTO
+Delivery Year
+WINTER 0.2% 0.3% 0.4%
+Peak WN peak Forecast 2025 Forecast 2026
+Metropolitan Statistical Areas and Weather Stations
+CVG
+SDF
+LEX
+© 2026 Mapbox © OpenStreetMap
+)WM(
+daoL
+Summer Peak
+4,000
+3,000
+2,000
+1,000
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+EKPC East Kentucky Power Cooperative (EKPC)
+n
+n
+Winter Peak
+n
+n
+MSA
+Bowling Green, KY Huntington-Ashland, WV-KY-OH
+Cincinnati, OH-KY-IN Lexington-Fayette, KY
+EKPC - Non-Metro Louisville/Jefferson County, KY-IN
+Elizabethtown, KY
+PJM © 2026 www.pjm.com │ For Public Use 33 │ Page

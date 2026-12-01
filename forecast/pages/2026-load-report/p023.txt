@@ -1,0 +1,42 @@
+Weather - Annual Average 1994-2024 RCI Makeup
+9,000
+Avg Summer Daily Temp 78.1
+Residential
+8,000 39%
+Avg Summer Max Temp 98.1
+Commercial
+7,000 59%
+Avg Winter Daily Temp 39.4
+6,000 Industrial
+Avg Winter Min Temp 13.0 2%
+5,000
+Zonal 10/15/20 Year Load Growth LDAs
+4,000 PJM MID-ATLANTIC
+SUMMER 2.0% 1.7% 1.6%
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045 CENTRAL MID-ATLANTIC
+Delivery Year SOUTHERN MID-ATLANTIC
+WINTER 2.1% 1.8% 1.6% PJM RTO
+Peak WN peak Forecast 2025 Forecast 2026
+Metropolitan Statistical Areas and Weather Stations
+DCA
+© 2026 Mapbox © OpenStreetMap
+)WM(
+daoL
+Summer Peak
+8,000
+6,000
+4,000
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+PEPCO Potomac Electric Power (PEPCO)
+n
+n
+Winter Peak
+n
+n
+MSA
+Lexington Park, MD Washington, DC-MD
+PEPCO - Non-Metro
+PJM © 2026 www.pjm.com │ For Public Use 21 │ Page

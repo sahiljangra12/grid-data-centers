@@ -1,0 +1,44 @@
+Metropolitan Edison (METED)
+4,000
+3,500
+3,000
+2,500
+2,000
+1,500
+1996 2001 2006 2011 2016 2021 2026 2031 2036
+Allentown-Bethlehem-Easton, PA-NJ METED - Non-Metro
+East Stroudsburg, PA Reading, PA
+Gettysburg, PA York-Hanover, PA
+Lebanon, PA
+)WM(
+daoL
+Summer Peak
+4,000
+3,500
+3,000
+2,500
+2,000
+1,500
+1996 2001 2006 2011 2016 2021 2026 2031 2036
+)WM(
+daoL
+Weather - Annual Average 1994-2019 RCI Makeup
+Cooling Degree Days 1,090
+Heating Degree Days 3,792
+21%
+Temperature-Humidity Index 84.0 Commercial
+41%
+Wind-Adjusted Temperature 12.0 Residential
+Zonal 10/15 Year Load Growth
+38%
+SUMMER 0.6% 0.6% Industrial
+WINTER 0.4% 0.3%
+LDAs
+CENTRAL MID-ATLANTICFE-EASTPJM MID-ATLANTIC
+PJM RTOWESTERN MID-ATLANTIC
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+ABE
+PHL
+© 2020 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2020 Forecast 2021
+12

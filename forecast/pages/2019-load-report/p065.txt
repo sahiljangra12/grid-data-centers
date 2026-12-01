@@ -1,0 +1,29 @@
+TTaabbllee BB--77 ((CCoonnttiinnuueedd))
+PPJJMM MMIIDD--AATTLLAANNTTIICC RREEGGIIOONN LLOOAADD MMAANNAAGGEEMMEENNTT
+PPLLAACCEEDD UUNNDDEERR PPJJMM CCOOOORRDDIINNAATTIIOONN -- SSUUMMMMEERR ((MMWW))
+2019 2020 2021 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034
+RECO
+BASE 2
+CAPACITY PERFORMANCE 0 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+PRD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+SUMMER PERIOD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 2 4 4 4 4 4 4 4 4 4 4 4 4 4 4 4
+UGI
+BASE 0
+CAPACITY PERFORMANCE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PRD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+SUMMER PERIOD 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+PJM MID-ATLANTIC
+BASE 2,736
+CAPACITY PERFORMANCE 298 2,591 2,588 2,594 2,593 2,603 2,614 2,623 2,625 2,632 2,645 2,652 2,663 2,670 2,680 2,690
+PRD 0 208 206 206 206 206 206 206 206 208 209 208 209 209 211 213
+SUMMER PERIOD 0 558 510 523 521 521 524 525 523 524 527 526 531 530 530 530
+TOTAL LOAD MANAGEMENT 3,034 3,357 3,304 3,323 3,320 3,330 3,344 3,354 3,354 3,364 3,381 3,386 3,403 3,409 3,421 3,433
+NNootteess::
+DDRR FFoorreeccaasstt aaccccoouunnttss ffoorr tthhee pphhaassee--oouutt ooff LLiimmiitteedd,, EExxtteennddeedd SSuummmmeerr,, AAnnnnuuaall,, aanndd BBaassee DDRR iinn DDYY 22002200..
+DDRR FFoorreeccaasstt ffoorr BBaassee aanndd CCPP DDRR pprriioorr ttoo DDYY 22002200 ((22001199)) iiss bbaasseedd oonn tthhee aavveerraaggee rraattiioo ooff ccoommmmiitttteedd DDRR ((bbyy DDRR pprroodduucctt)) ttoo ppaasstt ffoorreeccaasstteedd ppeeaakkss iinn tthhee llaasstt tthhrreeee DDYYss ((22001166,, 22001177 aanndd 22001188)) mmuullttiipplliieedd bbyy tthhee ffoorreeccaasstteedd ssuummmmeerr ppeeaakkss iinn TTaabbllee BB--11..
+IItt iiss aassssuummeedd tthhaatt hhiissttoorriiccaall LLiimmiitteedd aanndd EExxtteennddeedd SSuummmmeerr DDRR wwiillll bbeeccoommee BBaassee DDRR wwhhiillee hhiissttoorriiccaall AAnnnnuuaall DDRR wwiillll bbeeccoommee CCPP DDRR..
+SSuummmmeerr--PPeerriioodd DDRR rreeffeerrss ttoo DDRR rreessoouurrcceess tthhaatt aaggggrreeggaattee wwiitthh WWiinntteerr--PPeerriioodd rreessoouurrcceess ttoo ffoorrmm aa yyeeaarr--rroouunndd ccoommmmiittmmeenntt..
+DDRR FFoorreeccaasstt ffoorr CCPP DDRR,, SSuummmmeerr--PPeerriioodd DDRR aanndd PPrriiccee RReessppoonnssiivvee DDeemmaanndd ((PPRRDD)) ffoorr DDYY 22002200 aanndd bbeeyyoonndd iiss bbaasseedd oonn aaccttuuaall cclleeaarreedd qquuaannttiittiieess ooff tthhoossee pprroodduuccttss iinn tthhee 22002200//2211 aanndd 22002211//2222 RRPPMM BBaassee RReessiidduuaall AAuuccttiioonn..
+60

@@ -1,0 +1,58 @@
+15,000
+14,000
+13,000
+12,000
+11,000
+10,000
+9,000
+8,000
+7,000
+6,000
+LDAs
+5,000
+4,000 CENTRAL MID-ATLANTICPJM MID-ATLANTICPJM RTO
+19952000 2005 2010 2015 2020 2025 2030 2035 2040 2045 PLGRPWESTERN MID-ATLANTIC
+Delivery Year
+Metropolitan Statistical Areas and Weather Stations
+AVP IPT
+ABE
+MDT
+© 2025 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2024 Forecast 2025
+)WM(
+daoL
+Summer Peak
+15,000
+14,000
+13,000
+12,000
+11,000
+10,000
+9,000
+8,000
+7,000
+6,000
+5,000
+4,000
+19952000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+PPL Electric Utilities (PL)
+Weather - Annual Average 1993-2023 RCI Makeup
+Avg Summer Daily Temp 72.4
+Avg Summer Max Temp 94.2
+Avg Winter Daily Temp 31.7 40% 38%
+Avg Winter Min Temp 2.9 Residential Commercial
+Zonal 10/15/20 Year Load Growth
+SUMMER 5.9% 4.1% 3.2%
+23%
+Industrial
+WINTER 5.8% 4.0% 3.0%
+Winter Peak
+MSA
+Allentown-Bethlehem-Easton, PA-NJ Lancaster, PA
+Bloomsburg-Berwick, PA PL - Non-Metro
+East Stroudsburg, PA Scranton--Wilkes-Barre--Hazleton, PA
+Harrisburg-Carlisle, PA Williamsport, PA
+PJM © 2025 www.pjm.com | For Public Use 22 | Page

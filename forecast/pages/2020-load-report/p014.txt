@@ -1,0 +1,49 @@
+PJM Western
+90,000
+85,000
+80,000
+75,000
+70,000
+65,000
+2001 2006 2011 2016 2021 2026 2031 2036
+)WM(
+daoL
+Summer Peak
+75,000
+70,000
+65,000
+60,000
+55,000
+50,000
+2001 2006 2011 2016 2021 2026 2031 2036
+)WM(
+daoL
+Weather - Annual Average 1994-2018 RCI Makeup
+Cooling Degree Days 900
+Heating Degree Days 4,301
+35% 31%
+Temperature-Humidity Index 82.8 Residential Commercial
+Wind-Adjusted Temperature 6.1
+Zonal 10/15 Year Load Growth
+34%
+SUMMER 0.5% 0.4% Industrial
+WINTER 0.4% 0.3%
+Zones
+AEP COMED DLCO
+APS DAYTON EKPC
+ATSI DEOK OVEC
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+ORD
+TOL
+CLE
+FWA CCAAKK
+PPPIIITTT
+CMH
+CCVVGG IAD
+CRW
+SDF
+LEX
+ROA
+© 2019 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2019 Forecast 2020
+9

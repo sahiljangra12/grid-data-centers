@@ -1,0 +1,32 @@
+TTaabbllee GG--11
+AANNNNUUAALLIIZZEEDD AAVVEERRAAGGEE GGRROOWWTTHH OOFF IINNDDEEXXEEDD EECCOONNOOMMIICC VVAARRIIAABBLLEE
+FFOORR EEAACCHH PPJJMM ZZOONNEE AANNDD RRTTOO
+5-Year 10-Year 15-Year
+(2019-24) (2019-29) (2019-34)
+AE 0.6% 0.6% 0.7%
+BGE 0.8% 0.9% 0.9%
+DPL 1.2% 1.3% 1.3%
+JCPL 0.9% 0.9% 0.9%
+METED 1.4% 1.4% 1.3%
+PECO 1.3% 1.3% 1.2%
+PENLC 1.0% 1.0% 1.0%
+PEPCO 1.1% 1.2% 1.2%
+PL 1.2% 1.2% 1.2%
+PS 0.9% 0.9% 0.9%
+RECO 0.8% 0.8% 0.8%
+UGI 0.6% 0.6% 0.6%
+AEP 1.5% 1.4% 1.4%
+APS 1.4% 1.4% 1.4%
+ATSI 1.1% 1.1% 1.1%
+COMED 1.2% 1.2% 1.1%
+DAYTON 1.1% 1.1% 1.1%
+DEOK 1.3% 1.3% 1.3%
+DLCO 1.1% 1.0% 1.0%
+EKPC 1.3% 1.3% 1.3%
+DOM 1.2% 1.2% 1.3%
+PJM RTO 1.2% 1.2% 1.2%
+Source: Moody's Analytics, September, 2018
+NNootteess::
+VVaalluueess pprreesseenntteedd aarree aannnnuuaalliizzeedd ccoommppoouunndd aavveerraaggee ggrroowwtthh rraatteess..
+IInnddeexxeedd eeccoonnoommiicc vvaarriiaabbllee iiss aa ccoommbbiinnaattiioonn ooff UU..SS.. GGrroossss DDoommeessttiicc PPrroodduucctt,, GGrroossss MMeettrrooppoolliittaann PPrroodduucctt,, RReeaall PPeerrssoonnaall IInnccoommee,, PPooppuullaattiioonn,, HHoouusseehhoollddss,, aanndd NNoonn--MMaannuuffaaccttuurriinngg EEmmppllooyymmeenntt..
+90

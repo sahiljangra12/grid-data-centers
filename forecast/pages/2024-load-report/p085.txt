@@ -1,0 +1,35 @@
+Table F-1
+PJM RTO HISTORICAL PEAKS
+(MW)
+SUMMER
+YEAR NORMALIZED TOTAL UNRESTRICTED PEAK PEAK DATE TIME
+1998 133,275 Tuesday, July 21, 1998 17:00
+1999 141,491 Friday, July 30, 1999 17:00
+2000 131,798 Wednesday, August 9, 2000 17:00
+2001 150,924 Thursday, August 9, 2001 16:00
+2002 150,826 Thursday, August 1, 2002 17:00
+2003 145,227 Thursday, August 21, 2003 17:00
+2004 139,279 Tuesday, August 3, 2004 17:00
+2005 155,257 Tuesday, July 26, 2005 16:00
+2006 166,929 Wednesday, August 2, 2006 17:00
+2007 162,035 Wednesday, August 8, 2007 16:00
+2008 150,622 Monday, June 9, 2008 17:00
+2009 145,112 Monday, August 10, 2009 16:00
+2010 157,247 Wednesday, July 7, 2010 17:00
+2011 165,524 Thursday, July 21, 2011 17:00
+2012 158,219 Tuesday, July 17, 2012 17:00
+2013 159,149 Thursday, July 18, 2013 17:00
+2014 150,051 141,509 Tuesday, June 17, 2014 18:00
+2015 149,806 143,579 Tuesday, July 28, 2015 17:00
+2016 149,213 152,069 Thursday, August 11, 2016 16:00
+2017 148,948 145,434 Wednesday, July 19, 2017 18:00
+2018 149,360 150,573 Tuesday, August 28, 2018 17:00
+2019 149,259 151,302 Friday, July 19, 2019 18:00
+2020 147,060 144,320 Monday, July 20, 2020 17:00
+2021 149,780 148,433 Tuesday, August 24, 2021 18:00
+2022 150,123 147,361 Wednesday, July 20, 2022 18:00
+2023 149,884 146,799 Thursday, July 27, 2023 18:00
+Notes:
+Normalized values for 2014 - 2023 are calculated by PJM staff using a methodology described in Manual 19.
+All times are shown in hour ending Eastern Prevailing Time and historic peak values reflect current membership of the PJM RTO.
+79

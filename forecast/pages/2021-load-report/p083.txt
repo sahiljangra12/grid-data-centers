@@ -1,0 +1,33 @@
+TTaabbllee FF--11
+PPJJMM RRTTOO HHIISSTTOORRIICCAALL PPEEAAKKSS
+((MMWW))
+WINTER
+YEAR NORMALIZED BASE NORMALIZED HEATING NORMALIZED TOTAL UNRESTRICTED PEAK PEAK DATE TIME
+97/98 103,231 Wednesday, January 14, 1998 19:00
+98/99 116,086 Tuesday, January 5, 1999 19:00
+99/00 118,435 Thursday, January 27, 2000 20:00
+00/01 118,046 Wednesday, December 20, 2000 19:00
+01/02 112,217 Wednesday, January 2, 2002 19:00
+02/03 129,965 Thursday, January 23, 2003 19:00
+03/04 122,424 Friday, January 23, 2004 9:00
+04/05 130,313 131,234 Monday, December 20, 2004 19:00
+05/06 94,724 36,708 131,432 126,777 Wednesday, December 14, 2005 19:00
+06/07 96,155 36,936 133,091 136,804 Monday, February 5, 2007 20:00
+07/08 97,259 38,118 135,377 128,368 Wednesday, January 2, 2008 19:00
+08/09 96,420 34,728 131,148 134,077 Friday, January 16, 2009 19:00
+09/10 93,511 38,937 132,448 125,350 Monday, January 4, 2010 19:00
+10/11 91,901 40,374 132,275 132,315 Tuesday, December 14, 2010 19:00
+11/12 92,377 39,638 132,015 124,506 Tuesday, January 3, 2012 19:00
+12/13 92,162 37,383 129,545 128,810 Tuesday, January 22, 2013 19:00
+13/14 91,248 37,445 128,692 141,866 Tuesday, January 7, 2014 19:00
+14/15 90,293 39,602 129,895 142,856 Friday, February 20, 2015 8:00
+15/16 89,763 39,669 129,432 129,540 Tuesday, January 19, 2016 8:00
+16/17 89,237 40,346 129,583 130,825 Thursday, December 15, 2016 19:00
+17/18 89,243 41,567 130,810 137,212 Friday, January 5, 2018 19:00
+18/19 88,376 42,297 130,674 137,618 Thursday, January 31, 2019 8:00
+19/20 86,035 43,734 129,768 120,272 Thursday, December 19, 2019 8:00
+NNootteess::
+NNoorrmmaalliizzeedd vvaalluueess ffoorr 22000000 -- 22002200 aarree ccaallccuullaatteedd bbyy PPJJMM ssttaaffff uussiinngg aa mmeetthhooddoollooggyy ddeessccrriibbeedd iinn MMaannuuaall 1199..
+NNoorrmmaalliizzeedd bbaassee vvaalluueess aarree ccaallccuullaatteedd bbyy PPJJMM ssttaaffff uussiinngg aa ttwwoo--ppeerriioodd aavveerraaggee ooff ppeeaakk llooaaddss oonn nnoonn--hheeaattiinngg//nnoonn--ccoooolloonngg ddaayyss..
+AAllll ttiimmeess aarree sshhoowwnn iinn hhoouurr eennddiinngg EEaasstteerrnn PPrreevvaaiilliinngg TTiimmee aanndd hhiissttoorriicc ppeeaakk vvaalluueess rreefflleecctt ccuurrrreenntt mmeemmbbeerrsshhiipp ooff tthhee PPJJMM RRTTOO..
+78

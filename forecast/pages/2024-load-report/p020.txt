@@ -1,0 +1,44 @@
+Pennsylvania Electric Company (PENLC)
+4,000
+3,500
+3,000
+2,500
+2,000
+1,500
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+Altoona, PA
+Erie, PA
+Johnstown, PA
+PENLC - Non-Metro
+)WM(
+daoL
+Summer Peak
+4,000
+3,500
+3,000
+2,500
+2,000
+1,500
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+)WM(
+daoL
+Weather - Annual Average 1994-2022 RCI Makeup
+Avg Summer Daily Temp 71.1
+Avg Summer Max Temp 91.6
+20%
+Avg Winter Daily Temp 30.3 36% Commercial
+Avg Winter Min Temp 2.0 Residential
+Zonal 10/15 Year Load Growth
+43%
+SUMMER 0.4% 0.6%
+Industrial
+WINTER 0.1% 0.3%
+LDAs
+GPUPJM MID-ATLANTICPJM RTOWESTERN MID-ATLANTIC
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+ERI
+IPT © 2024 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2023 Forecast 2024
+14

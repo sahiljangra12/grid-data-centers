@@ -1,0 +1,46 @@
+TTaabbllee CC--11
+PPJJMM LLOOCCAATTIIOONNAALL DDEELLIIVVEERRAABBIILLIITTYY AARREEAASS
+CCEENNTTRRAALL MMIIDD--AATTLLAANNTTIICC:: BBGGEE,, MMEETTEEDD,, PPEEPPCCOO,, PPLL aanndd UUGGII
+SSEEAASSOONNAALL PPEEAAKKSS -- MMWW
+BBAASSEE ((5500//5500)) FFOORREECCAASSTT
+YEAR SPRING SUMMER FALL WINTER
+2019 18,864 23,171 19,830 21,113
+2020 18,634 23,024 19,847 21,074
+2021 18,574 22,967 19,775 21,119
+2022 18,777 23,020 19,790 21,249
+2023 18,819 23,011 19,740 21,265
+2024 18,873 23,080 19,900 21,318
+2025 18,770 23,123 20,067 21,245
+2026 18,795 23,173 20,121 21,373
+2027 18,833 23,218 20,091 21,449
+2028 19,070 23,294 20,036 21,547
+2029 19,177 23,389 20,120 21,572
+2030 19,187 23,434 20,298 21,493
+2031 19,099 23,488 20,425 21,525
+2032 19,085 23,554 20,429 21,652
+2033 19,283 23,623 20,458 21,760
+2034 19,356 23,698 20,422 21,770
+EXTREME WEATHER (90/10) FORECAST
+YEAR SPRING SUMMER FALL WINTER
+2019 19,991 24,326 21,654 22,121
+2020 19,795 24,161 21,518 22,078
+2021 19,772 24,126 21,533 22,009
+2022 19,897 24,204 21,603 22,107
+2023 19,925 24,225 21,648 22,154
+2024 19,972 24,255 21,708 22,207
+2025 19,955 24,338 21,764 22,234
+2026 20,003 24,383 21,813 22,280
+2027 20,060 24,431 21,877 22,305
+2028 20,206 24,553 21,969 22,381
+2029 20,292 24,644 22,062 22,456
+2030 20,327 24,694 22,114 22,477
+2031 20,337 24,796 22,178 22,504
+2032 20,423 24,845 22,247 22,544
+2033 20,522 24,960 22,331 22,587
+2034 20,588 25,053 22,419 22,641
+NNootteess::
+AAllll ffoorreeccaasstt vvaalluueess rreepprreesseenntt uunnrreessttrriicctteedd ppeeaakkss,, aafftteerr rreedduuccttiioonnss ffoorr ddiissttrriibbuutteedd ssoollaarr ggeenneerraattiioonn aanndd pprriioorr ttoo rreedduuccttiioonnss ffoorr llooaadd mmaannaaggeemmeenntt..
+SSpprriinngg sseeaassoonn iinnddiiccaatteess ppeeaakk ffrroomm MMaarrcchh,, AApprriill,, MMaayy..
+SSuummmmeerr sseeaassoonn iinnddiiccaatteess ppeeaakk ffrroomm JJuunnee,, JJuullyy,, AAuugguusstt..
+FFaallll sseeaassoonn iinnddiiccaatteess ppeeaakk ffrroomm SSeepptteemmbbeerr,, OOccttoobbeerr,, NNoovveemmbbeerr.. 71
+WWiinntteerr sseeaassoonn iinnddiiccaatteess ppeeaakk ffrroomm DDeecceemmbbeerr,, JJaannuuaarryy,, FFeebbrruuaarryy..

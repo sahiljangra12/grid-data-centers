@@ -1,0 +1,44 @@
+Weather - Annual Average 1994-2024 RCI Makeup
+35,000
+Avg Summer Daily Temp 73.1 Residential
+33%
+Commercial
+30,000 Avg Summer Max Temp 95.7 36%
+Avg Winter Daily Temp 28.0
+25,000
+Industrial
+Avg Winter Min Temp -7.3 32%
+20,000
+Zonal 10/15/20 Year Load Growth LDAs
+15,000 PJM WESTERN
+SUMMER 3.9% 2.6% 2.0%
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045 PJM RTO
+Delivery Year
+WINTER 5.6% 3.8% 3.0%
+Peak WN peak Forecast 2025 Forecast 2026
+Metropolitan Statistical Areas and Weather Stations
+ORD
+© 2026 Mapbox © OpenStreetMap
+)WM(
+daoL
+Summer Peak
+35,000
+30,000
+25,000
+20,000
+15,000
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+COMED Commonwealth Edison (COMED)
+n
+n
+Winter Peak
+n
+n
+MSA
+Chicago-Naperville-Schaumburg, IL Kankakee, IL
+COMED - Non-Metro Lake County, IL
+Elgin, IL Rockford, IL
+PJM © 2026 www.pjm.com │ For Public Use 29 │ Page

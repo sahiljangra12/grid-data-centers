@@ -1,0 +1,44 @@
+Jersey Central Power and Light (JCPL)
+7,500
+7,000
+6,500
+6,000
+5,500
+5,000
+4,500
+4,000
+1996 2001 2006 2011 2016 2021 2026 2031 2036
+Camden, NJ
+JCPL - Non-Metro
+Newark, NJ-PA
+Trenton, NJ
+)WM(
+daoL
+Summer Peak
+4,500
+4,000
+3,500
+3,000
+2,500
+1996 2001 2006 2011 2016 2021 2026 2031 2036
+)WM(
+daoL
+Weather - Annual Average 1994-2019 RCI Makeup
+Cooling Degree Days 1,190
+Heating Degree Days 3,557
+Temperature-Humidity Index 84.6
+Wind-Adjusted Temperature 12.0 46% 44%
+Residential Commercial
+Zonal 10/15 Year Load Growth
+SUMMER 0.5% 0.5% 10%
+Industrial
+WINTER 0.7% 0.7%
+LDAs
+EASTERN MID-ATLANTICFE-EASTPJM MID-ATLANTIC
+PJM RTO
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+EWR
+ACY
+© 2020 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2020 Forecast 2021
+11

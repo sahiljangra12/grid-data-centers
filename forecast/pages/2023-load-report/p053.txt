@@ -1,0 +1,46 @@
+Table B-6
+MONTHLY PEAK FORECAST SCALED to SEASONAL PEAK (MW) FOR
+FE-EAST AND PLGRP
+FE_EAST PLGRP
+Jan 2023 9,180 7,525
+Feb 2023 8,645 7,188
+Mar 2023 8,006 6,543
+Apr 2023 7,153 5,553
+May 2023 8,661 5,854
+Jun 2023 11,079 6,951
+Jul 2023 11,696 7,370
+Aug 2023 11,243 7,047
+Sep 2023 9,482 6,365
+Oct 2023 7,336 5,436
+Nov 2023 7,806 6,114
+Dec 2023 8,822 6,946
+FE_EAST PLGRP
+Jan 2024 9,202 7,524
+Feb 2024 8,823 7,275
+Mar 2024 7,986 6,537
+Apr 2024 7,242 5,672
+May 2024 8,670 5,889
+Jun 2024 10,925 6,894
+Jul 2024 11,673 7,379
+Aug 2024 11,202 7,030
+Sep 2024 9,580 6,369
+Oct 2024 7,399 5,445
+Nov 2024 7,721 6,041
+Dec 2024 8,859 7,007
+FE_EAST PLGRP
+Jan 2025 9,209 7,570
+Feb 2025 8,685 7,174
+Mar 2025 8,097 6,513
+Apr 2025 7,346 5,674
+May 2025 8,672 5,795
+Jun 2025 10,989 6,926
+Jul 2025 11,686 7,407
+Aug 2025 11,198 7,024
+Sep 2025 9,649 6,401
+Oct 2025 7,445 5,449
+Nov 2025 7,750 6,033
+Dec 2025 8,917 7,044
+Notes:
+All forecast values represent unrestricted peaks, after reductions for distributed solar generation, reductions for distributed battery storage, additions for plug-in electric vehicles, and prior to reductions for load management.
+FE_EAST contains JCPL, METED and PENLC zones. PLGRP contains PL and UGI zones.
+47

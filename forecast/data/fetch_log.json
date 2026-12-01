@@ -1,0 +1,180 @@
+{
+ "run_utc": "2026-12-01 07:57",
+ "pdfs": {
+  "2019-load-report.pdf": {
+   "ok": true,
+   "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2019-load-report.pdf",
+   "pages": 95,
+   "bytes": 6388171
+  },
+  "2020-load-report.pdf": {
+   "ok": true,
+   "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2020-load-report.pdf",
+   "pages": 89,
+   "bytes": 7109274
+  },
+  "2021-load-report.pdf": {
+   "ok": true,
+   "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2021-load-report.pdf",
+   "pages": 85,
+   "bytes": 7491553
+  },
+  "2022-load-report.pdf": {
+   "ok": true,
+   "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2022-load-report.pdf",
+   "pages": 88,
+   "bytes": 9123866
+  },
+  "2023-load-report.pdf": {
+   "ok": true,
+   "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2023-load-report.pdf",
+   "pages": 87,
+   "bytes": 7479191
+  },
+  "2024-load-report.pdf": {
+   "ok": true,
+   "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2024-load-report.pdf",
+   "pages": 88,
+   "bytes": 7189116
+  },
+  "2025-load-report.pdf": {
+   "ok": true,
+   "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2025-load-report.pdf",
+   "pages": 36,
+   "bytes": 6526158
+  },
+  "2026-load-report.pdf": {
+   "ok": true,
+   "url": "https://www.pjm.com/-/media/DotCom/library/reports-notices/load-forecast/2026-load-report.pdf",
+   "pages": 36,
+   "bytes": 8750526
+  },
+  "2026-load-forecast-accuracy-report.pdf": {
+   "ok": true,
+   "url": "https://www.pjm.com/-/media/DotCom/planning/res-adeq/load-forecast/2026-load-forecast-accuracy-report.pdf",
+   "pages": 32,
+   "bytes": 3960785
+  }
+ },
+ "eia_files": [
+  "EIA930_SUBREGION_2019_Jan_Jun.csv",
+  "EIA930_SUBREGION_2019_Jul_Dec.csv",
+  "EIA930_SUBREGION_2020_Jan_Jun.csv",
+  "EIA930_SUBREGION_2020_Jul_Dec.csv",
+  "EIA930_SUBREGION_2021_Jan_Jun.csv",
+  "EIA930_SUBREGION_2021_Jul_Dec.csv",
+  "EIA930_SUBREGION_2022_Jan_Jun.csv",
+  "EIA930_SUBREGION_2022_Jul_Dec.csv",
+  "EIA930_SUBREGION_2023_Jan_Jun.csv",
+  "EIA930_SUBREGION_2023_Jul_Dec.csv",
+  "EIA930_SUBREGION_2024_Jan_Jun.csv",
+  "EIA930_SUBREGION_2024_Jul_Dec.csv",
+  "EIA930_SUBREGION_2025_Jan_Jun.csv",
+  "EIA930_SUBREGION_2025_Jul_Dec.csv",
+  "EIA930_SUBREGION_2026_Jan_Jun.csv",
+  "EIA930_SUBREGION_2026_Jul_Dec.csv"
+ ],
+ "eia_cleaning": {
+  "AE": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "AEP": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "AP": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "ATSI": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "BC": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "CE": {
+   "hours_reported": 69043,
+   "hours_flagged": 2,
+   "share_flagged_pct": 0.003
+  },
+  "DAY": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "DEOK": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "DOM": {
+   "hours_reported": 69043,
+   "hours_flagged": 2,
+   "share_flagged_pct": 0.003
+  },
+  "DPL": {
+   "hours_reported": 69043,
+   "hours_flagged": 1,
+   "share_flagged_pct": 0.001
+  },
+  "DUQ": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "EKPC": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "JC": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "ME": {
+   "hours_reported": 69043,
+   "hours_flagged": 2,
+   "share_flagged_pct": 0.003
+  },
+  "PE": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "PEP": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "PL": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "PN": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "PS": {
+   "hours_reported": 69043,
+   "hours_flagged": 0,
+   "share_flagged_pct": 0.0
+  },
+  "RECO": {
+   "hours_reported": 69043,
+   "hours_flagged": 8897,
+   "share_flagged_pct": 12.886
+  }
+ },
+ "eia_last_hour_et": "2026-11-28 23:00:00-05:00"
+}

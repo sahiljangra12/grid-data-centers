@@ -1,0 +1,56 @@
+UGI Energy Services (UGI)
+280
+260
+240
+220
+200
+180
+160
+140
+120
+100
+80
+60
+40
+20
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+Scranton--Wilkes-Barre--Hazleton, PA
+)WM(
+daoL
+Summer Peak
+300
+280
+260
+240
+220
+200
+180
+160
+140
+120
+100
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+)WM(
+daoL
+Weather - Annual Average 1994-2022 RCI Makeup
+Avg Summer Daily Temp 70.6
+Avg Summer Max Temp 93.2
+Avg Winter Daily Temp 30.1 32%
+Commercial
+Avg Winter Min Temp -1.0
+58%
+Zonal 10/15 Year Load Growth
+Residential
+11%
+SUMMER 0.3% 0.5% Industrial
+WINTER 0.2% 0.3%
+LDAs
+CENTRAL MID-ATLANTICPJM MID-ATLANTICPJM RTO
+PLGRPWESTERN MID-ATLANTIC
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+AVP
+© 2024 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2023 Forecast 2024
+19

@@ -1,0 +1,38 @@
+Duke Energy Ohio and Kentucky (DEOK)
+6,500
+6,000
+5,500
+5,000
+4,500
+4,000
+1996 2001 2006 2011 2016 2021 2026 2031 2036
+Cincinnati, OH-KY-IN
+DEOK - Non-Metro
+)WM(
+daoL
+Summer Peak
+5,500
+5,000
+4,500
+4,000
+3,500
+3,000
+1996 2001 2006 2011 2016 2021 2026 2031 2036
+)WM(
+daoL
+Weather - Annual Average 1994-2019 RCI Makeup
+Cooling Degree Days 1,097
+Heating Degree Days 3,808
+Temperature-Humidity Index 83.8 36% 39%
+Wind-Adjusted Temperature 7.9 Residential Commercial
+Zonal 10/15 Year Load Growth
+SUMMER 0.6% 0.5% 25%
+Industrial
+WINTER 0.5% 0.4%
+LDAs
+PJM RTOPJM WESTERN
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+CVG
+© 2020 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2020 Forecast 2021
+25

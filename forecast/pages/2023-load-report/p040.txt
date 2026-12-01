@@ -1,0 +1,44 @@
+Table B-1 (continued)
+SUMMER PEAK LOAD (MW) AND GROWTH RATES FOR
+EACH PJM MID-ATLANTIC ZONE AND GEOGRAPHIC REGION
+2034 - 2038
+Annual
+Growth Rate
+2034 2035 2036 2037 2038 (15 yr)
+AE 2,407 2,399 2,399 2,399 2,402 ( 0.4%)
+-0.5% -0.3% 0.0% 0.0% 0.1%
+BGE 6,005 5,975 5,966 5,972 5,972 ( 0.5%)
+-0.9% -0.5% -0.2% 0.1% 0.0%
+DPL 3,653 3,649 3,651 3,655 3,660 ( 0.4%)
+-0.4% -0.1% 0.1% 0.1% 0.1%
+JCPL 5,810 5,794 5,816 5,839 5,864 ( 0.2%)
+-0.3% -0.3% 0.4% 0.4% 0.4%
+METED 3,118 3,124 3,140 3,156 3,171 0.3%
+0.2% 0.2% 0.5% 0.5% 0.5%
+PECO 8,588 8,593 8,611 8,633 8,656 0.1%
+-0.0% 0.1% 0.2% 0.3% 0.3%
+PENLC 2,780 2,772 2,777 2,778 2,774 ( 0.2%)
+-0.4% -0.3% 0.2% 0.0% -0.1%
+PEPCO 6,198 6,200 6,240 6,273 6,298 0.1%
+-0.0% 0.0% 0.6% 0.5% 0.4%
+PL 7,236 7,233 7,286 7,317 7,342 0.2%
+-0.2% -0.0% 0.7% 0.4% 0.3%
+PS 9,482 9,392 9,427 9,524 9,566 ( 0.2%)
+-0.2% -0.9% 0.4% 1.0% 0.4%
+RECO 415 415 417 420 422 0.1%
+-0.2% 0.0% 0.5% 0.7% 0.5%
+UGI 188 188 188 188 187 ( 0.3%)
+-0.5% 0.0% 0.0% 0.0% -0.5%
+DIVERSITY - MID-ATLANTIC(-) 1,865 1,784 1,851 1,600 1,654
+PJM MID-ATLANTIC 54,015 53,950 54,067 54,554 54,660 ( 0.1%)
+-0.6% -0.1% 0.2% 0.9% 0.2%
+FE-EAST 11,448 11,445 11,471 11,497 11,523 ( 0.1%)
+-0.3% -0.0% 0.2% 0.2% 0.2%
+PLGRP 7,424 7,421 7,472 7,498 7,518 0.1%
+-0.2% -0.0% 0.7% 0.3% 0.3%
+Notes:
+All forecast values are non-coincident as estimated by PJM staff.
+All forecast values represent unrestricted peaks, after reductions for distributed solar generation, reductions for distributed battery storage, additions for plug-in electric vehicles, and prior to reductions for load management.
+All average growth rates are calculated from the first year of the forecast (2023).
+34
+Summer season indicates peak from June, July, August.

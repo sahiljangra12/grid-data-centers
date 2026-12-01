@@ -1,0 +1,42 @@
+The EKPC forecast has been adjusted to account for a peak
+o
+shaving program that commenced in the 2023 DY;
+The AEP, ATSI, DAYTON, DEOK, PL, and PENLC forecasts
+o
+have been adjusted to account for Non-Retail Behind-the-Meter
+Generation (NRBTMG) transitioning to participation as Demand
+Response in the Reliability Pricing Model.
+• Summer peak load growth for the PJM RTO is projected to average 1.6%
+per year over the next 10-year period and 1.6% over the next 15 years.
+The PJM RTO summer peak is forecasted to be 176,822 MW in 2034, a
+10-year increase of 25,575 MW, and reaches 190,752 MW in 2039, a 15-
+year increase of 39,505 MW. Annualized 10-year growth rates for
+individual zones range from 0% to 5.5%; median of 0.5%.
+• Winter peak load growth for PJM RTO is projected to average 1.9%
+per year over the next 10-year period, and 1.8% over the next 15-
+years. The PJM RTO winter peak load in 2033/34 is forecasted to be
+163,069 MW, a 10-year increase of 28,410 MW, and reaches 176,195
+MW in 2038/39, a 15-year increase of 41,536 MW. Annualized 10-
+year growth rates for individual zones range from 0 % to 5.0%;
+median of 0.7%.
+• Net energy for load growth for PJM RTO is projected to average 2.3%
+per year over the next 10-year period, and 2.2% over the next 15-years.
+Total PJM RTO energy is forecasted to be 1,021,955 GWh in 2034, a
+10-year increase of 208,627 GWh, and reaches 1,120,928 GWh in 2039,
+a 15-year increase of 307,600 GWh. Annualized 10- year growth rates
+for individual zones range from 0.1% to 7.3%; median of 0.7%.
+• Compared to the 2023 Load Report, the 2024 PJM RTO summer peak
+forecast shows the following changes for three years of interest:
+The next delivery year – 2024 +1,510 MW (1.0%)
+o
+The next RPM auction year – 2025 +2,569 MW (1.7%)
+o
+The next RTEP study year – 2029 +8,758 MW (5.6%)
+o
+NOTE:
+Unless noted otherwise, all peak and energy values are non-coincident, unrestricted peaks, which
+represent the peak load or net energy after reductions for distributed solar generation and
+battery storage (in summer peak), additions for plug-in electric vehicles, and prior to
+reductions for load management impacts.
+All compound growth rates are calculated from the first year of the forecast.
+2

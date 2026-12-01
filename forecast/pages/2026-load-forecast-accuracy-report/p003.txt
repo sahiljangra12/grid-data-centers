@@ -1,0 +1,25 @@
+Load Forecast Accuracy Report – May 2026
+TO Zones and Subzones
+Abbreviation Zone Name Date Incorporated
+AE Atlantic Electric zone
+AEP American Electric Power zone Oct. 1, 2004
+APP Appalachian Power, sub-zone of AEP
+APS Allegheny Power zone April 1, 2002
+ATSI American Transmission Systems, Inc. zone June 1, 2011
+BGE Baltimore Gas & Electric zone
+CEI Cleveland Electric Illuminating, sub-zone of ATSI
+COMED Commonwealth Edison zone May 1, 2004
+CSP Columbus Southern Power, sub-zone of AEP
+DAY Dayton Power & Light zone Oct. 1, 2004
+DEOK Duke Energy Ohio/Kentucky zone January 1, 2012
+DLCO Duquesne Lighting Company zone January 1, 2005
+DOM Dominion Virginia Power zone May 1, 2005
+DPL Delmarva Power & Light zone
+EKPC East Kentucky Power Cooperative zone June 1, 2013
+The combination of FirstEnergy's Jersey Central Power & Light,
+FE-East
+Metropolitan Edison, and Pennsylvania Electric zones (formerly GPU)
+INM Indiana Michigan Power, sub-zone of AEP
+JCP&L Jersey Central Power & Light zone
+KP Kentucky Power, sub-zone of AEP
+PJM © 2026 www.pjm.com | For Public Use 1 | Page

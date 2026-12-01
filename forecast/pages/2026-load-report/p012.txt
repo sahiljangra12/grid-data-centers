@@ -1,0 +1,51 @@
+Weather - Annual Average 1994-2024 RCI Makeup
+80,000
+Avg Summer Daily Temp 74.8
+41% 40%
+70,000 Avg Summer Max Temp 96.3 Residential Commercial
+Avg Winter Daily Temp 35.2
+60,000 19%
+Avg Winter Min Temp 6.7 Industrial
+50,000
+40,000
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045 Zones
+Delivery Year
+AEBGEDPLJCPLMETEDPECOPENLCPEPCOPLPSRECOUGI
+Metropolitan Statistical Areas and Weather Stations
+ERI
+IIPPTT AVP
+AABBEE EEEWWWRRR
+MDT
+PPHHLL
+ILG
+AACCYY
+BWI
+DCA
+WAL
+© 2026 Mapbox © OpenStreetMap
+)WM(
+daoL
+Summer Peak
+70,000
+60,000
+50,000
+40,000
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+PJM Mid-Atlantic (MAAC)
+PJM MID-ATLANTIC
+n
+Zonal 10/15/20 Year Load Growth
+SUMMER 2.2% 1.8% 1.6%
+WINTER 2.8% 2.2% 1.9%
+n
+Peak WN peak Forecast 2025 Forecast 2026
+Winter Peak
+n
+LDAs
+n
+CENTRAL MID-ATLANTICEASTERN MID-ATLANTICSOUTHERN MID-ATLANTIC
+WESTERN MID-ATLANTIC
+PJM © 2026 www.pjm.com │ For Public Use 10 │ Page

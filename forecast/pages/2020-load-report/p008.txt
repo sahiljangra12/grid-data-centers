@@ -1,0 +1,16 @@
+reaches 857,016 GWh in 2035, a 15-year increase of 74,061 GWh. Annualized 10-
+year growth rates for individual zones range from -0.6% to 1.5%.
+• Compared to the 2019 Load Report, the 2019 PJM RTO summer peak forecast shows
+the following changes for three years of interest:
+The next delivery year – 2020 -2,778 MW (-1.9%)
+o
+The next RPM auction year – 2023 -956 MW (-0.6%)
+o
+The next RTEP study year – 2025 -673 MW (-0.4%)
+o
+NOTE:
+Unless noted otherwise, all peak and energy values are non-coincident, unrestricted peaks, which represent
+the peak load or net energy after reductions for distributed solar generation, additions for plug-in electric
+vehicles, and prior to reductions for load management impacts.
+All compound growth rates are calculated from the first year of the forecast.
+3

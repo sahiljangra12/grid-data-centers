@@ -1,0 +1,40 @@
+PJM Southern Mid-Atlantic (S-MAAC)
+15,000
+14,000
+13,000
+12,000
+11,000
+10,000
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+)WM(
+daoL
+Summer Peak
+14,000
+12,000
+10,000
+8,000
+6,000
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+)WM(
+daoL
+Weather - Annual Average 1993-2021 RCI Makeup
+Avg Summer Daily Temp 77.0
+Avg Summer Max Temp 98.1
+Avg Winter Daily Temp 37.8
+Avg Winter Min Temp 10.2
+41% Zonal 10/15 Year Load Growth
+Residential
+SUMMER -0.3% -0.2%
+56%
+WINTER 0.1% 0.1% Commercial
+Zones 3%
+Industrial
+BGE PEPCO
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+BWI
+DCA
+© 2022 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2022 Forecast 2023
+6

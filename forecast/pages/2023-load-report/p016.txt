@@ -1,0 +1,45 @@
+Delmarva Power and Light (DPL)
+5,000
+4,500
+4,000
+3,500
+3,000
+2,500
+2,000
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+Dover, DE
+DPL - Non-Metro
+Salisbury, MD-DE
+Wilmington, DE-MD-NJ
+)WM(
+daoL
+Summer Peak
+4,500
+4,000
+3,500
+3,000
+2,500
+2,000
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+)WM(
+daoL
+Weather - Annual Average 1993-2021 RCI Makeup
+Avg Summer Daily Temp 75.5
+Avg Summer Max Temp 95.1
+Avg Winter Daily Temp 37.0 37%
+Avg Winter Min Temp 9.7 47% Commercial
+Residential
+Zonal 10/15 Year Load Growth
+SUMMER -0.5% -0.4% 16%
+Industrial
+WINTER 0.2% 0.2%
+LDAs
+EASTERN MID-ATLANTICPJM MID-ATLANTICPJM RTO
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+ILG
+WAL
+© 2022 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2022 Forecast 2023
+10

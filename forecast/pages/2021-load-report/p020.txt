@@ -1,0 +1,48 @@
+Potomac Electric Power (PEPCO)
+8,000
+7,500
+7,000
+6,500
+6,000
+5,500
+5,000
+4,500
+4,000
+1996 2001 2006 2011 2016 2021 2026 2031 2036
+California-Lexington Park, MD
+PEPCO - Non-Metro
+Washington-Arlington-Alexandria, DC-VA-MD-WV
+)WM(
+daoL
+Summer Peak
+7,000
+6,500
+6,000
+5,500
+5,000
+4,500
+4,000
+3,500
+3,000
+1996 2001 2006 2011 2016 2021 2026 2031 2036
+)WM(
+daoL
+Weather - Annual Average 1994-2019 RCI Makeup
+Cooling Degree Days 1,531
+Heating Degree Days 2,923
+Temperature-Humidity Index 85.3
+37%
+Wind-Adjusted Temperature 17.3 Residential
+Zonal 10/15 Year Load Growth 61%
+Commercial
+2%
+SUMMER -1.2% -1.2% Industrial
+WINTER -0.1% -0.2%
+LDAs
+CENTRAL MID-ATLANTICPJM MID-ATLANTICPJM RTO
+SOUTHERN MID-ATLANTIC
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+DCA
+© 2020 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2020 Forecast 2021
+15

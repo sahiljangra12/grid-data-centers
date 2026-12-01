@@ -1,0 +1,13 @@
+Long-Term Load Forecast Report – January 2025
+Executive Summary
+This report presents an independent load forecast prepared by PJM staff.
+• The report includes a 20 year long-term forecasts of peak loads, net energy, load management, distributed solar
+generation, plug-in electric vehicles, and battery storage for each PJM zone, region, locational deliverability area
+(LDA), and the total RTO.
+• New to the report this year is a table for the total load associated with adjustments to summer peak loads (Table B-9b
+available on the PJM Website). All tables are now provided in excel format for ease of use.
+• Residential, Commercial, and Industrial sector models were estimated with data from 2014 through 2023. Hourly
+models were estimated with data from 2015 to August 2024. Weather scenarios were simulated with data from years
+1993 through 2023, generating 403 scenarios.
+• The economic forecast used was Moody’s Analytics’ September 2024 release.
+PJM © 2025 www.pjm.com | For Public Use 4 | Page

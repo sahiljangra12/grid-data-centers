@@ -1,0 +1,31 @@
+TTaabbllee FF--11
+PPJJMM RRTTOO HHIISSTTOORRIICCAALL PPEEAAKKSS
+((MMWW))
+SUMMER
+YEAR NORMALIZED BASE NORMALIZED COOLING NORMALIZED TOTAL UNRESTRICTED PEAK PEAK DATE TIME
+1998 133,275 Tuesday, July 21, 1998 17:00
+1999 141,491 Friday, July 30, 1999 17:00
+2000 91,068 47,677 138,745 131,798 Wednesday, August 9, 2000 17:00
+2001 92,110 50,230 142,340 150,924 Thursday, August 9, 2001 16:00
+2002 92,687 54,158 146,845 150,826 Thursday, August 1, 2002 17:00
+2003 93,650 53,125 146,775 145,227 Thursday, August 21, 2003 17:00
+2004 95,225 53,510 148,735 139,279 Tuesday, August 3, 2004 17:00
+2005 95,846 59,127 154,973 155,257 Tuesday, July 26, 2005 16:00
+2006 95,311 62,380 157,691 166,929 Wednesday, August 2, 2006 17:00
+2007 96,738 63,008 159,746 162,035 Wednesday, August 8, 2007 16:00
+2008 97,213 62,829 160,042 150,622 Monday, June 9, 2008 17:00
+2009 94,732 57,483 152,215 145,112 Monday, August 10, 2009 16:00
+2010 93,191 61,400 154,591 157,247 Wednesday, July 7, 2010 17:00
+2011 93,397 60,235 153,632 165,524 Thursday, July 21, 2011 17:00
+2012 93,024 61,325 154,349 158,219 Tuesday, July 17, 2012 17:00
+2013 92,558 57,585 150,143 159,149 Thursday, July 18, 2013 17:00
+2014 91,934 58,607 150,541 141,509 Tuesday, June 17, 2014 18:00
+2015 91,214 58,946 150,160 143,579 Tuesday, July 28, 2015 17:00
+2016 89,900 60,394 150,294 152,069 Thursday, August 11, 2016 16:00
+2017 88,999 58,056 147,055 145,434 Wednesday, July 19, 2017 18:00
+2018 89,895 57,555 147,450 150,565 Tuesday, August 28, 2018 17:00
+NNootteess::
+NNoorrmmaalliizzeedd vvaalluueess ffoorr 22000000 -- 22001188 aarree ccaallccuullaatteedd bbyy PPJJMM ssttaaffff uussiinngg aa mmeetthhooddoollooggyy ddeessccrriibbeedd iinn MMaannuuaall 1199..
+NNoorrmmaalliizzeedd bbaassee vvaalluueess aarree ccaallccuullaatteedd bbyy PPJJMM ssttaaffff uussiinngg aa ttwwoo--ppeerriioodd aavveerraaggee ooff ppeeaakk llooaaddss oonn nnoonn--hheeaattiinngg//nnoonn--ccoooolloonngg ddaayyss..
+AAllll ttiimmeess aarree sshhoowwnn iinn hhoouurr eennddiinngg EEaasstteerrnn PPrreevvaaiilliinngg TTiimmee aanndd hhiissttoorriicc ppeeaakk vvaalluueess rreefflleecctt ccuurrrreenntt mmeemmbbeerrsshhiipp ooff tthhee PPJJMM RRTTOO..
+86

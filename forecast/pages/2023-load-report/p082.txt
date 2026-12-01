@@ -1,0 +1,45 @@
+Table E-3
+MONTHLY NET ENERGY FORECAST (GWh) FOR
+FE-EAST AND PLGRP
+FE_EAST PLGRP
+Jan 2023 5,126 4,158
+Feb 2023 4,478 3,618
+Mar 2023 4,585 3,632
+Apr 2023 3,960 3,033
+May 2023 4,170 3,083
+Jun 2023 4,720 3,323
+Jul 2023 5,465 3,778
+Aug 2023 5,326 3,678
+Sep 2023 4,360 3,133
+Oct 2023 4,163 3,113
+Nov 2023 4,289 3,343
+Dec 2023 4,920 3,852
+FE_EAST PLGRP
+Jan 2024 5,153 4,176
+Feb 2024 4,736 3,808
+Mar 2024 4,543 3,600
+Apr 2024 4,010 3,069
+May 2024 4,172 3,085
+Jun 2024 4,685 3,302
+Jul 2024 5,495 3,808
+Aug 2024 5,309 3,671
+Sep 2024 4,366 3,139
+Oct 2024 4,197 3,137
+Nov 2024 4,282 3,336
+Dec 2024 4,937 3,863
+FE_EAST PLGRP
+Jan 2025 5,170 4,187
+Feb 2025 4,493 3,629
+Mar 2025 4,562 3,617
+Apr 2025 4,012 3,072
+May 2025 4,162 3,082
+Jun 2025 4,701 3,321
+Jul 2025 5,510 3,829
+Aug 2025 5,291 3,663
+Sep 2025 4,394 3,163
+Oct 2025 4,206 3,143
+Nov 2025 4,279 3,332
+Dec 2025 4,978 3,890
+Notes:
+All forecast values represent metered energy, after reductions for distributed solar generation, reductions for distributed battery storage, and additions for plug-in electric vehicles.
+76

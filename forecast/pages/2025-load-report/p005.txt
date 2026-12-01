@@ -1,0 +1,15 @@
+Long-Term Load Forecast Report – January 2025
+Glossary
+Term / Abbreviation Definition
+Devices that enable generated energy to be stored and then released at a later time.
+Battery Storage
+(Also Battery Energy Storage System – BESS)
+Contractually Interruptible Load Management from customers responding to direction from a control center
+Cooling Load The weather-sensitive portion of summer peak load
+Direct Control Load Management achieved directly by a signal from a control center
+Heating Load The weather-sensitive portion of winter peak load
+Net Energy Net Energy for Load, measured as net generation of main generating units plus energy receipts minus energy deliveries
+PRD Price Responsive Demand
+Unrestricted Peak Peak load prior to any reduction for load management or voltage reduction.
+Zone Areas within the PJM Control Area, as defined in the PJM Reliability Assurance Agreement
+PJM © 2025 www.pjm.com | For Public Use 3 | Page

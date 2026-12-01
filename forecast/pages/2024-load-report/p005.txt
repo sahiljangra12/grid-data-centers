@@ -1,0 +1,27 @@
+TERMS AND ABBREVIATIONS USED IN THIS REPORT
+AE Atlantic Electric zone
+AEP American Electric Power zone (incorporated 10/1/2004)
+APP Appalachian Power, sub-zone of AEP
+APS Allegheny Power zone (incorporated 4/1/2002)
+ATSI American Transmission Systems, Inc. zone (incorporated 6/1/2011)
+Battery Storage (Also Battery Energy Storage System – BESS) Devices that enable generated
+energy to be stored and then released at a later time
+BGE Baltimore Gas & Electric zone
+CEI Cleveland Electric Illuminating, sub-zone of ATSI
+COMED Commonwealth Edison zone (incorporated 5/1/2004)
+Contractually Interruptible Load Management from customers responding to direction from a control center
+Cooling Load The weather-sensitive portion of summer peak load
+CSP Columbus Southern Power, sub-zone of AEP
+Direct Control Load Management achieved directly by a signal from a control center
+DAY Dayton Power & Light zone (incorporated 10/1/2004)
+DEOK Duke Energy Ohio/Kentucky zone (incorporated 1/1/2012)
+DLCO Duquesne Lighting Company zone (incorporated 1/1/2005)
+DOM Dominion Virginia Power zone (incorporated 5/1/2005)
+DPL Delmarva Power & Light zone
+EKPC East Kentucky Power Cooperative zone (incorporated 6/1/2013)
+FE-East The combination of FirstEnergy's Jersey Central Power & Light, Metropolitan
+Edison, and Pennsylvania Electric zones (formerly GPU)
+Heating Load The weather-sensitive portion of winter peak load
+INM Indiana Michigan Power, sub-zone of AEP
+JCPL Jersey Central Power & Light zone
+KP Kentucky Power, sub-zone of AEP

@@ -1,0 +1,59 @@
+9,500
+9,000
+8,500
+8,000
+7,500
+7,000
+6,500
+6,000
+5,500
+5,000
+4,500
+4,000
+3,500 LDAs
+19952000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+EASTERN MID-ATLANTICGPUPJM MID-ATLANTICPJM RTO
+Delivery Year
+Metropolitan Statistical Areas and Weather Stations
+EWR
+ACY
+© 2025 Mapbox © OpenStreetMap
+MSA
+Camden, NJ
+JCPL - Non-Metro
+Newark, NJ-PA
+Trenton, NJ
+)WM(
+daoL
+Summer Peak
+8,000
+7,500
+7,000
+6,500
+6,000
+5,500
+5,000
+4,500
+4,000
+3,500
+3,000
+2,500
+19952000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+Jersey Central Power and Light (JCPL)
+Weather - Annual Average 1993-2023 RCI Makeup
+Avg Summer Daily Temp 75.7
+Avg Summer Max Temp 98.1
+Avg Winter Daily Temp 36.1 42%
+48% Commercial
+Residential
+Avg Winter Min Temp 7.5
+Zonal 10/15/20 Year Load Growth
+9%
+SUMMER 0.5% 0.7% 0.8% Industrial
+WINTER 3.9% 3.6% 3.3%
+Winter Peak
+Peak WN peak Forecast 2024 Forecast 2025
+PJM © 2025 www.pjm.com | For Public Use 17 | Page

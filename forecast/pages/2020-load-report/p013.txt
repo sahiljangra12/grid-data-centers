@@ -1,0 +1,38 @@
+PJM Southern Mid-Atlantic
+15,000
+14,000
+13,000
+12,000
+11,000
+10,000
+2001 2006 2011 2016 2021 2026 2031 2036
+)WM(
+daoL
+Summer Peak
+14,000
+12,000
+10,000
+8,000
+6,000
+2001 2006 2011 2016 2021 2026 2031 2036
+)WM(
+daoL
+Weather - Annual Average 1994-2018 RCI Makeup
+Cooling Degree Days 1,374
+Heating Degree Days 3,177
+Temperature-Humidity Index 85.0 39%
+Residential
+Wind-Adjusted Temperature 17.0
+57%
+Zonal 10/15 Year Load Growth Commercial
+3%
+SUMMER -0.2% -0.2% Industrial
+WINTER 0.5% 0.3%
+Zones
+BGE PEPCO
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+BWI
+DCA
+© 2019 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2019 Forecast 2020
+8

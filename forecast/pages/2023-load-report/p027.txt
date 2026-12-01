@@ -1,0 +1,55 @@
+Allegheny Power Systems (APS)
+11,000
+10,500
+10,000
+9,500
+9,000
+8,500
+8,000
+7,500
+7,000
+6,500
+6,000
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+APS - Non-metro Morgantown, WV
+Chambersburg-Waynesboro, PA Parkersburg-Vienna, WV
+Cumberland, MD-WV State College, PA
+Hagerstown-Martinsburg, MD-WV Winchester, VA-WV
+)WM(
+daoL
+Summer Peak
+11,000
+10,500
+10,000
+9,500
+9,000
+8,500
+8,000
+7,500
+7,000
+6,500
+6,000
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+)WM(
+daoL
+Weather - Annual Average 1993-2021 RCI Makeup
+Avg Summer Daily Temp 72.8
+Avg Summer Max Temp 92.7
+21%
+Avg Winter Daily Temp 32.9 Commercial 38%
+Avg Winter Min Temp 2.3 Residential
+Zonal 10/15 Year Load Growth
+41%
+SUMMER 0.8% 0.6%
+Industrial
+WINTER 1.1% 0.8%
+LDAs
+PJM RTOPJM WESTERN
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+PIT
+IAD
+© 2022 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2022 Forecast 2023
+21

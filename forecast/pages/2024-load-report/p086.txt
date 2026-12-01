@@ -1,0 +1,35 @@
+Table F-1
+PJM RTO HISTORICAL PEAKS
+(MW)
+WINTER
+YEAR NORMALIZED TOTAL UNRESTRICTED PEAK PEAK DATE TIME
+97/98 103,231 Wednesday, January 14, 1998 19:00
+98/99 116,086 Tuesday, January 5, 1999 19:00
+99/00 118,435 Thursday, January 27, 2000 20:00
+00/01 118,046 Wednesday, December 20, 2000 19:00
+01/02 112,217 Wednesday, January 2, 2002 19:00
+02/03 129,965 Thursday, January 23, 2003 19:00
+03/04 122,424 Friday, January 23, 2004 9:00
+04/05 131,234 Monday, December 20, 2004 19:00
+05/06 126,777 Wednesday, December 14, 2005 19:00
+06/07 136,804 Monday, February 5, 2007 20:00
+07/08 128,368 Wednesday, January 2, 2008 19:00
+08/09 134,077 Friday, January 16, 2009 19:00
+09/10 125,350 Monday, January 4, 2010 19:00
+10/11 132,315 Tuesday, December 14, 2010 19:00
+11/12 124,506 Tuesday, January 3, 2012 19:00
+12/13 128,810 Tuesday, January 22, 2013 19:00
+13/14 141,866 Tuesday, January 7, 2014 19:00
+14/15 130,759 142,856 Friday, February 20, 2015 8:00
+15/16 131,217 129,540 Tuesday, January 19, 2016 8:00
+16/17 130,755 130,825 Thursday, December 15, 2016 19:00
+17/18 131,191 137,212 Friday, January 5, 2018 19:00
+18/19 130,605 137,618 Thursday, January 31, 2019 8:00
+19/20 131,223 120,272 Thursday, December 19, 2019 8:00
+20/21 130,059 117,012 Friday, January 29, 2021 9:00
+21/22 132,636 128,882 Thursday, January 27, 2022 8:00
+22/23 133,059 134,951 Friday, December 23, 2022 19:00
+Notes:
+Normalized values for 2014/15 - 2022/23 are calculated by PJM staff using a methodology described in Manual 19.
+All times are shown in hour ending Eastern Prevailing Time and historic peak values reflect current membership of the PJM RTO.
+80

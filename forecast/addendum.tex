@@ -1,0 +1,57 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage[sc]{mathpazo}\linespread{1.02}
+\usepackage[a4paper,margin=1.55cm,top=1.3cm,bottom=1.3cm]{geometry}
+\usepackage{amsmath,booktabs,enumitem,microtype,xcolor,titlesec}
+\definecolor{linkblue}{HTML}{1F4E9A}
+\usepackage[colorlinks=true,urlcolor=linkblue,linkcolor=linkblue]{hyperref}
+\setlist{itemsep=1pt,topsep=2pt,leftmargin=1.3em}
+\titleformat{\section}{\normalsize\bfseries}{\thesection.}{0.4em}{}
+\titlespacing*{\section}{0pt}{7pt}{2pt}
+\pagestyle{empty}\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\begin{document}\small
+\begin{center}
+{\large\bfseries Did the forecast load arrive? Stage 2: data, sample rules and a pre-estimation addendum\par}
+\vspace{3pt}{\small Written before any estimation \quad$\cdot$\quad Sahil, MSE Data Science, Johns Hopkins University \quad$\cdot$\quad 1 December 2026}
+\end{center}
+
+This note completes plan weeks 1--4: the literature check and the extraction and reconciliation of every forecast vintage. It fixes the sample and treatment rules and amends the inference plan, all \emph{before} adjusted and unadjusted zones are compared. No hypothesis has been tested.
+
+\section{Literature check}
+The closest academic work is \href{https://doi.org/10.1016/j.enpol.2018.04.060}{Carvallo et al.\ (2018, \emph{Energy Policy})}: long-term forecasts at 12 Western utilities mostly overestimated energy and peak growth, largely through optimistic economic assumptions. That predates data centers and has no comparison group. PJM's own May 2026 accuracy reports use internal large-load data for one year. The market monitor prices the \emph{inclusion} of forecast data-center load in auctions (\$5.7 billion in the 2028/29 auction alone), not the \emph{error} in it. I found no study that tests PJM's January zonal forecast vintages against independently metered demand with a comparison group. The gap in the plan stands. Notes and sources: \texttt{forecast/literature.md}.
+
+\section{What was built}
+\begin{itemize}
+\item \textbf{Forecasts.} All eight January reports (2019--2026), tables E-1 (annual net energy), B-1 (summer peak) and B-9 (adjustments to summer peak): 9{,}116 values (zones plus PJM's regional totals) in \texttt{forecast/data/pjm\_forecasts.csv}, each traced to its page or sheet. 2019--2024 come from the PDFs, 2025--2026 from PJM's Excel tables.
+\item \textbf{Parse check.} In every vintage and year, E-1 zones sum exactly to PJM's printed Mid-Atlantic and RTO totals. B-9 zones match the printed pages; the B-9 RTO row differs from the zone sum by up to 171\,MW in 2020--2022 because PJM reports it coincident (diversity-adjusted), not as a sum.
+\item \textbf{Realized load.} EIA-930 hourly demand for 20 PJM sub-regions, January 2019 to 28 November 2026, cleaned with the main study's filter. The filter matters: without it, corrupt values in Dominion's 2021 raw data make Dominion 80\% of PJM's energy that year (the filter removes 2 Dominion hours in total). Energy is mean load times hours in the calendar year (Eastern time). Only complete years, 2019--2025, enter the panel.
+\item \textbf{Panel.} 532 zone\,$\times$\,vintage\,$\times$\,target-year rows across 19 zones and 7 vintages, horizons 0--6: \texttt{forecast/data/panel.csv}, with checks in \texttt{panel\_checks.json}. No outcome is missing.
+\end{itemize}
+
+\section{Sample rules (fixed now)}
+\begin{enumerate}[label=R\arabic*.]
+\item \emph{Crosswalk.} PJM names map one-to-one to EIA codes (APS$\to$AP, BGE$\to$BC, COMED$\to$CE, DAYTON$\to$DAY, DLCO$\to$DUQ, JCPL$\to$JC, METED$\to$ME, PECO$\to$PE, PENLC$\to$PN, PEPCO$\to$PEP; others identical). PJM's PL forecast is matched to EIA's PL alone, without UGI.
+\item \emph{Excluded:} UGI and OVEC (no separate EIA series) and RECO (EIA coverage 51\% after cleaning, below the 95\% rule; 13\% of its hours are flagged).
+\item \emph{Boundary offsets.} EIA and PJM define some zones differently, so levels differ: East Kentucky (EKPC) runs 16\% above PJM's figure in every pre-2022 vintage (18.5, 14.1, 15.7\%). A constant offset is absorbed by the zone effect $\alpha_z$, so EKPC stays in. This resolves the 25\% mismatch noted in the plan. Offsets are least stable for PL ($-9.5\%$ in 2020, a warm winter in a heating-heavy zone) and Dominion. A robustness check drops zones whose pre-2022 offset has a standard deviation above 3 points.
+\end{enumerate}
+
+\section{Treatment (fixed now, chosen from B-9 alone)}
+B-9 does not label the cause of an adjustment, and before 2022 its entries are small and of both signs (load management, voltage programs). Two definitions, both read for the same vintage and target year:
+\begin{itemize}
+\item \textbf{Primary, a dose:} $d_{zvt} = \max(\text{B-9}_{zvt},0)\,/\,\text{B-1}_{zvt}$, the share of the forecast peak added by adjustments. Positive in 86 cells across 11 zones; maximum 16.5\% (Dominion, 2023 vintage, 2025).
+\item \textbf{Secondary, binary:} $d_{zvt}\ge 5\%$. This flags 16 cells: Dominion (12), AEP (2) and APS (2, from 2020-vintage adjustments made before the data-center era).
+\end{itemize}
+
+\section{Amendment: what the data can identify today}
+The plan's regression is unchanged, but the panel shows that through 2025 the treatment rests on very few zones. Only Dominion, AEP and APS ever reach the 5\% line, and nearly all large doses are Dominion's. A wild cluster bootstrap over 19 zones is unreliable with one to three treated clusters (MacKinnon and Webb, 2017). Decided before estimation:
+\begin{enumerate}[label=A\arabic*.]
+\item Primary inference is \textbf{randomization inference over zones}: reassign each treated zone's dose path to every other zone, re-estimate $\beta$, and report the rank of the actual estimate. This is the placebo logic already used in the main study.
+\item Dominion and AEP are also reported \textbf{one zone at a time}, as case studies with the same specification.
+\item H2 (bias grows with horizon) and H3 (Mincer--Zarnowitz efficiency) are reported \textbf{descriptively} until more years accrue. Horizons of 3+ years have 190 rows but only 6 treated cells.
+\item Power grows with time. Counting zones with a $\ge$5\% adjustment for the target year: 3 for 2025, 4 for 2026 (adds PL), 5 for 2027 (DAYTON), 7 for 2028 (COMED, PS) and 9 for 2029 (ATSI, PECO). The study re-runs each January as planned. The first test with several treated zones is the January 2028 run, when 2027 metered load is complete.
+\end{enumerate}
+
+\section{Next stage}
+Plan weeks 5--6: main estimates under these rules, with the event-study check for pre-existing differences, then robustness and the capacity-cost translation (weeks 7--8). A faculty reader for this addendum before estimation would be valuable.
+
+\vspace{2pt}{\footnotesize Code: \texttt{forecast/fetch.py}, \texttt{parse\_tables.py}, \texttt{build\_panel.py} on the \texttt{forecast-study} branch of \href{https://github.com/sahiljangra12/grid-data-centers}{github.com/sahiljangra12/grid-data-centers}. Data: PJM Load Forecast Reports 2019--2026; U.S. EIA Form EIA-930 (public domain).}
+\end{document}

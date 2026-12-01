@@ -1,0 +1,22 @@
+July 2025 Peak Load Distribution
+Actual Peak 2025 Forecast
+AEP, 21.1% AEP, 22.8%
+COMED, 7.6%
+COMED, 7.1%
+PS, 3.1%
+PS, 3.7%
+DOM, 64.3%
+PL, 1.2%
+DOM, 68.1%
+ATSI, 0.7%
+BGE, 0.2%
+Load Per Zone (MW)
+AAEEPP APS AATTSSII BBGGEE CCOOMMEEDD DAYTON DDOOMM DQE JCPL METED PECO PEPCO PPLL PPSS
+Actual
+1,726 0 0 0* 623 0 5,563 0 0 0 0 0 0 255
+Peak
+2025
+1,761 8 56 12 546 0 4,970 0 0 0 0 0 93 289
+Forecast
+* This data is not shown due to being attributable to a single large load customer.
+PJM © 2026 www.pjm.com | For Public Use 6 | Page

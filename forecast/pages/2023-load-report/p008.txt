@@ -1,0 +1,35 @@
+Reliability Pricing Model.
+• Summer peak load growth for the PJM RTO is projected to average 0.8%
+per year over the next 10 and 15 years. The PJM RTO summer peak is
+forecasted to be 160,971 MW in 2033, a 10-year increase of 11,912 MW,
+and reaches 167,567 MW in 2038, a 15-year increase of 18,507 MW.
+Annualized 10-year growth rates for individual zones range from -0.7%
+to 5%; median of -0.1%.
+• Winter peak load growth for PJM RTO is projected to average 1% per
+year over the next 10-year period, and 0.9% over the next 15-years.
+The PJM RTO winter peak load in 2032/33 is forecasted to be 144,992
+MW, a 10-year increase of 14,180 MW, and reaches 150,555 MW in
+2037/38, a 15-year increase of 19,744 MW. Annualized 10-year
+growth rates for individual zones range from -0.3% to 4.8%; median
+of 0.1%.
+• Net energy for load growth for PJM RTO is projected to average 1.4%
+per year over the next 10-year period, and 1.3% over the next 15-years.
+Total PJM RTO energy is forecasted to be 909,622 GWh in 2033, a 10-
+year increase of 121,572 GWh, and reaches 960,428 GWh in 2038, a 15-
+year increase of 172,378 GWh. Annualized 10- year growth rates for
+individual zones range from -0.7% to 7%; median of 0%.
+• Compared to the 2022 Load Report, the 2023 PJM RTO summer peak
+forecast shows the following changes for three years of interest:
+The next delivery year – 2023 -293 MW (-0.2%)
+o
+The next RPM auction year – 2026 +473 MW (+0.3%)
+o
+The next RTEP study year – 2028 +3,015 MW (+2%)
+o
+NOTE:
+Unless noted otherwise, all peak and energy values are non-coincident, unrestricted peaks,
+which represent the peak load or net energy after reductions for distributed solar generation
+and battery storage, additions for plug-in electric vehicles, and prior to reductions for load
+management impacts.
+All compound growth rates are calculated from the first year of the forecast.
+2

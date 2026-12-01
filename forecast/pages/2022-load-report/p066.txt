@@ -1,0 +1,38 @@
+Table B-11 (Continued)
+PJM CONTROL AREA - JANUARY 2022
+SUMMER TOTAL INTERNAL DEMAND FORECAST (MW) FOR EACH NERC REGION
+2022 - 2037
+Annual
+Growth Rate
+2033 2034 2035 2036 2037 (15 yr)
+PJM - RELIABILITY FIRST
+TOTAL INTERNAL DEMAND 127,547 127,456 128,104 128,256 128,827 0.1%
+% GROWTH TOTAL 0.0% -0.1% 0.5% 0.1% 0.4%
+CONTRACTUALLY INTERRUPTIBLE 6,263 6,259 6,272 6,288 6,304
+DIRECT CONTROL 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 6,263 6,259 6,272 6,288 6,304
+NET INTERNAL DEMAND 121,284 121,197 121,832 121,968 122,523 0.1%
+% GROWTH NET 0.0% -0.1% 0.5% 0.1% 0.5%
+PJM - SERC
+TOTAL INTERNAL DEMAND 27,220 27,521 28,031 28,444 28,862 1.9%
+% GROWTH TOTAL 1.4% 1.1% 1.9% 1.5% 1.5%
+CONTRACTUALLY INTERRUPTIBLE 990 1,001 1,014 1,029 1,044
+DIRECT CONTROL 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 990 1,001 1,014 1,029 1,044
+NET INTERNAL DEMAND 26,230 26,520 27,017 27,415 27,818 1.9%
+% GROWTH NET 1.4% 1.1% 1.9% 1.5% 1.5%
+PJM RTO
+TOTAL INTERNAL DEMAND 154,767 154,977 156,135 156,700 157,689 0.4%
+% GROWTH TOTAL 0.3% 0.1% 0.7% 0.4% 0.6%
+CONTRACTUALLY INTERRUPTIBLE 7,253 7,260 7,286 7,317 7,348
+DIRECT CONTROL 0 0 0 0 0
+TOTAL LOAD MANAGEMENT 7,253 7,260 7,286 7,317 7,348
+NET INTERNAL DEMAND 147,514 147,717 148,849 149,383 150,341 0.4%
+% GROWTH NET 0.3% 0.1% 0.8% 0.4% 0.6%
+Notes:
+SERC includes EKPC and DOM zones and Reliability First includes all other zones.
+Total Internal Demand = projected PJM seasonal peak load at normal peak weather conditions in the absence of any load reductions due to load management, voltage reductions or voluntary curtailments.
+Contractually Interruptible = Firm Service Level + Guaranteed Load Drop
+The above forecasts incorporate all load in the PJM Control Area, including members and non-members
+All average growth rates are calculated from the first year of the forecast (2022).
+60

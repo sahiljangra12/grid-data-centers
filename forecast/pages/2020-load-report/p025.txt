@@ -1,0 +1,46 @@
+Rockland Electric Company (RECO)
+600
+500
+400
+300
+200
+2001 2006 2011 2016 2021 2026 2031 2036
+New York-Jersey City-White Plains, NY-NJ
+Newark, NJ-PA
+)WM(
+daoL
+Summer Peak
+300
+280
+260
+240
+220
+200
+180
+160
+140
+120
+100
+2001 2006 2011 2016 2021 2026 2031 2036
+)WM(
+daoL
+Weather - Annual Average 1994-2018 RCI Makeup
+Cooling Degree Days 1,235
+Heating Degree Days 3,568
+Temperature-Humidity Index 84.7
+43%
+Wind-Adjusted Temperature 10.9
+Commercial
+56%
+Zonal 10/15 Year Load Growth
+Residential
+SUMMER 0.6% 0.4% 1%
+Industrial
+WINTER 1.1% 0.8%
+LDAs
+EASTERN MID-ATLANTICPJM MID-ATLANTICPJM RTO
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+EWR
+© 2019 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2019 Forecast 2020
+20

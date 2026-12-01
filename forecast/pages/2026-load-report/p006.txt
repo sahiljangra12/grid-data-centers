@@ -1,0 +1,20 @@
+Load Forecast Report – January 2026
+Executive Summary
+This report presents an independent load forecast prepared by PJM staff.
+• The report includes a 20-year long-term forecast of peak loads, net energy, load management, distributed solar
+generation, plug-in electric vehicles and battery storage for each PJM zone, region, locational deliverability area (LDA)
+and the total RTO.
+• All tables are now provided in Excel format for ease of use.
+• Residential, commercial and industrial-sector models were estimated with data from 2015 through 2024. Hourly models
+were estimated with data from January 2016 to August 2025. Weather scenarios were simulated with data from years
+1994 through 2024, generating 403 scenarios.
+• The economic forecast used was Moody’s Analytics’ September 2025 release.
+• The 2026 Long-Term Load Forecast is lower than the 2025 Long-Term Load Forecast in the near term through 2032
+due to updates to the electric vehicle forecast, economics and large load adjustments. PJM, in collaboration with
+stakeholders, created and published a Load Adjustment Request Implementation (PDF) document to provide
+transparency in how PJM evaluates large load adjustment requests in the 2026 Long-Term Load Forecast. Near-term
+forecast years need “firm” commitments, such as Electric Service Obligation (ESO)/Construction Commitments (CC),
+while longer-term projects will be considered “non-firm” and will be derated because of their greater uncertainty. This
+distinction has brought large load adjustments down in the near-term forecast years compared to the 2025 Long-Term
+Load Forecast, as outlined in the Load Adjustment Requests Summary (PDF).
+PJM © 2026 www.pjm.com | For Public Use 4 | Page

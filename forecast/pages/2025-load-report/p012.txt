@@ -1,0 +1,55 @@
+75,000
+70,000
+65,000
+Zonal 10/15/20 Year Load Growth
+60,000
+SUMMER 1.5% 1.3% 1.2%
+55,000 WINTER 2.7% 2.2% 1.9%
+50,000
+45,000
+19952000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+Peak WN peak Forecast 2024 Forecast 2025
+)WM(
+daoL
+Summer Peak
+75,000
+70,000
+65,000
+60,000
+55,000
+50,000
+45,000
+40,000
+35,000
+19952000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+PJM Mid-Atlantic (MAAC)
+Weather - Annual Average 1993-2023 RCI Makeup
+Avg Summer Daily Temp 74.8
+Avg Summer Max Temp 96.3
+Avg Winter Daily Temp 35.1 41% 40%
+Residential Commercial
+Avg Winter Min Temp 6.6
+19%
+Industrial
+Zones LDAs
+AE JCPL PENLC PSEG
+E-MAAC C-MAAC
+BGE METED PEPCO RECO
+S-MAAC W-MAAC
+DPL PECO PL UGI
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+ERI
+AVP
+IIPPTT
+AABBEE EEEWWWRRR
+MDT
+PPHHLL
+ILG
+AACCYY
+WAL
+© 2025 Mapbox © OpenStreetMap
+PJM © 2025 www.pjm.com | For Public Use 10 | Page

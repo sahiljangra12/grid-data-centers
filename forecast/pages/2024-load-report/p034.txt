@@ -1,0 +1,49 @@
+Dominion (DOM)
+53,000
+48,000
+43,000
+38,000
+33,000
+28,000
+23,000
+18,000
+13,000
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+Virginia Commonwealth Economics
+)WM(
+daoL
+Summer Peak
+47,000
+42,000
+37,000
+32,000
+27,000
+22,000
+17,000
+12,000
+7,000
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+)WM(
+daoL
+Weather - Annual Average 1994-2022 RCI Makeup
+Avg Summer Daily Temp 76.9
+Avg Summer Max Temp 96.9
+Avg Winter Daily Temp 40.3
+38%
+Avg Winter Min Temp 12.3 Residential
+52%
+Zonal 10/15 Year Load Growth Commercial
+SUMMER 5.5% 4.7% 10%
+Industrial
+WINTER 5.0% 4.3%
+LDAs
+PJM RTO
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+IAD
+RIC
+ORF
+© 2024 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2023 Forecast 2024
+28

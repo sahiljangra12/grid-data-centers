@@ -1,0 +1,49 @@
+Baltimore Gas and Electric (BGE)
+8,000
+7,500
+7,000
+6,500
+6,000
+5,500
+5,000
+4,500
+4,000
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+Baltimore-Columbia-Towson, MD
+BGE - Non-Metro
+)WM(
+daoL
+Summer Peak
+7,500
+7,000
+6,500
+6,000
+5,500
+5,000
+4,500
+4,000
+3,500
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+)WM(
+daoL
+Weather - Annual Average 1993-2021 RCI Makeup
+Avg Summer Daily Temp 76.0
+Avg Summer Max Temp 98.1
+Avg Winter Daily Temp 36.7
+Avg Winter Min Temp 7.9 44%
+Residential
+52%
+Zonal 10/15 Year Load Growth Commercial
+SUMMER -0.7% -0.5% 4%
+Industrial
+WINTER -0.1% -0.1%
+LDAs
+CENTRAL MID-ATLANTICPJM MID-ATLANTICPJM RTO
+SOUTHERN MID-ATLANTIC
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+BWI
+© 2022 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2022 Forecast 2023
+9

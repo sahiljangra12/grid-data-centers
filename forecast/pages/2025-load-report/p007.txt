@@ -1,0 +1,32 @@
+Long-Term Load Forecast Report – January 2025
+Energy Information Administration & Vendor Data
+The Energy Information Administration (EIA) did not publish an Annual Energy Outlook (AEO) update in Compared to the 2024 Load Report,
+2024 as they revamp models and make improvements to capture emerging technologies. Therefore, the the 2025 PJM RTO summer peak forecast
+2023 update of Itron’s end-use data provides the basis for appliance saturation rates, efficiency, and shows the following changes for three years
+intensity and is consistent with the EIA's 2023 AEO. PJM obtained additional information from certain zones
+of interest:
+on Residential saturation rates based on their own load research. Details on zones providing information
+are presented in the supplement.
+Next Year:
+Delivery RPM Auction RTEP Study
+Consultant forecasts for behind the meter solar/battery and electric vehicles including light, medium & heavy
+duty were provided by S&P Global. 2025 2026 2030
++651 MW +2,134 MW +16,010MW
+• The behind the meter solar/battery values were derived by PJM from a forecast obtained from SPGCI
+(0.4%) (1.4%) (9.5%)
+• The electric vehicle values were derived by PJM from a forecast obtained from SPGCI
+Load Adjustments
+The forecasts of the following zones have been adjusted to account for large, unanticipated load changes, market adjustments, and peak shaving adjustments
+(see Tables B-9 and B-9b and the supplement for details available on the PJM Website):
+Zones Adjusted to account for:
+AEP growth in data center load and a chip processing plant
+APS, ATSI, BGE, DAYTON, PECO, and PL growth in data center load
+COMED growth in data center load and an electric vehicle battery plant
+DEOK adjusted to account for growth in a steel facility
+DOM growth in data center load and a voltage optimization program
+PS growth in data center load and port electrification
+EKPC a peak shaving program that commenced in the 2023 DY
+Non-Retail Behind-the-Meter Generation (NRBTMG) transitioning to participation as
+ATSI and DOM
+Demand Response in the Reliability Pricing Model
+PJM © 2025 www.pjm.com | For Public Use 5 | Page

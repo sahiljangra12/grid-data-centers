@@ -1,0 +1,27 @@
+name: Forecast study fetch
+on:
+  workflow_dispatch:
+  push:
+    branches: [forecast-study]
+    paths: ["forecast/fetch.py", "forecast/parse_tables.py", "forecast/build_panel.py", ".github/workflows/forecast-fetch.yml"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt pdfplumber openpyxl
+      - run: python forecast/fetch.py
+      - run: python forecast/parse_tables.py
+      - run: python forecast/build_panel.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add forecast/pages forecast/data
+          git commit -m "Forecast study: refresh pages, EIA zone totals and panel" || echo none
+          git pull --rebase origin forecast-study
+          git push

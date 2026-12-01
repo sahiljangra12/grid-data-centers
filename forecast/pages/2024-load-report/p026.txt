@@ -1,0 +1,58 @@
+American Electric Power (AEP)
+AEP - Non-Metro Columbus, OH Lynchburg, VA Weirton-Steubenville, WV-OH
+Beckley, WV Elkhart-Goshen, IN Muncie, IN
+Blacksburg-Christiansburg-Radford, VA Fort Wayne, IN Niles-Benton Harbor, MI
+Canton-Massillon, OH Huntington-Ashland, WV-KY-OH Roanoke, VA
+Charleston, WV Kingsport-Bristol-Bristol, TN-VA South Bend-Mishawaka, IN-MI
+9991 1002 3002 5002 7002 9002 1102 3102 5102 7102 9102 1202 3202 5202 7202 9202 1302 3302 5302 7302 9302
+28,000
+27,000
+26,000
+25,000
+24,000
+23,000
+22,000
+21,000
+20,000
+19,000
+18,000
+17,000
+16,000
+)WM(
+daoL
+Summer Peak
+27,000
+26,000
+25,000
+24,000
+23,000
+22,000
+21,000
+20,000
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Year of Delivery Year
+)WM(
+daoL
+Weather - Annual Average 1994-2022 RCI Makeup
+Avg Summer Daily Temp 73.2
+Avg Summer Max Temp 92.4
+28%
+Avg Winter Daily Temp 33.2 36% Commercial
+Avg Winter Min Temp 2.6 Residential
+Zonal 10/15 Year Load Growth
+SUMMER 1.4% 1.2% 37%
+Industrial
+WINTER 1.4% 1.0%
+LDAs
+PJM RTOPJM WESTERN
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+FWA CAK
+CMH
+CRW
+ROA
+© 2024 Mapbox © OpenStreetMap
+Peak
+WN peak
+Forecast 2023
+Forecast 2024
+20

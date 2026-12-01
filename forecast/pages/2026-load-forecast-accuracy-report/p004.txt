@@ -1,0 +1,20 @@
+Load Forecast Accuracy Report – May 2026
+Abbreviation Zone Name Date Incorporated
+METED Metropolitan Edison zone
+MP Monongahela Power, sub-zone of APS
+OEP Ohio Edison, sub-zone of ATSI
+OP Ohio Power, sub-zone of AEP
+OVEC Ohio Valley Electric Corporation zone December 1, 2018
+PECO PECO Energy zone
+PED Potomac Edison, sub-zone of APS
+PEPCO Potomac Electric Power zone
+PL PPL Electric Utilities, sub-zone of PLGroup
+PLGroup/PLGRP Pennsylvania Power & Light zone
+PENLC Pennsylvania Electric zone
+PP Pennsylvania Power, sub-zone of ATSI
+PS Public Service Electric & Gas zone
+RECO Rockland Electric (East) zone March 1, 2002
+TOL Toledo Edison, sub-zone of ATSI
+UGI UGI Utilities, sub-zone of PLGroup
+WP West Penn Power, sub-zone of APS
+PJM © 2026 www.pjm.com | For Public Use 2 | Page

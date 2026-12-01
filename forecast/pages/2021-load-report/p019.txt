@@ -1,0 +1,39 @@
+Pennsylvania Electric Company (PENLC)
+3,500
+3,000
+2,500
+2,000
+1996 2001 2006 2011 2016 2021 2026 2031 2036
+Altoona, PA
+Erie, PA
+Johnstown, PA
+PENLC - Non-Metro
+)WM(
+daoL
+Summer Peak
+3,500
+3,000
+2,500
+2,000
+1996 2001 2006 2011 2016 2021 2026 2031 2036
+)WM(
+daoL
+Weather - Annual Average 1994-2019 RCI Makeup
+Cooling Degree Days 688
+Heating Degree Days 4,657
+25%
+Temperature-Humidity Index 81.7 36% Commercial
+Wind-Adjusted Temperature 7.7 Residential
+Zonal 10/15 Year Load Growth
+SUMMER 0.9% 0.9% 39%
+Industrial
+WINTER 0.2% 0.2%
+LDAs
+FE-EASTPJM MID-ATLANTICPJM RTO
+WESTERN MID-ATLANTIC
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+ERI
+IPT
+© 2020 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2020 Forecast 2021
+14

@@ -1,0 +1,46 @@
+Commonweath Edison (COMED)
+25,000
+24,000
+23,000
+22,000
+21,000
+20,000
+19,000
+18,000
+17,000
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+Chicago-Naperville-Arlington Heights, IL Lake County-Kenosha County, IL-WI
+Chicago-Naperville-Elgin, IL-IN-WI Rockford, IL
+COMED - Non-Metro
+Kankakee, IL
+)WM(
+daoL
+Summer Peak
+17,000
+16,000
+15,000
+14,000
+13,000
+12,000
+1995 2000 2005 2010 2015 2020 2025 2030 2035 2040
+Delivery Year
+)WM(
+daoL
+Weather - Annual Average 1993-2021 RCI Makeup
+Avg Summer Daily Temp 72.9
+Avg Summer Max Temp 95.2
+Avg Winter Daily Temp 27.6 32% 36%
+Residential
+Avg Winter Min Temp -7.3 Commercial
+Zonal 10/15 Year Load Growth
+SUMMER -0.4% -0.3% 32%
+Industrial
+WINTER 0.2% 0.1%
+LDAs
+PJM RTOPJM WESTERN
+Winter Peak Metropolitan Statistical Areas and Weather Stations
+ORD
+© 2022 Mapbox © OpenStreetMap
+Peak WN peak Forecast 2022 Forecast 2023
+23

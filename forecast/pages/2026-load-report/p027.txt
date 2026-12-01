@@ -1,0 +1,42 @@
+Weather - Annual Average 1994-2024 RCI Makeup
+300
+Avg Summer Daily Temp 70.6
+Commercial
+Residential
+Avg Summer Max Temp 93.3 57% 32%
+200
+Avg Winter Daily Temp 30.4
+Industrial
+100 Avg Winter Min Temp -1.0 11%
+Zonal 10/15/20 Year Load Growth LDAs
+0 PJM MID-ATLANTIC
+SUMMER -0.1% 0.2% 0.4%
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045 CENTRAL MID-ATLANTIC
+Delivery Year WESTERN MID-ATLANTIC
+WINTER 0.0% 0.1% 0.3% PLGRP
+Peak WN peak Forecast 2025 Forecast 2026
+PJM RTO
+Metropolitan Statistical Areas and Weather Stations
+AVP
+© 2026 Mapbox © OpenStreetMap
+)WM(
+daoL
+Summer Peak
+300
+250
+200
+150
+100
+2000 2005 2010 2015 2020 2025 2030 2035 2040 2045
+Delivery Year
+)WM(
+daoL
+UGI UGI Energy Services (UGI)
+n
+n
+Winter Peak
+n
+n
+MSA
+Scranton--Wilkes-Barre--Hazleton, PA
+PJM © 2026 www.pjm.com │ For Public Use 25 │ Page
