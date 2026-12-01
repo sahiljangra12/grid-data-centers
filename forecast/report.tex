@@ -1,0 +1,110 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage[sc]{mathpazo}\linespread{1.05}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,float,enumitem,microtype,xcolor}
+\usepackage[font=small,labelfont=bf,labelsep=period]{caption}
+\definecolor{linkblue}{HTML}{1F4E9A}
+\usepackage[colorlinks=true,linkcolor=linkblue,citecolor=linkblue,urlcolor=linkblue]{hyperref}
+\hypersetup{pdftitle={Did the forecast load arrive?},pdfauthor={Sahil}}
+\setlist{itemsep=2pt,topsep=4pt}
+\graphicspath{{figures/}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Did the forecast load arrive? PJM's zonal load forecasts against metered demand, 2019--2026\par}
+\vspace{1.1em}{\large Sahil\par}\vspace{0.3em}
+{\small Whiting School of Engineering, Johns Hopkins University, Baltimore, MD, USA \quad \texttt{sfnu1@jh.edu}\par}
+\vspace{0.8em}{\small December 2026 \quad$\cdot$\quad Follow-up to \emph{Data center load on the U.S.\ grid}\par}
+\end{center}
+
+\begin{center}\textbf{Abstract}\end{center}
+\begin{quote}\small
+PJM's capacity auctions clear against its own long-term load forecast, which since 2022 has carried large upward adjustments for data centers. Critics argue those adjustments are inflated by speculative requests. I match all 532 zone-by-vintage-by-year pairs from PJM's January forecasts (2019--2025 vintages) to metered energy from EIA Form 930 across 19 zones. Through 2025 the evidence runs the other way: before PJM adjusted Dominion's forecast, Dominion's metered growth beat the forecast by up to 20 percentage points; once adjustments were added, its errors fell to between -3.7 and +2.7 points. A test with randomization inference over zones finds no sign that adjusted forecasts over-predict growth ($p=0.294$). The pre-specified level regression gives a large negative coefficient, but its own event-study check shows that this reflects the removal of an earlier under-forecast, not inflation. The picture changes in 2026, the first year of large adjustments outside Virginia: from January to October, metered growth trails PJM's forecast by 4.1 points in AEP and 6.9 points in PPL, against a spread of 0.7 points in unadjusted zones ($p=0.024$). That shortfall, about 989 MW, would correspond to roughly \$119 million of capacity procured at the 2026/27 price. The 2026 result is preliminary.
+\end{quote}
+\noindent{\small\textbf{Keywords:} load forecasting; forecast evaluation; data centers; capacity markets; randomization inference; PJM; EIA-930}
+
+\section{Why the forecast matters}
+PJM buys capacity three years ahead in its Base Residual Auction, and the quantity it buys follows its January load forecast. Since 2022 that forecast has included \emph{large load adjustments}: megawatts that utilities report for specific new customers, mostly data centers, added on top of PJM's econometric model (Table B-9 of each report). In the January 2023 forecast they already made up 17\% of Dominion's forecast summer peak for 2025, and in the 2026 forecast they grow to tens of gigawatts across PJM by 2030. PJM's market monitor estimates that forecast data center load added \$5.7 billion to the 2028/29 auction alone \cite{imm2026}. Consumer advocates argue that much of the requested load is speculative \cite{opc2025}. If adjustments overstate load that never arrives, customers pay for capacity that was not needed.
+
+The question has a long history. Carvallo et al.\ found that most long-term utility forecasts in the 2000s overestimated growth \cite{carvallo2018}. PJM now publishes its own accuracy reports \cite{pjmacc2026}, built from internal large-load data for a single year. This study adds an independent source of metered load, every forecast vintage since 2019, and a comparison group of zones without adjustments.
+
+\section{Data}
+\textbf{Forecasts.} All eight January Load Forecast Reports (2019--2026): annual net energy (Table E-1), summer peak (B-1) and adjustments to summer peak (B-9). The parsed energy tables sum exactly to PJM's printed regional and RTO totals in every vintage. \textbf{Metered load.} EIA-930 hourly demand for PJM's sub-regions, cleaned with the same filter as the main study and summed by calendar year in Eastern time. \textbf{Panel.} 532 rows: 19 zones, vintages 2019--2025, target years up to 2025, horizons 0 to 6 years. UGI and OVEC have no separate EIA series and RECO's EIA data cover only half of some years; all three are excluded. EIA and PJM draw some zone boundaries differently, so levels can differ by a fixed amount (East Kentucky runs 16\% apart). Rules, the crosswalk and the treatment definition were fixed in a written addendum before any comparison was run.
+
+\section{Pre-specified test}
+For zone $z$, vintage $v$ and target year $t$, the error is $e_{zvt}=\log(\text{metered}_{zt})-\log(\text{forecast}_{zvt})$ and
+\[ e_{zvt} = \beta\, d_{zvt} + \alpha_z + \gamma_{v,t-v} + u_{zvt}, \]
+where $d_{zvt}$ is the B-9 adjustment as a share of the forecast peak. Zone effects absorb fixed boundary offsets and vintage-by-horizon effects absorb weather and PJM-wide shocks such as 2020. Because the dose is concentrated in two zones, a cluster bootstrap would be unreliable \cite{mw2017}, so inference is by randomization: zone labels of the dose paths are permuted 5,000 times.
+
+The estimate is $\hat\beta=-1.11$ ($p=0.001$): ten points of adjustment go with metered energy 11\% further below the forecast than the zone's usual gap. Read alone, that supports the inflation hypothesis. The pre-specified event study says not to read it alone (Figure~\ref{fig:event}). Relative to its 2021 forecast, Dominion's error in the 2019 and 2020 forecasts already sat 2.5 and 8.1 points lower, the latter outside the placebo band. Dominion's errors were moving before any adjustment, so its average error is not a stable baseline.
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth]{f2_event.pdf}
+\caption{Event study. Error of each forecast vintage relative to the vintage before the first large adjustment, compared with the same calculation for every unadjusted zone (grey: middle 90\%). Dominion's errors fall when adjustments begin, but its 2020 vintage was already outside the placebo band.}\label{fig:event}\end{figure}
+
+\section{What the forecasts got right and wrong}
+Figure~\ref{fig:paths} shows why. Each forecast is rebased to the metered value of its own first year, which removes any boundary offset without leaning on the zone's history. Dominion's forecasts from 2019 to 2021, made with almost no adjustment, sat well below what was metered: by 2025, metered growth since 2019 exceeded the 2019 forecast's by about 20 percentage points. From the 2022 vintage on, with adjustments, the forecast paths track the metered line, with growth errors between -3.7 and +2.7 points. AEP shows the same pattern a year later: forecasts without adjustments missed its 2025 jump by 6 to 10 points, and the 2024 forecast, the first with a large adjustment, came in 1.4 points \emph{below} metered growth.
+
+\begin{figure}[H]\centering\includegraphics[width=\linewidth]{f1_paths.pdf}
+\caption{Metered annual energy (black) and every January forecast (lines), each rebased to the metered value of its first year. Orange: forecasts carrying a large-load adjustment of at least 5\% of the peak.}\label{fig:paths}\end{figure}
+
+The offset-free version of the test uses growth errors, $\log(\text{metered}_t/\text{metered}_v)-\log(\text{forecast}_t/\text{forecast}_v)$ for $h\ge1$, regressed on the adjustment added over the same span, with vintage-by-horizon effects. This was added after the event-study check failed and is labelled post hoc. It finds no over-prediction: $\hat\beta=0.45$, $p=0.294$, placebo range [-0.70, 0.95]. Over the same spans, cells with a 5\% adjustment forecast average growth of 7.8\% and metered 10.7\%. Unadjusted cells forecast 1.0\% and metered 0.2\%, a mild over-forecast in line with the earlier literature.
+
+\begin{table}[H]\centering\small
+\caption{Coefficient on the adjustment, with randomization-inference $p$-values.}
+\begin{tabular}{lrr}\toprule Specification & $\hat\beta$ & $p$ \\ \midrule
+Primary: dose, energy error & -1.113 & $p=0.001$ \\
+Binary treatment ($\geq$5\%) & -0.055 & $p=0.008$ \\
+Summer peak error & -0.414 & $p=0.012$ \\
+Drop unstable-offset zones (APS, PEPCO, PL) & -1.106 & $p=0.018$ \\
+Horizons 0--3 only & -0.984 & $p=0.001$ \\
+Exclude target year 2020 & -1.210 & $p<0.001$ \\
+Leave Dominion out & -0.817 & -- \\
+\midrule
+Growth error (offset-free, post hoc) & 0.447 & $p=0.294$ \\
+\bottomrule\end{tabular}\end{table}
+All level specifications give the same negative sign, and all inherit the problem in Figure~\ref{fig:event}. Dropping Dominion moves the level estimate to -0.82, driven by AEP and Allegheny Power, whose pre-adjustment years were also under-forecast.
+
+\section{An early look at 2026}
+2026 is the first year in which large adjustments reach zones beyond Dominion. Comparing metered energy from January to October 2026 with the same months of 2025, against the growth PJM forecast for 2026 in January 2025 (the forecast behind the 2026/27 auction), gives the first sign of load not arriving (Table~\ref{tab:prev}, Figure~\ref{fig:prev}).
+
+\begin{table}[H]\centering\small
+\caption{Growth from 2025 to 2026: PJM's January 2025 forecast against metered January--October growth (\%).}\label{tab:prev}
+\begin{tabular}{lrrrr}\toprule Zone & Adjustment, \% of peak & Forecast & Metered & Gap \\ \midrule
+AEP (Ohio, Appalachia) & 14.0 & +12.1 & +8.0 & $-$4.1 \\
+Dominion (Virginia) & 12.5 & +9.1 & +8.5 & $-$0.6 \\
+PPL (Pennsylvania) & 6.2 & +7.9 & +1.0 & $-$6.9 \\
+PSEG (New Jersey) & 3.0 & +3.3 & +1.7 & $-$1.6 \\
+ComEd (Chicago) & 2.7 & +2.3 & +0.4 & $-$1.9 \\
+Allegheny Power & 1.9 & +2.9 & +2.0 & $-$0.9 \\
+FirstEnergy Ohio & 1.2 & +1.8 & +0.7 & $-$1.1 \\
+\bottomrule\end{tabular}\end{table}
+
+Zones without adjustments land within -0.2 $\pm$ 0.7 points of their forecast. AEP and PPL, whose forecasts added 14\% and 6\% of peak for 2026, trail by 4.1 and 6.9 points. Dominion is on track. Across all zones, each point of adjustment goes with a 0.26-point shortfall ($p=0.024$, randomization over zones). PJM itself revised PPL's 2026 energy down by 9\% in its January 2026 forecast.
+
+\begin{figure}[H]\centering\includegraphics[width=0.72\linewidth]{f3_preview.pdf}
+\caption{2026 preview. Each dot is a zone; orange marks an adjustment of at least 5\% of peak.}\label{fig:prev}\end{figure}
+
+\textbf{What it would cost.} Treating the AEP and PPL shortfalls as flat load (as data center load is), they amount to about 989 MW (AEP 657, PL 332). At the 2026/27 capacity price of \$329.17/MW-day \cite{pjmbra2627}, a year of capacity for that load costs about \$119 million. This is a lower bound on the stakes: it ignores the reserve margin and, more importantly, the effect of the extra forecast load on the clearing price paid on all capacity, which the market monitor puts in the billions.
+
+\section{Limitations}
+\begin{itemize}
+\item Through 2025 only two zones carry large adjustments in metered years, so the tests have little power; the study is built to re-run each January.
+\item The 2026 result uses ten months and one weather year. Weather differences between zones are not removed.
+\item EIA's zones are not PJM's billing zones; the growth comparison removes fixed differences but not boundary changes.
+\item B-9 does not label the cause of an adjustment, so ``large load'' is a proxy for data centers.
+\item The capacity-cost figure prices quantity only. It is an illustration, not an estimate of customer bills.
+\end{itemize}
+
+\section{Conclusion}
+Through 2025, the load PJM added to its forecasts for data centers arrived. The bigger error was the opposite one: before adjustments, PJM missed Dominion's growth by up to 20 points. In 2026, the first year that tests adjustments in AEP and PPL, metered growth is falling short. The January 2027 run, with the full year, will show whether that holds.
+
+\begin{thebibliography}{9}\small
+\bibitem{carvallo2018} Carvallo, J.\,P., Larsen, P.\,H., Sanstad, A.\,H., \& Goldman, C.\,A. (2018). Long term load forecasting accuracy in electric utility integrated resource planning. \emph{Energy Policy}, 119, 410--422.
+\bibitem{pjmacc2026} PJM Interconnection (2026). \emph{2026 Load Forecast Accuracy Report}, May 29, 2026; and \emph{Data Center Accuracy Report}, Load Analysis Subcommittee, June 5, 2026.
+\bibitem{imm2026} Monitoring Analytics (2026). Analysis of the 2028/2029 RPM Base Residual Auction, October 30, 2026.
+\bibitem{opc2025} Maryland Office of People's Counsel (2025). Letter to PJM re: Large Load Adjustments for the 2026 Load Forecast, October 15, 2025.
+\bibitem{pjmbra2627} PJM Interconnection (2025). \emph{2026/2027 Base Residual Auction Report}, July 22, 2025.
+\bibitem{mw2017} MacKinnon, J.\,G., \& Webb, M.\,D. (2017). Wild bootstrap inference for wildly different cluster sizes. \emph{Journal of Applied Econometrics}, 32(2), 233--254.
+\end{thebibliography}
+
+\vspace{4pt}{\footnotesize Code and data: \href{https://github.com/sahiljangra12/grid-data-centers/tree/forecast-study/forecast}{github.com/sahiljangra12/grid-data-centers}, folder \texttt{forecast}. Research plan and stage 2 addendum on the project website.}
+\end{document}
