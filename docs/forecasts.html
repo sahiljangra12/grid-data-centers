@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forecasts | Grid / Data Centers</title>
+<meta name="description" content="Did the load PJM forecast for data centers arrive? Every January forecast since 2019 against metered demand.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Cpath d='M4 22h8l6-4 10-10' fill='none' stroke='%23d95926' stroke-width='3'/%3E%3Cpath d='M4 22h8l6-1 10-2' fill='none' stroke='%233987e5' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=3">
+</head>
+<body>
+<main>
+<header class="pagehead" data-photo="servers-2"><p class="crumbs"><a href="index.html">Overview</a> / Did the forecast load arrive?</p><h1>Did the forecast load arrive?</h1><p>PJM buys power-plant capacity years ahead, sized to its own load forecast, and since 2022 that forecast has carried billions of dollars&rsquo; worth of data centers. This page checks every January forecast since 2019 against the electricity that was actually metered.</p></header>
+<aside class="explain"><span class="tag">In plain words</span><div><p>If a forecast promises load that never shows up, households pay for power plants nobody needed. If it misses load that does show up, the grid runs short. Through 2025 the second mistake was the real one. In 2026, for the first time, forecast load is falling short in two zones.</p><p>Every number here is recomputed from public PJM reports and EIA data each month. The rules were written down before any comparison was run.</p></div></aside>
+
+<section class="block" id="answer">
+  <h2>The short answer</h2>
+  <p class="takeaway">Through 2025, the data center load PJM added to its forecasts arrived. Before PJM added it in earnest, the forecasts missed Virginia&rsquo;s growth badly. In 2026, the first year with large additions outside Virginia, metered growth is trailing the forecast.</p>
+  <div class="bignums">
+    <div><b>+<span data-fv="headline.dom_pre_max_gap|0"></span> pts</b><span>How far Dominion&rsquo;s metered growth beat PJM&rsquo;s 2019 forecast by 2025, when its data center adjustments were still small.</span></div>
+    <div><b><span data-fv="headline.dom_post_min|s1"></span> to <span data-fv="headline.dom_post_max|s1"></span></b><span>Dominion&rsquo;s growth errors, in points, once large adjustments were added (2022 forecast onward). Close to spot on.</span></div>
+    <div><b class="hot"><span data-fv="headline.aep_gap_2026|s1"></span> pts</b><span>AEP in 2026: forecast <span data-fv="headline.aep_fc_2026|s1"></span>% growth, metered <span data-fv="headline.aep_real_2026|s1"></span>% from January to October.</span></div>
+    <div><b class="hot"><span data-fv="headline.pl_gap_2026|s1"></span> pts</b><span>PPL (Pennsylvania) in 2026: forecast <span data-fv="headline.pl_fc_2026|s1"></span>%, metered <span data-fv="headline.pl_real_2026|s1"></span>%.</span></div>
+  </div>
+  <div class="verdict"><b>Verdict so far</b><p>No evidence that adjusted forecasts over-predicted load through 2025 (placebo test, <span data-fv="growth_test.p_ri|p"></span>). The 2026 shortfall in AEP and PPL is real enough to watch (<span data-fv="preview_2026.p_ri|p"></span>) but rests on ten months of one year. The full-year test runs in January 2027.</p></div>
+</section>
+
+<div class="band" data-photo="powerlines-va"><blockquote>A forecast is a bill sent three years early.<small>PJM&rsquo;s capacity auctions clear against its January load forecast. The market monitor estimates that forecast data center load added $5.7 billion to the 2028/29 auction alone.</small></blockquote></div>
+
+<section class="block">
+  <div class="split">
+    <div class="text">
+      <h2>Forecasts that missed, then caught up</h2>
+      <p class="takeaway">Each thin line is one January forecast. The white line is what was metered.</p>
+      <p>To compare like with like, every forecast starts from the metered value of its own first year. That removes the fixed differences between how EIA and PJM draw zone boundaries, without leaning on any zone&rsquo;s history.</p>
+      <p>In Dominion, the grey forecasts from 2019 to 2021 carried only small adjustments and sit far below the white line: PJM&rsquo;s model, built on population and the economy, did not see the scale of Northern Virginia&rsquo;s data centers coming. From 2022, with large adjustments (orange), the forecasts track what was metered. AEP shows the same pattern a year later.</p>
+    </div>
+    <div>
+      <p class="chart-title">Annual energy: forecast vs. metered</p>
+      <p class="chart-sub">Terawatt-hours. Orange: forecasts whose adjustment for the following year was at least 5% of the peak. Hover for every forecast.</p>
+      <div class="controls" id="fpaths-zone"></div>
+      <div class="chart" id="c-fpaths"></div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="split">
+    <div class="text">
+      <h2>How big the adjustments became</h2>
+      <p class="takeaway">For 2030 alone, PJM&rsquo;s adjustments grew from <span data-fv="headline.rto_adj_2030_v2022|0"></span>&nbsp;MW in the 2022 forecast to <span data-fv="headline.rto_adj_2030_v2026|0"></span>&nbsp;MW in the 2026 forecast.</p>
+      <p>Utilities report megawatts for specific new customers, mostly data centers, and PJM adds them on top of its econometric model (Table B-9 of each report). The forecasts that matter for prices now lean mostly on these additions, and most of the added years have not been metered yet. That is why this study is built to re-run every January.</p>
+    </div>
+    <div>
+      <p class="chart-title">Large-load adjustments across PJM, by forecast</p>
+      <p class="chart-sub">Megawatts added to the summer peak for each future year. Each line is one January forecast.</p>
+      <div class="chart" id="c-frto"></div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="split">
+    <div class="text">
+      <h2>Why the pre-registered test misleads</h2>
+      <p class="takeaway">The planned regression says adjusted forecasts over-predict. Its own built-in check says not to believe it.</p>
+      <p>The plan compared each zone&rsquo;s errors with its usual error. But Dominion&rsquo;s &ldquo;usual&rdquo; was not stable: while adjustments were small, its forecasts were falling further behind every year as data centers arrived faster than forecast. When adjustments fixed that, the error fell, and the regression read the fix as inflation.</p>
+      <p>The event study shows it: Dominion&rsquo;s 2020 forecast was already outside the range of the other zones. The test that avoids the problem compares growth from each forecast&rsquo;s own starting year, and it finds no over-prediction.</p>
+    </div>
+    <div>
+      <p class="chart-title">Event study: errors before and after adjustments</p>
+      <p class="chart-sub">Each forecast&rsquo;s error relative to the forecast just before adjustments began, in percentage points. Grey: middle 90% of the zones without adjustments.</p>
+      <div class="controls" id="fevent-zone"></div>
+      <div class="chart" id="c-fevent"></div>
+    </div>
+  </div>
+  <p class="tablecap">Every specification</p>
+  <p class="chart-sub">Coefficient on the adjustment; p-values from 5,000 random reassignments of the adjustments across zones.</p>
+  <div class="tablewrap"><table class="plain" id="tbl-frob"></table></div>
+</section>
+
+<section class="block">
+  <div class="split">
+    <div class="text">
+      <h2>2026: the first shortfall</h2>
+      <p class="takeaway">The more load PJM added for 2026, the further metered growth is falling short.</p>
+      <p>This compares January to October 2026 with the same months of 2025, against the growth PJM forecast for 2026 in January 2025, the forecast behind the 2026/27 capacity auction. Zones without adjustments land within about a point of their forecast. Dominion, now with years of experience behind its adjustments, is on track. AEP and PPL, where the large additions are new, are well short. PJM itself cut PPL&rsquo;s 2026 forecast by 9% in January 2026.</p>
+      <p class="fine">Preliminary: ten months, one weather year. The full-year number replaces it in January 2027.</p>
+    </div>
+    <div>
+      <p class="chart-title">Metered minus forecast growth, 2025 to 2026</p>
+      <p class="chart-sub">Percentage points, each PJM zone. Hover any dot.</p>
+      <div class="chart" id="c-fpreview"></div>
+    </div>
+  </div>
+  <div class="calc" style="margin-top:44px">
+    <div><h3>What the shortfall is</h3><p class="big"><span data-fv="capacity_cost.total_mw|0"></span><small>MW</small></p><p>The AEP and PPL gaps converted to average megawatts, treating the missing load as round-the-clock, as data center load is.</p></div>
+    <div><h3>What that capacity costs</h3><p class="big">$<span data-fv="capacity_cost.total_musd|0"></span><small>million</small></p><p>One delivery year at the 2026/27 auction price of $<span data-fv="capacity_cost.price_usd_mw_day|2"></span>/MW-day. A floor, not an estimate of bills: it leaves out the much larger effect of extra forecast load on the price paid for all capacity.</p></div>
+  </div>
+  <p class="tablecap">Zone by zone</p>
+  <div class="tablewrap"><table class="plain" id="tbl-fprev"></table></div>
+</section>
+
+<section class="block detail">
+  <h2>How it was done</h2>
+  <div class="method">
+    <div><h3>Data</h3><p>All eight PJM Load Forecast Reports, January 2019 to 2026: 9,116 zonal values for energy, peak and adjustments, each checked against PJM&rsquo;s printed totals. Metered load from EIA Form 930, cleaned as in the main study. <span data-fv="headline.n_pairs|0"></span> forecast&ndash;outcome pairs across <span data-fv="headline.n_zones|0"></span> zones.</p></div>
+    <div><h3>Design</h3><p>Errors are log metered minus log forecast, by zone, forecast vintage and horizon. Zone effects absorb boundary differences; vintage-by-horizon effects absorb weather and PJM-wide shocks such as 2020. The treatment is PJM&rsquo;s own adjustment as a share of the forecast peak.</p></div>
+    <div><h3>Inference</h3><p>With only a few adjusted zones, standard errors are unreliable, so every p-value comes from reassigning the adjustments to other zones 5,000 times and asking how often a result this large appears by chance.</p></div>
+    <div><h3>Limits</h3><ul><li>Two adjusted zones in metered years; power grows each January.</li><li>The 2026 preview covers ten months.</li><li>EIA zones are not PJM&rsquo;s billing zones.</li><li>B-9 does not label causes, so &ldquo;large load&rdquo; stands in for data centers.</li></ul></div>
+  </div>
+  <div class="btns"><a class="btn" href="forecast-report.pdf">Read the report (PDF)</a><a class="btn small" href="forecast-plan.pdf">Research plan</a><a class="btn small" href="forecast-addendum.pdf">Stage 2 addendum</a><a class="btn small" href="https://github.com/sahiljangra12/grid-data-centers/tree/main/forecast">Code and data</a></div>
+</section>
+</main>
+<div class="prevnext"></div>
+<footer>
+  <p>Study and code by Sahil, MSE Data Science, Johns Hopkins University. Data: PJM Load Forecast Reports 2019&ndash;2026; U.S. Energy Information Administration, Form EIA-930, public domain.</p>
+  <p id="f-updated"></p>
+</footer>
+<script src="assets/site.js?v=4"></script>
+<script src="assets/enhance.js?v=4"></script>
+<script defer src="https://sahiljangra12.github.io/ask/ask.js" data-site="Grid / Data Centers" data-claude="on"></script>
+</body>
+</html>

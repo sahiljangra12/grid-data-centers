@@ -3,17 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>What comes next | Grid / Data Centers</title>
+<title>Roadmap | Grid / Data Centers</title>
 <meta name="description" content="Related work and the pre-specified follow-up study on whether forecast data center load has arrived.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Cpath d='M4 22h8l6-4 10-10' fill='none' stroke='%23d95926' stroke-width='3'/%3E%3Cpath d='M4 22h8l6-1 10-2' fill='none' stroke='%233987e5' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=3">
+<link rel="stylesheet" href="assets/site.css?v=4">
 </head>
 <body>
 <main>
-<header class="pagehead"><p class="crumbs"><a href="index.html">Overview</a> / What comes next</p><h1>What comes next</h1><p>This study measured what has already happened. The next one tests a claim people are arguing about: that the forecasts driving capacity prices are inflated.</p></header>
+<header class="pagehead" data-photo="powerlines-va"><p class="crumbs"><a href="index.html">Overview</a> / Roadmap</p><h1>Roadmap</h1><p>From measuring what has already happened on the grid to testing what the forecasts promised, one planned stage at a time.</p></header>
+<aside class="explain"><span class="tag">In plain words</span><div><p>What this project has done, in what order, and what comes next. Each stage was planned before it was run.</p><p>The forecast study re-runs every month with new EIA data, and with each new PJM forecast every January.</p></div></aside>
+<section class="block detail"><h2>Stages of the project</h2>
+<p class="takeaway">Each step was written down before it was run, and the forecast study re-runs itself as new data arrive.</p>
+<ol class="timeline">
+<li class="done"><span class="when">November 2026</span><h3>The grid study</h3><p>Every hour of EIA-930 data since 2019 for PJM&rsquo;s zones and ten U.S. regions: which zones broke away, by how much, when, and what the new load emits. Refreshed every Monday. <a href="report.html">Report</a></p></li>
+<li class="done"><span class="when">22 November 2026</span><h3>Forecast study: plan and feasibility</h3><p>A literature check found the open question: does the load PJM forecasts for data centers actually arrive? Hypotheses, outcome and design fixed in a <a href="forecast-plan.pdf">research plan</a>.</p></li>
+<li class="done"><span class="when">1 December 2026</span><h3>Data and rules</h3><p>All eight PJM reports parsed and matched to metered load; sample, treatment and inference rules fixed in an <a href="forecast-addendum.pdf">addendum</a> before any comparison.</p></li>
+<li class="done"><span class="when">1 December 2026</span><h3>Estimates, robustness and a 2026 preview</h3><p>Through 2025 the forecast load arrived; in 2026, AEP and PPL are falling short. <a href="forecasts.html">Results</a> &middot; <a href="forecast-report.pdf">report</a></p></li>
+<li class="now"><span class="when">Monthly</span><h3>Automatic refresh</h3><p>The pipeline re-downloads PJM and EIA data on the 3rd of each month and updates the 2026 preview, the charts and the report.</p></li>
+<li><span class="when">January 2027</span><h3>The full-year 2026 test</h3><p>Twelve months of metered 2026 load replace the preview, and PJM&rsquo;s 2027 forecast is added.</p></li>
+<li><span class="when">January 2028</span><h3>The first test with many adjusted zones</h3><p>Once 2027 load is metered, five zones carry large adjustments, and seven by 2028. The comparison gains real statistical power.</p></li>
+</ol>
+</section>
 <section class="block detail"><h2>Where this study sits</h2>
 <p>Before choosing a next step I checked what is already published. Two obvious follow-ups turned out to be crowded.</p>
 <ul class="keylist">
@@ -22,25 +35,14 @@
 <li><b>This study</b><span>Those papers start from data center databases or dispatch models. This one starts from metered demand. <a href="https://www.pjm.com/-/media/DotCom/planning/res-adeq/load-forecast/2026-load-forecast-accuracy-report.pdf">PJM&rsquo;s own accuracy report</a> gives an outside check: at the July 2025 peak, 68.1% of PJM&rsquo;s data center load was in the Dominion zone and 21.1% in AEP, the same two zones this analysis singled out.</span></li>
 </ul>
 <p class="fine" style="margin-top:22px">This was a first-pass search, not a full literature review.</p></section>
-<section class="block detail"><h2>The open question: did the forecast load arrive?</h2>
-<p>PJM&rsquo;s capacity auctions clear against its own load forecast, and that forecast has been revised sharply upward for data centers. <a href="https://gridstrategiesllc.com/wp-content/uploads/Grid-Strategies-National-Load-Growth-Report-2025.pdf">Analysts argue</a> the forecasts are inflated by speculative requests. I did not find a peer-reviewed test of that against metered demand, zone by zone.</p>
-<p>The design compares each January forecast with the load later metered, by zone and by how far ahead the forecast looked. Zones whose forecasts carry a data center adjustment are compared with zones whose forecasts do not.</p>
-<ul class="keylist">
-<li><b>8 of 8</b><span>PJM Load Forecast Reports, 2019 to 2026. Every zonal energy, peak and adjustment table extracted: 9,116 values, each traced to its page or sheet.</span></li>
-<li><b>532</b><span>Forecast&ndash;outcome pairs: 19 zones, 7 forecast vintages, 0 to 6 years ahead, matched to cleaned EIA-930 metered energy for 2019 to 2025.</span></li>
-<li><b>2 zones</b><span>Dominion and AEP carry nearly all of the data center adjustment in years that have already been metered. More zones become testable as 2027 and 2028 load is recorded.</span></li>
-</ul>
-<p style="margin-top:30px"><b>Stage 2, 1 December 2026:</b> the data are assembled and the sample and treatment rules are fixed, before any estimation. There is no result yet.</p>
-<p><b>Correction to the 22 November feasibility check.</b> That check compared one year&rsquo;s levels and read a small gap as &ldquo;the forecast load arrived&rdquo;. That reading was premature. EIA and PJM draw some zone boundaries differently: East Kentucky, for example, runs about 16% apart in every year before data centers mattered. So a single-year gap is not a measure of forecast accuracy. The study compares each zone with itself across forecast vintages, which removes such fixed differences.</p>
-<p style="margin-top:34px"><a class="btn" href="forecast-plan.pdf">Read the research plan (PDF)</a> &nbsp; <a class="btn" href="forecast-addendum.pdf">Read the stage 2 addendum (PDF)</a></p>
-<p class="fine" style="margin-top:22px">The plan fixes the hypotheses and the outcome; the addendum fixes the sample, the treatment definition and the inference method, all before any estimation.</p></section>
 </main>
 <div class="prevnext"></div>
 <footer>
   <p>Study and code by Sahil, MSE Data Science, Johns Hopkins University. Data: U.S. Energy Information Administration, Form EIA-930, public domain.</p>
   <p id="f-updated"></p>
 </footer>
-<script src="assets/site.js?v=3"></script>
+<script src="assets/site.js?v=4"></script>
+<script src="assets/enhance.js?v=4"></script>
 <script defer src="https://sahiljangra12.github.io/ask/ask.js" data-site="Grid / Data Centers" data-claude="on"></script>
 </body>
 </html>

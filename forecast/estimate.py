@@ -369,7 +369,9 @@ def site_json(res: dict) -> dict:
         for v, g in z.groupby("vintage"):
             g = g.sort_values("target_year").set_index("target_year")
             scale = real[v] / g["fc_energy_gwh"][v]
-            vint.append({"vintage": int(v), "adjusted": bool(g["adj_share"].max() >= 0.05),
+            first = g["adj_share"].get(v + 1, g["adj_share"].get(v, 0.0))
+            vint.append({"vintage": int(v), "adjusted": bool(first >= 0.05),
+                         "adj_next_year_pct": round(100 * float(first), 1),
                          "years": [int(t) for t in g.index],
                          "twh": [round(float(x) * scale / 1000, 2) for x in g["fc_energy_gwh"]]})
         paths[zone] = {"years": [int(t) for t in real.index],
@@ -385,6 +387,23 @@ def site_json(res: dict) -> dict:
     out["paths"] = paths
     out["rto_adjustments_mw"] = adj
     out["checks"] = json.loads((DATA / "panel_checks.json").read_text())
+    hot = pd.DataFrame(res["growth_test"]["hot_cells"])
+    pre = hot[(hot["zone"] == "DOM") & (hot["vintage"] <= 2021) & (hot["h"] >= 3)]["eg"]
+    post = hot[(hot["zone"] == "DOM") & (hot["vintage"] >= 2022)]["eg"]
+    prev = {r["zone"]: r for r in res["preview_2026"]["rows"]}
+    out["headline"] = {
+        "dom_pre_max_gap": float(pre.max()), "dom_post_min": float(post.min()),
+        "dom_post_max": float(post.max()),
+        "aep_2024_gap": float(hot[(hot["zone"] == "AEP") & (hot["vintage"] == 2024)]["eg"].iloc[0]),
+        "aep_gap_2026": prev["AEP"]["gap_pct"], "pl_gap_2026": prev["PL"]["gap_pct"],
+        "dom_gap_2026": prev["DOM"]["gap_pct"], "aep_fc_2026": prev["AEP"]["forecast_growth_pct"],
+        "aep_real_2026": prev["AEP"]["metered_growth_pct"], "pl_fc_2026": prev["PL"]["forecast_growth_pct"],
+        "pl_real_2026": prev["PL"]["metered_growth_pct"],
+        "adj_fc_growth": res["mincer_zarnowitz"]["fits"]["adjusted_5pct"]["mean_fc_growth_pct"],
+        "adj_real_growth": res["mincer_zarnowitz"]["fits"]["adjusted_5pct"]["mean_real_growth_pct"],
+        "rto_adj_2030_v2026": out["rto_adjustments_mw"][2026].get(2030),
+        "rto_adj_2030_v2022": out["rto_adjustments_mw"][2022].get(2030),
+        "n_pairs": int(out["checks"]["rows"]), "n_zones": len(out["checks"]["zones_in_sample"])}
     return out
 
 

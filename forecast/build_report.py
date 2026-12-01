@@ -53,7 +53,7 @@ def rebased_paths(zone: str) -> tuple[pd.Series, dict]:
     for v, g in z.groupby("vintage"):
         g = g.sort_values("target_year").set_index("target_year")
         scale = real[v] / g["fc_energy_gwh"][v]
-        paths[v] = (g["fc_energy_gwh"] * scale, float(g["adj_share"].max()))
+        paths[v] = (g["fc_energy_gwh"] * scale, float(g["adj_share"].get(v + 1, g["adj_share"].get(v, 0.0))))
     return real, paths
 
 
@@ -70,8 +70,8 @@ def fig_paths():
         ax.set_xticks(range(2019, 2026))
         ax.tick_params(axis="x", labelsize=7)
     axes[0].plot([], [], color="black", lw=1.8, label="Metered (EIA-930)")
-    axes[0].plot([], [], color=GREY, lw=0.9, label="Forecast, no large adjustment")
-    axes[0].plot([], [], color=HOT, lw=0.9, label="Forecast with adjustment $\\geq$5%")
+    axes[0].plot([], [], color=GREY, lw=0.9, label="Smaller adjustment")
+    axes[0].plot([], [], color=HOT, lw=0.9, label="Next-year adjustment $\\geq$5% of peak")
     axes[0].legend(fontsize=7, loc="upper left")
     fig.savefig(FIG / "f1_paths.pdf")
     plt.close(fig)
@@ -163,7 +163,7 @@ def tex() -> str:
 
 \begin{{center}}\textbf{{Abstract}}\end{{center}}
 \begin{{quote}}\small
-PJM's capacity auctions clear against its own long-term load forecast, which since 2022 has carried large upward adjustments for data centers. Critics argue those adjustments are inflated by speculative requests. I match all {CHK['rows']} zone-by-vintage-by-year pairs from PJM's January forecasts (2019--2025 vintages) to metered energy from EIA Form 930 across {len(CHK['zones_in_sample'])} zones. Through 2025 the evidence runs the other way: before PJM adjusted Dominion's forecast, Dominion's metered growth beat the forecast by up to {dom_pre.max():.0f} percentage points; once adjustments were added, its errors fell to between {dom_post.min():.1f} and {sg(dom_post.max())} points. A test with randomization inference over zones finds no sign that adjusted forecasts over-predict growth ({pv(G['p_ri'])}). The pre-specified level regression gives a large negative coefficient, but its own event-study check shows that this reflects the removal of an earlier under-forecast, not inflation. The picture changes in 2026, the first year of large adjustments outside Virginia: from January to October, metered growth trails PJM's forecast by {abs(rows['AEP']['gap_pct']):.1f} points in AEP and {abs(rows['PL']['gap_pct']):.1f} points in PPL, against a spread of {PV['sd_gap_unadjusted']:.1f} points in unadjusted zones ({pv(PV['p_ri'])}). That shortfall, about {CC['total_mw']:,} MW, would correspond to roughly \${CC['total_musd']:.0f} million of capacity procured at the 2026/27 price. The 2026 result is preliminary.
+PJM's capacity auctions clear against its own long-term load forecast, which since 2022 has carried large upward adjustments for data centers. Critics argue those adjustments are inflated by speculative requests. I match all {CHK['rows']} zone-by-vintage-by-year pairs from PJM's January forecasts (2019--2025 vintages) to metered energy from EIA Form 930 across {len(CHK['zones_in_sample'])} zones. Through 2025 the evidence runs the other way: while PJM's adjustments for Dominion were still small, Dominion's metered growth beat the forecast by up to {dom_pre.max():.0f} percentage points; once large adjustments were added, its errors fell to between {dom_post.min():.1f} and {sg(dom_post.max())} points. A test with randomization inference over zones finds no sign that adjusted forecasts over-predict growth ({pv(G['p_ri'])}). The pre-specified level regression gives a large negative coefficient, but its own event-study check shows that this reflects the removal of an earlier under-forecast, not inflation. The picture changes in 2026, the first year of large adjustments outside Virginia: from January to October, metered growth trails PJM's forecast by {abs(rows['AEP']['gap_pct']):.1f} points in AEP and {abs(rows['PL']['gap_pct']):.1f} points in PPL, against a spread of {PV['sd_gap_unadjusted']:.1f} points in unadjusted zones ({pv(PV['p_ri'])}). That shortfall, about {CC['total_mw']:,} MW, would correspond to roughly \${CC['total_musd']:.0f} million of capacity procured at the 2026/27 price. The 2026 result is preliminary.
 \end{{quote}}
 \noindent{{\small\textbf{{Keywords:}} load forecasting; forecast evaluation; data centers; capacity markets; randomization inference; PJM; EIA-930}}
 
@@ -186,10 +186,10 @@ The estimate is $\hat\beta={P['beta']:.2f}$ ({pv(P['p_ri'])}): ten points of adj
 \caption{{Event study. Error of each forecast vintage relative to the vintage before the first large adjustment, compared with the same calculation for every unadjusted zone (grey: middle 90\%). Dominion's errors fall when adjustments begin, but its 2020 vintage was already outside the placebo band.}}\label{{fig:event}}\end{{figure}}
 
 \section{{What the forecasts got right and wrong}}
-Figure~\ref{{fig:paths}} shows why. Each forecast is rebased to the metered value of its own first year, which removes any boundary offset without leaning on the zone's history. Dominion's forecasts from 2019 to 2021, made with almost no adjustment, sat well below what was metered: by 2025, metered growth since 2019 exceeded the 2019 forecast's by about {dom_pre.max():.0f} percentage points. From the 2022 vintage on, with adjustments, the forecast paths track the metered line, with growth errors between {dom_post.min():.1f} and {sg(dom_post.max())} points. AEP shows the same pattern a year later: forecasts without adjustments missed its 2025 jump by 6 to 10 points, and the 2024 forecast, the first with a large adjustment, came in {abs(aep_post):.1f} points \emph{{below}} metered growth.
+Figure~\ref{{fig:paths}} shows why. Each forecast is rebased to the metered value of its own first year, which removes any boundary offset without leaning on the zone's history. Dominion's forecasts from 2019 to 2021, which carried only small adjustments (under 5\% of the next year's peak), sat well below what was metered: by 2025, metered growth since 2019 exceeded the 2019 forecast's by about {dom_pre.max():.0f} percentage points. From the 2022 vintage on, with adjustments, the forecast paths track the metered line, with growth errors between {dom_post.min():.1f} and {sg(dom_post.max())} points. AEP shows the same pattern a year later: forecasts without large adjustments missed its 2025 jump by 6 to 10 points, and the 2024 forecast, the first with a large adjustment, came in {abs(aep_post):.1f} points \emph{{below}} metered growth.
 
 \begin{{figure}}[H]\centering\includegraphics[width=\linewidth]{{f1_paths.pdf}}
-\caption{{Metered annual energy (black) and every January forecast (lines), each rebased to the metered value of its first year. Orange: forecasts carrying a large-load adjustment of at least 5\% of the peak.}}\label{{fig:paths}}\end{{figure}}
+\caption{{Metered annual energy (black) and every January forecast (lines), each rebased to the metered value of its first year. Orange: forecasts whose large-load adjustment for the following year was at least 5\% of the peak.}}\label{{fig:paths}}\end{{figure}}
 
 The offset-free version of the test uses growth errors, $\log(\text{{metered}}_t/\text{{metered}}_v)-\log(\text{{forecast}}_t/\text{{forecast}}_v)$ for $h\ge1$, regressed on the adjustment added over the same span, with vintage-by-horizon effects. This was added after the event-study check failed and is labelled post hoc. It finds no over-prediction: $\hat\beta={G['beta']:.2f}$, {pv(G['p_ri'])}, placebo range [{G['placebo_95'][0]:.2f}, {G['placebo_95'][1]:.2f}]. Over the same spans, cells with a 5\% adjustment forecast average growth of {MZ['adjusted_5pct']['mean_fc_growth_pct']:.1f}\% and metered {MZ['adjusted_5pct']['mean_real_growth_pct']:.1f}\%. Unadjusted cells forecast {MZ['unadjusted']['mean_fc_growth_pct']:.1f}\% and metered {MZ['unadjusted']['mean_real_growth_pct']:.1f}\%, a mild over-forecast in line with the earlier literature.
 
@@ -226,7 +226,7 @@ Zones without adjustments land within {PV['mean_gap_unadjusted']:.1f} $\pm$ {PV[
 \end{{itemize}}
 
 \section{{Conclusion}}
-Through 2025, the load PJM added to its forecasts for data centers arrived. The bigger error was the opposite one: before adjustments, PJM missed Dominion's growth by up to {dom_pre.max():.0f} points. In 2026, the first year that tests adjustments in AEP and PPL, metered growth is falling short. The January 2027 run, with the full year, will show whether that holds.
+Through 2025, the load PJM added to its forecasts for data centers arrived. The bigger error was the opposite one: while adjustments were small, PJM missed Dominion's growth by up to {dom_pre.max():.0f} points. In 2026, the first year that tests adjustments in AEP and PPL, metered growth is falling short. The January 2027 run, with the full year, will show whether that holds.
 
 \begin{{thebibliography}}{{9}}\small
 \bibitem{{carvallo2018}} Carvallo, J.\,P., Larsen, P.\,H., Sanstad, A.\,H., \& Goldman, C.\,A. (2018). Long term load forecasting accuracy in electric utility integrated resource planning. \emph{{Energy Policy}}, 119, 410--422.

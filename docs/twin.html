@@ -9,11 +9,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=3">
+<link rel="stylesheet" href="assets/site.css?v=4">
 </head>
 <body>
 <main>
-<header class="pagehead"><p class="crumbs"><a href="index.html">Overview</a> / Each zone against its twin</p><h1>Each zone against its twin</h1><p>A synthetic control answers a counterfactual question: what would demand in this zone look like if it had kept moving with its neighbors?</p></header><section class="block">
+<header class="pagehead" data-photo="powerlines-va"><p class="crumbs"><a href="index.html">Overview</a> / Each zone against its twin</p><h1>Each zone against its twin</h1><p>A synthetic control answers a counterfactual question: what would demand in this zone look like if it had kept moving with its neighbors?</p></header>
+<aside class="explain"><span class="tag">In plain words</span><div><p>We can&rsquo;t observe what AEP&rsquo;s demand would have been without the data center boom. So we build a stand-in: a weighted blend of other PJM zones that moved almost exactly with AEP before 2023. After 2023, the distance between AEP and its twin is the estimate.</p><p>To check it isn&rsquo;t a fluke, the same twin is built for every other zone. If AEP&rsquo;s gap is larger than all of theirs, chance is an unlikely explanation.</p></div></aside><section class="block">
   <div class="split">
     <div class="text">
       <h2>Measured against a statistical twin</h2>
@@ -46,7 +47,8 @@
   <p>Study and code by Sahil, MSE Data Science, Johns Hopkins University. Data: U.S. Energy Information Administration, Form EIA-930, public domain.</p>
   <p id="f-updated"></p>
 </footer>
-<script src="assets/site.js?v=3"></script>
+<script src="assets/site.js?v=4"></script>
+<script src="assets/enhance.js?v=4"></script>
 <script defer src="https://sahiljangra12.github.io/ask/ask.js" data-site="Grid / Data Centers" data-claude="on"></script>
 </body>
 </html>

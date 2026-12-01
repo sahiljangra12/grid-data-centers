@@ -9,11 +9,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=3">
+<link rel="stylesheet" href="assets/site.css?v=4">
 </head>
 <body>
 <main>
-<header class="hero" id="top">
+<header class="hero" id="top" data-photo="us-night">
   <svg id="heroArt" aria-hidden="true" preserveAspectRatio="none"></svg>
   <div class="legend">
     <b class="a">Ohio&rsquo;s AEP zone, actual demand</b>
@@ -28,10 +28,21 @@
 </header>
 
 <div class="figures" id="figures"></div>
+<section class="block" id="story">
+  <h2>The story in four steps</h2>
+  <p class="takeaway">Data centers don&rsquo;t show up in grid data with a label. They show up as demand that is too steady, too fast and too local to be anything else. Here is how the study follows that trail.</p>
+  <div class="steps">
+    <article class="step"><div class="step-img" data-img="servers"></div><div class="step-body"><p class="step-n">01 &middot; Where</p><h3>Two zones broke away</h3><p class="big"><span data-v="zt.AEP.mean.change_pct_points|s1"></span> pts</p><p>AEP&rsquo;s yearly demand growth jumped by this much after 2023, and Dominion&rsquo;s by <span data-v="zt.DOM.mean.change_pct_points|s1"></span>. Of PJM&rsquo;s other zones, none sped up by more than <span data-v="d.rest_max|1"></span> points.</p><a class="more" href="zones.html">Compare every zone</a></div></article>
+    <article class="step"><div class="step-img" data-img="powerlines-va"></div><div class="step-body"><p class="step-n">02 &middot; How much</p><h3>A statistical twin shows the gap</h3><p class="big"><span data-v="synthetic_control.AEP.levels.recent_gap_mw|gw1"></span> GW</p><p>A blend of other zones tracked AEP within <span data-v="synthetic_control.AEP.levels.rmspe_pre_pct|1"></span>% for four years. Since 2023, AEP has pulled this far above it, more than any of the placebo zones.</p><a class="more" href="twin.html">See the twin test</a></div></article>
+    <article class="step"><div class="step-img" data-img="gavin"></div><div class="step-body"><p class="step-n">03 &middot; What it emits</p><h3>The next megawatt-hour is dirtier</h3><p class="big"><span data-v="headline.since_2023.mt_co2_per_year|1"></span> Mt</p><p>CO&#8322; a year to serve the new load. Extra demand is met by plants that can ramp up, mostly gas and coal, so each extra MWh emits <span data-v="headline.marginal_vs_average_pct|0"></span>% more than the average one.</p><a class="more" href="carbon.html">Follow the carbon</a></div></article>
+    <article class="step"><div class="step-img" data-img="servers-2"></div><div class="step-body"><p class="step-n">04 &middot; What was promised</p><h3>Did the forecast load arrive?</h3><p class="big"><span data-fv="headline.pl_gap_2026|s1"></span> pts</p><p>Through 2025, yes. In 2026, the first year of large additions outside Virginia, metered growth in PPL (Pennsylvania) trails PJM&rsquo;s forecast by this many points, and in AEP by <span data-fv="headline.aep_gap_2026|a1"></span>.</p><a class="more" href="forecasts.html">Test the forecasts</a></div></article>
+  </div>
+</section>
+<div class="band" data-photo="servers"><blockquote>The cloud has an address.<small>Northern Virginia hosts the largest concentration of data centers in the world, inside Dominion&rsquo;s zone of the PJM grid. Ohio, in AEP&rsquo;s zone, is the fast-growing newcomer.</small></blockquote></div>
 <section class="block" id="findings">
-  <h2>Six questions, one page each</h2>
+  <h2>Explore the study</h2>
   <p class="takeaway">Every page has the chart, the numbers behind it, the tests that could have proved it wrong, and the full tables.</p>
-  <div class="cards"><a href="zones.html"><div><b><span class="num" data-v="zt.AEP.mean.change_pct_points|s1"></span> pts</b></div><div><h3>Zones</h3><p>Two of PJM&rsquo;s zones sped up far more than the rest. Growth rates for every zone, before and after 2023.</p><div class="go">Open zones</div></div></a><a href="twin.html"><div><b><span class="num" data-v="synthetic_control.AEP.levels.recent_gap_pct|s0"></span>%</b></div><div><h3>Twin test</h3><p>Each zone against a synthetic twin built from its neighbors, with placebo tests and every robustness check.</p><div class="go">Open twin test</div></div></a><a href="timing.html"><div><b><span class="num" data-v="zone_share.AEP.break_test.break_month|mon"></span></b></div><div><h3>Timing</h3><p>When each zone&rsquo;s share of the grid changed slope, dated by a structural break test.</p><div class="go">Open timing</div></div></a><a href="regions.html"><div><b><span class="num" data-v="d.n_sig|0"></span> of 10</b></div><div><h3>Regions</h3><p>Which U.S. grid regions show faster baseload growth since 2023, and which do not.</p><div class="go">Open regions</div></div></a><a href="carbon.html"><div><b><span class="num" data-v="headline.since_2023.mt_co2_per_year|1"></span> Mt</b></div><div><h3>Carbon</h3><p>Marginal against average emissions, what answers extra demand, and what the new load emits.</p><div class="go">Open carbon</div></div></a><a href="live.html"><div><b>7 days</b></div><div><h3>Live grid</h3><p>The most recent week on PJM, hour by hour: generation by source, demand and carbon intensity.</p><div class="go">Open live grid</div></div></a></div>
+  <div class="cards"><a href="zones.html" data-img="servers"><div><b><span class="num" data-v="zt.AEP.mean.change_pct_points|s1"></span> pts</b></div><div><h3>Zones</h3><p>Two of PJM&rsquo;s zones sped up far more than the rest. Growth rates for every zone, before and after 2023.</p><div class="go">Open zones</div></div></a><a href="twin.html" data-img="powerlines-va"><div><b><span class="num" data-v="synthetic_control.AEP.levels.recent_gap_pct|s0"></span>%</b></div><div><h3>Twin test</h3><p>Each zone against a synthetic twin built from its neighbors, with placebo tests and every robustness check.</p><div class="go">Open twin test</div></div></a><a href="timing.html" data-img="pylon-top"><div><b><span class="num" data-v="zone_share.AEP.break_test.break_month|mon"></span></b></div><div><h3>Timing</h3><p>When each zone&rsquo;s share of the grid changed slope, dated by a structural break test.</p><div class="go">Open timing</div></div></a><a href="regions.html" data-img="atlantic-night"><div><b><span class="num" data-v="d.n_sig|0"></span> of 10</b></div><div><h3>Regions</h3><p>Which U.S. grid regions show faster baseload growth since 2023, and which do not.</p><div class="go">Open regions</div></div></a><a href="carbon.html" data-img="gavin"><div><b><span class="num" data-v="headline.since_2023.mt_co2_per_year|1"></span> Mt</b></div><div><h3>Carbon</h3><p>Marginal against average emissions, what answers extra demand, and what the new load emits.</p><div class="go">Open carbon</div></div></a><a href="forecasts.html" data-img="servers-2"><div><b><span data-fv="headline.aep_gap_2026|s1"></span> pts</b></div><div><h3>Forecasts</h3><p>Did the load PJM forecast for data centers arrive? Every January forecast since 2019 against metered demand.</p><div class="go">Open forecasts</div></div></a><a href="report.html" data-img="powerlines-de"><div><b>2 reports</b></div><div><h3>Report</h3><p>The full technical write-ups, typeset in LaTeX and rebuilt from the data, for the grid study and the forecast follow-up.</p><div class="go">Open reports</div></div></a><a href="live.html" data-img="pylon-up"><div><b>7 days</b></div><div><h3>Live grid</h3><p>The most recent week on PJM, hour by hour: generation by source, demand and carbon intensity.</p><div class="go">Open live grid</div></div></a></div>
 </section>
 <section class="block">
   <h2>What the study found</h2>
@@ -43,8 +54,22 @@
     <li><b><span class="num" data-v="headline.pjm_marginal_factor|2"></span> vs <span class="num" data-v="headline.pjm_average_factor|2"></span></b><span>Tonnes of CO&#8322; from one extra MWh of PJM demand, against the average MWh. The marginal rate is <span class="num" data-v="headline.marginal_vs_average_pct|0"></span>% higher.</span></li>
     <li><b><span class="num" data-v="headline.since_2023.mt_co2_per_year|1"></span> Mt</b><span>CO&#8322; a year to supply the <span class="num" data-v="headline.since_2023.extra_load_mw|gw1"></span> GW that is new since 2023, at PJM&rsquo;s marginal rate. Range <span class="num" data-v="headline.since_2023.mt_co2_range.0|1"></span> to <span class="num" data-v="headline.since_2023.mt_co2_range.1|1"></span>.</span></li>
   </ul>
-  <p style="margin-top:40px"><a class="btn" href="report.html">Read the technical report</a></p>
+  <div class="btns"><a class="btn" href="report.html">Read the technical report</a><a class="btn" href="forecasts.html">The forecast follow-up</a></div>
   <p class="fine" style="margin-top:26px">Demand data is reported by zone, not by customer. The pattern fits data centers in timing, place and load shape, but the study does not observe them directly.</p>
+</section>
+<section class="block" id="terms">
+  <h2>Key terms, in plain words</h2>
+  <p class="takeaway">Everything on this site uses a handful of ideas. Here they are without jargon.</p>
+  <dl class="terms">
+    <div><dt>PJM</dt><dd>The grid operator that runs the wholesale power market from Chicago to Virginia, serving about 67 million people in 13 states and Washington, DC.</dd></div>
+    <div><dt>Zone</dt><dd>One of PJM&rsquo;s utility service areas. The U.S. Energy Information Administration publishes each zone&rsquo;s demand every hour (Form EIA-930).</dd></div>
+    <div><dt>Baseload</dt><dd>The demand that never switches off: here, the quietest 5% of hours in a month. Round-the-clock users like data centers raise it first.</dd></div>
+    <div><dt>Statistical twin</dt><dd>A weighted blend of other zones that moved in step with a zone before 2023. After 2023, the gap between a zone and its twin estimates what changed.</dd></div>
+    <div><dt>Placebo test</dt><dd>Running the same method on zones that had no boom. If the real result isn&rsquo;t unusual among them, it isn&rsquo;t evidence.</dd></div>
+    <div><dt>Marginal emissions</dt><dd>The CO&#8322; from the next megawatt-hour of demand, supplied by whichever plants ramp up, not by the grid&rsquo;s average mix.</dd></div>
+    <div><dt>Capacity auction</dt><dd>PJM pays power plants to be available years ahead, buying enough to cover its own load forecast. Customers pay the bill.</dd></div>
+    <div><dt>Large-load adjustment</dt><dd>Megawatts PJM adds to its forecast for specific new customers reported by utilities, mostly data centers.</dd></div>
+  </dl>
 </section>
 </main>
 <div class="prevnext"></div>
@@ -52,7 +77,8 @@
   <p>Study and code by Sahil, MSE Data Science, Johns Hopkins University. Data: U.S. Energy Information Administration, Form EIA-930, public domain.</p>
   <p id="f-updated"></p>
 </footer>
-<script src="assets/site.js?v=3"></script>
+<script src="assets/site.js?v=4"></script>
+<script src="assets/enhance.js?v=4"></script>
 <script defer src="https://sahiljangra12.github.io/ask/ask.js" data-site="Grid / Data Centers" data-claude="on"></script>
 </body>
 </html>

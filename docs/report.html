@@ -9,14 +9,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=3">
+<link rel="stylesheet" href="assets/site.css?v=4">
 </head>
 <body>
 <main>
 
-<header class="pagehead"><p class="crumbs"><a href="index.html">Overview</a> / Technical report</p>
+<header class="pagehead" data-photo="powerlines-de"><p class="crumbs"><a href="index.html">Overview</a> / Technical report</p>
 <h1>Data center load on the U.S. grid</h1>
-<p>Evidence from hourly demand in PJM zones, 2019 to the present, and its carbon cost at the margin. Technical report.</p><p style="margin-top:30px"><a class="btn" href="report.pdf">Open the PDF report</a></p></header>
+<p>Evidence from hourly demand in PJM zones, 2019 to the present, and its carbon cost at the margin. Technical report.</p><p style="margin-top:30px"><a class="btn" href="report.pdf">Open the PDF report</a> &nbsp; <a class="btn" href="forecast-report.pdf">Forecast study report</a></p></header>
+<aside class="explain"><span class="tag">In plain words</span><div><p>The full technical write-up of the main study, with every method, test and table, typeset in LaTeX and rebuilt from the data each week.</p><p>The forecast follow-up has its own report, linked below.</p></div></aside>
 <article class="report">
 <p class="meta">Sahil, MSE Data Science, Johns Hopkins University. Numbers in this report are filled from the latest pipeline run (<span id="r-run"></span>) and update weekly. The typeset version is the <a href="report.pdf">PDF report</a>, built in LaTeX from the same results. Code and data pipeline: <a href="https://github.com/sahiljangra12/grid-data-centers">github.com/sahiljangra12/grid-data-centers</a>.</p>
 
@@ -125,7 +126,8 @@
   <p>Study and code by Sahil, MSE Data Science, Johns Hopkins University. Data: U.S. Energy Information Administration, Form EIA-930, public domain.</p>
   <p id="f-updated"></p>
 </footer>
-<script src="assets/site.js?v=3"></script>
+<script src="assets/site.js?v=4"></script>
+<script src="assets/enhance.js?v=4"></script>
 <script defer src="https://sahiljangra12.github.io/ask/ask.js" data-site="Grid / Data Centers" data-claude="on"></script>
 </body>
 </html>
