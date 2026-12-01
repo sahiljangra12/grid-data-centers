@@ -358,9 +358,42 @@ def run() -> dict:
     return res
 
 
+def site_json(res: dict) -> dict:
+    """Compact numbers and series for the website (docs/data/forecast.json)."""
+    panel = pd.read_csv(DATA / "panel.csv")
+    paths = {}
+    for zone in HOT:
+        z = panel[panel["zone"] == zone]
+        real = z.drop_duplicates("target_year").set_index("target_year")["real_energy_gwh"].sort_index()
+        vint = []
+        for v, g in z.groupby("vintage"):
+            g = g.sort_values("target_year").set_index("target_year")
+            scale = real[v] / g["fc_energy_gwh"][v]
+            vint.append({"vintage": int(v), "adjusted": bool(g["adj_share"].max() >= 0.05),
+                         "years": [int(t) for t in g.index],
+                         "twh": [round(float(x) * scale / 1000, 2) for x in g["fc_energy_gwh"]]})
+        paths[zone] = {"years": [int(t) for t in real.index],
+                       "metered_twh": [round(float(x) / 1000, 2) for x in real], "forecasts": vint}
+    rto = (pd.read_csv(DATA / "pjm_forecasts.csv").query("table == 'B-9' and zone == 'PJM RTO'"))
+    adj = {int(v): {int(t): float(x) for t, x in g.set_index("target_year")["value"].items()
+                    if t <= 2035} for v, g in rto.groupby("vintage")}
+    keep = ("primary", "case_studies", "event_study", "by_horizon", "robustness", "preview_2026",
+            "capacity_cost", "spec")
+    out = {k: res[k] for k in keep}
+    out["growth_test"] = {k: v for k, v in res["growth_test"].items()}
+    out["mz"] = res["mincer_zarnowitz"]["fits"]
+    out["paths"] = paths
+    out["rto_adjustments_mw"] = adj
+    out["checks"] = json.loads((DATA / "panel_checks.json").read_text())
+    return out
+
+
 if __name__ == "__main__":
     out = run()
     (DATA / "results.json").write_text(json.dumps(out, indent=1, default=float))
+    docs = HERE.parent / "docs" / "data"
+    if docs.exists():
+        (docs / "forecast.json").write_text(json.dumps(site_json(out), default=float))
     show = {k: v for k, v in out.items() if k not in ("net_errors", "mincer_zarnowitz")}
     show["mz"] = out["mincer_zarnowitz"]["fits"]
     for c in show["case_studies"].values():
