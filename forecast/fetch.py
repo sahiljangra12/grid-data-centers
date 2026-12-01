@@ -61,6 +61,11 @@ def pjm_reports(log: dict) -> None:
 
 
 def eia_zones(log: dict) -> None:
+    """Zone energy and peaks by calendar year and month (Eastern time), after the same
+    cleaning as the main study: impossible values and spikes outside 0.4-2.5x the 7-day
+    rolling median are removed, gaps of up to 6 hours interpolated. Energy is the mean
+    hourly load times the hours in the period, so a few missing hours do not bias it."""
+    from analysis import clean_hourly
     this_year = datetime.now(timezone.utc).year
     parts = []
     for year in range(C.START_YEAR, this_year + 1):
@@ -70,18 +75,25 @@ def eia_zones(log: dict) -> None:
                 continue
             parts.append(load_subregion(path))
             log["eia_files"].append(path.name)
-    sub = (pd.concat(parts, ignore_index=True)
-           .drop_duplicates(subset=["zone", "utc"], keep="last"))
-    # Calendar periods in Eastern prevailing time, as PJM reports them.
-    t = sub["local"]
-    sub = sub.assign(year=t.dt.year, month=t.dt.to_period("M").astype(str))
-    agg = dict(energy_gwh=("demand", lambda s: s.sum() / 1000), peak_mw=("demand", "max"),
-               hours=("demand", "count"), hours_missing=("demand", lambda s: int(s.isna().sum())))
-    sub.groupby(["zone", "year"]).agg(**agg).reset_index().round(3).to_csv(
-        DATA / "eia_zone_annual.csv", index=False)
-    sub.groupby(["zone", "month"]).agg(**agg).reset_index().round(3).to_csv(
-        DATA / "eia_zone_monthly.csv", index=False)
-    log["eia_last_hour_local"] = str(sub["local"].max())
+    sub = pd.concat(parts, ignore_index=True)
+    wide = sub.pivot_table(index="utc", columns="zone", values="demand", aggfunc="last")
+    clean, report = clean_hourly(wide)
+    log["eia_cleaning"] = report
+    # EIA stamps the end of each hour (UTC); assign each hour to the Eastern-time period it starts in.
+    et = (clean.index - pd.Timedelta(hours=1)).tz_localize("UTC").tz_convert("America/New_York")
+    long = clean.set_axis(et).rename_axis("et").reset_index().melt(
+        id_vars="et", var_name="zone", value_name="mw")
+    for key, per, name in (("year", "Y", "eia_zone_annual.csv"), ("month", "M", "eia_zone_monthly.csv")):
+        long[key] = long["et"].dt.tz_localize(None).dt.to_period(per).astype(str)
+        g = long.groupby(["zone", key])["mw"]
+        out = pd.DataFrame({"mean_mw": g.mean(), "peak_mw": g.max(), "hours": g.count()}).reset_index()
+        p = pd.PeriodIndex(out[key], freq=per)
+        hrs = (p.end_time - p.start_time).total_seconds().round() / 3600
+        out["hours_in_period"] = hrs.astype(int)
+        out["coverage"] = out["hours"] / out["hours_in_period"]
+        out["energy_gwh"] = out["mean_mw"] * out["hours_in_period"] / 1000
+        out.round(4).to_csv(DATA / name, index=False)
+    log["eia_last_hour_et"] = str(et.max())
 
 
 def main() -> None:
