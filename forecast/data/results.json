@@ -28,7 +28,7 @@
  },
  "case_studies": {
   "DOM": {
-   "beta": -1.180079195133561,
+   "beta": -1.1800791951335594,
    "rank_most_negative": 1,
    "rank_abs": 1,
    "n_zones": 19,
@@ -56,7 +56,7 @@
    }
   },
   "AEP": {
-   "beta": -0.35291191991119925,
+   "beta": -0.3529119199111993,
    "rank_most_negative": 6,
    "rank_abs": 14,
    "n_zones": 19,
