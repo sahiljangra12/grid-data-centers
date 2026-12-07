@@ -28,13 +28,13 @@
 {\small Whiting School of Engineering, Johns Hopkins University, Baltimore, MD, USA\par}
 {\small\texttt{sfnu1@jh.edu}\par}
 \vspace{0.8em}
-{\small November 2026 \quad$\cdot$\quad Data through 2026-12-01, results generated 2026-12-01\par}
+{\small November 2026 \quad$\cdot$\quad Data through 2026-12-08, results generated 2026-12-07\par}
 \end{center}
 
 \vspace{0.6em}
 \begin{center}\textbf{Abstract}\end{center}
 \begin{quote}\small
-Has the build-out of data centers since 2023 left a measurable mark on U.S.\ electricity demand, and what does serving it emit? This report uses 2.1 million hourly records from EIA Form~930, covering 10 balancing authorities and 19 load zones of the PJM Interconnection, from 2019-01-01 to 2026-12-01. Two zones separate from the rest. In the AEP zone (Ohio and Appalachia), yearly demand growth moved from $-$0.8\% to +5.5\%. A synthetic control that tracked the zone within 0.96\% before 2023 is now 15.1\% below it, a gap of 2,261~MW that ranks 1 of 18 zones in placebo tests. The Dominion zone (Virginia) is 30.9\% above its control, but that divergence predates 2023; its speed-up beyond its earlier trend is 859~MW and is not statistically conclusive. Structural break tests date the change to July 2024 in AEP and August 2024 in Dominion. In PJM, one more MWh of demand adds 0.424~t of CO$_2$, 16\% more than the average MWh. Serving the load that is new since 2023 emits about 11.7~Mt of CO$_2$ a year. Demand is observed by zone, not by customer, so attribution to data centers is circumstantial.
+Has the build-out of data centers since 2023 left a measurable mark on U.S.\ electricity demand, and what does serving it emit? This report uses 2.1 million hourly records from EIA Form~930, covering 10 balancing authorities and 19 load zones of the PJM Interconnection, from 2019-01-01 to 2026-12-08. Two zones separate from the rest. In the AEP zone (Ohio and Appalachia), yearly demand growth moved from $-$0.8\% to +5.5\%. A synthetic control that tracked the zone within 0.96\% before 2023 is now 15.1\% below it, a gap of 2,261~MW that ranks 1 of 18 zones in placebo tests. The Dominion zone (Virginia) is 30.9\% above its control, but that divergence predates 2023; its speed-up beyond its earlier trend is 858~MW and is not statistically conclusive. Structural break tests date the change to July 2024 in AEP and August 2024 in Dominion. In PJM, one more MWh of demand adds 0.424~t of CO$_2$, 16\% more than the average MWh. Serving the load that is new since 2023 emits about 11.7~Mt of CO$_2$ a year. Demand is observed by zone, not by customer, so attribution to data centers is circumstantial.
 \end{quote}
 \noindent{\small\textbf{Keywords:} electricity demand; data centers; synthetic control; structural break; marginal emissions; PJM; EIA-930}
 
@@ -64,7 +64,7 @@ PJM is the natural place to look. It is the largest U.S.\ grid operator, it cont
 \section{Data}
 
 \subsection{Source}
-All data comes from the U.S.\ Energy Information Administration's Form EIA-930, the Hourly Electric Grid Monitor \cite{eia930}, downloaded as six-month bulk files. Two tables are used: the balance table (hourly demand, net generation and generation by energy source for each balancing authority) and the subregion table (hourly demand for zones within the larger authorities). The sample runs from 2019-01-01 to 2026-12-01. Ten balancing authorities are kept: PJM, ERCOT, MISO, SPP, NYISO, ISO-NE, CAISO, Southern Company, TVA and Duke Energy Carolinas. EIA's anomaly-adjusted columns are used where they exist.
+All data comes from the U.S.\ Energy Information Administration's Form EIA-930, the Hourly Electric Grid Monitor \cite{eia930}, downloaded as six-month bulk files. Two tables are used: the balance table (hourly demand, net generation and generation by energy source for each balancing authority) and the subregion table (hourly demand for zones within the larger authorities). The sample runs from 2019-01-01 to 2026-12-08. Ten balancing authorities are kept: PJM, ERCOT, MISO, SPP, NYISO, ISO-NE, CAISO, Southern Company, TVA and Duke Energy Carolinas. EIA's anomaly-adjusted columns are used where they exist.
 
 \subsection{Cleaning}
 The feed contains occasional reporting errors, including zeros and values several orders of magnitude too large. Hourly demand is cleaned in three steps. Values at or below zero are removed. Values more than 2.5 times, or less than 0.4 times, the median of the surrounding week (a centered 169-hour window) are removed. Gaps of up to six hours are filled by linear interpolation. A month is used only if at least 90\% of its hours are present. In PJM zones the filter removes well under 0.01\% of hours, except in the small Rockland zone, which is dropped for incomplete coverage. That leaves 19 zones.
@@ -131,25 +131,25 @@ Of 19 PJM zones, two stand apart (Figure~\ref{fig:zones}, Table~\ref{tab:zones})
  & \multicolumn{4}{c}{Mean demand} & Baseload & \\ \cmidrule(lr){2-5}\cmidrule(lr){6-6}
 Zone & 2019--22 & 2023 on & Change & $p$ & Change & Recent MW \\
 \midrule
-AEP (Ohio, Appalachia) & $-$0.84 & +5.52 & +6.36 & $<$0.001 & +6.64 & 17,288 \\
-Dominion (Virginia) & +3.61 & +7.19 & +3.57 & $<$0.001 & +3.37 & 16,633 \\
+AEP (Ohio, Appalachia) & $-$0.84 & +5.52 & +6.37 & $<$0.001 & +6.65 & 17,289 \\
+Dominion (Virginia) & +3.61 & +7.19 & +3.57 & $<$0.001 & +3.37 & 16,632 \\
 Allegheny Power & $-$0.99 & +1.31 & +2.30 & $<$0.001 & +2.43 & 5,883 \\
-Dayton & $-$0.70 & +1.48 & +2.18 & 0.002 & +1.61 & 2,052 \\
+Dayton & $-$0.70 & +1.48 & +2.18 & 0.002 & +1.62 & 2,052 \\
 ComEd (Chicago) & $-$1.00 & +0.99 & +1.99 & 0.002 & +2.36 & 10,991 \\
-Delmarva & $-$1.47 & +0.49 & +1.96 & 0.078 & +1.65 & 2,127 \\
-Duke Ohio and Kentucky & $-$0.80 & +0.83 & +1.64 & 0.013 & +0.52 & 3,037 \\
-Pepco (Washington) & $-$1.10 & +0.54 & +1.64 & 0.119 & +1.02 & 3,298 \\
-PECO (Philadelphia) & $-$0.74 & +0.72 & +1.46 & 0.114 & +1.43 & 4,499 \\
-East Kentucky & +1.26 & +2.58 & +1.31 & 0.128 & $-$0.05 & 1,681 \\
-Baltimore Gas and Electric & $-$0.82 & +0.45 & +1.27 & 0.187 & +1.35 & 3,548 \\
-Jersey Central & $-$0.46 & +0.76 & +1.22 & 0.165 & +0.46 & 2,576 \\
-FirstEnergy Ohio & +0.10 & +1.28 & +1.17 & 0.065 & +0.89 & 7,858 \\
-PSEG (New Jersey) & $-$0.20 & +0.47 & +0.67 & 0.479 & +0.25 & 4,950 \\
-Atlantic City Electric & $-$1.05 & $-$0.49 & +0.56 & 0.500 & $-$0.84 & 1,156 \\
-Duquesne (Pittsburgh) & $-$0.19 & $-$0.37 & $-$0.18 & 0.773 & $-$1.11 & 1,479 \\
-Penelec & +0.04 & $-$0.16 & $-$0.21 & 0.768 & $-$0.13 & 1,943 \\
-Met-Ed & +0.19 & $-$0.28 & $-$0.47 & 0.541 & $-$1.88 & 1,780 \\
-PPL (Pennsylvania) & +1.54 & +0.29 & $-$1.25 & 0.433 & $-$1.42 & 4,832 \\
+Delmarva & $-$1.47 & +0.49 & +1.96 & 0.079 & +1.65 & 2,127 \\
+Duke Ohio and Kentucky & $-$0.80 & +0.84 & +1.64 & 0.013 & +0.54 & 3,037 \\
+Pepco (Washington) & $-$1.10 & +0.54 & +1.64 & 0.121 & +1.02 & 3,297 \\
+PECO (Philadelphia) & $-$0.74 & +0.72 & +1.46 & 0.114 & +1.44 & 4,499 \\
+East Kentucky & +1.26 & +2.58 & +1.32 & 0.126 & $-$0.05 & 1,681 \\
+Baltimore Gas and Electric & $-$0.82 & +0.45 & +1.27 & 0.188 & +1.36 & 3,548 \\
+Jersey Central & $-$0.46 & +0.76 & +1.22 & 0.166 & +0.46 & 2,576 \\
+FirstEnergy Ohio & +0.10 & +1.28 & +1.18 & 0.064 & +0.89 & 7,858 \\
+PSEG (New Jersey) & $-$0.20 & +0.47 & +0.66 & 0.485 & +0.24 & 4,949 \\
+Atlantic City Electric & $-$1.05 & $-$0.49 & +0.56 & 0.503 & $-$0.82 & 1,156 \\
+Duquesne (Pittsburgh) & $-$0.19 & $-$0.36 & $-$0.17 & 0.789 & $-$1.10 & 1,479 \\
+Penelec & +0.05 & $-$0.17 & $-$0.21 & 0.766 & $-$0.13 & 1,942 \\
+Met-Ed & +0.20 & $-$0.28 & $-$0.47 & 0.537 & $-$1.88 & 1,780 \\
+PPL (Pennsylvania) & +1.54 & +0.29 & $-$1.25 & 0.433 & $-$1.41 & 4,832 \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -157,7 +157,7 @@ PPL (Pennsylvania) & +1.54 & +0.29 & $-$1.25 & 0.433 & $-$1.42 & 4,832 \\
 
 \subsection{Synthetic control}\label{sec:scm}
 
-\paragraph{AEP.} The synthetic control reproduces AEP's pre-2023 demand with an RMSPE of 0.96\% (Figure~\ref{fig:aep}). Over December 2025 to November 2026, AEP is 15.1\% above it, or 2,261~MW on average (leave-one-out range 2,152 to 2,494). Its post/pre error ratio ranks 1 of 18 ($p$ = 0.056, the smallest attainable). The placebo start date gives a gap of +0.0\%, as it should if nothing was happening before 2023. Removing AEP's own earlier trend leaves the estimate essentially unchanged, because that trend was flat (Table~\ref{tab:scm}).
+\paragraph{AEP.} The synthetic control reproduces AEP's pre-2023 demand with an RMSPE of 0.96\% (Figure~\ref{fig:aep}). Over December 2025 to November 2026, AEP is 15.1\% above it, or 2,261~MW on average (leave-one-out range 2,152 to 2,495). Its post/pre error ratio ranks 1 of 18 ($p$ = 0.056, the smallest attainable). The placebo start date gives a gap of +0.0\%, as it should if nothing was happening before 2023. Removing AEP's own earlier trend leaves the estimate essentially unchanged, because that trend was flat (Table~\ref{tab:scm}).
 
 \begin{figure}[H]
 \centering
@@ -165,7 +165,7 @@ PPL (Pennsylvania) & +1.54 & +0.29 & $-$1.25 & 0.433 & $-$1.42 & 4,832 \\
 \caption{AEP zone against its synthetic control. The dashed line marks January 2023. The grey band in (b) contains 90\% of placebo zones.}\label{fig:aep}
 \end{figure}
 
-\paragraph{Dominion.} Dominion is 30.9\% above its synthetic control (3,924~MW), but the fit before 2023 is poor at 4.2\%: no weighted average of other zones grew as fast as Dominion did even then (Figure~\ref{fig:dom}a). The placebo start date confirms it, with a gap of +10.3\% using pre-2023 data alone. The levels estimate therefore measures Dominion's long-running divergence, not an effect dated to 2023. The acceleration version fits well before 2023 (1.25\%) and finds a gap of 5.4\%, or 859~MW, ranking 2 of 18 ($p$ = 0.111). That is suggestive of a speed-up but does not meet a conventional threshold.
+\paragraph{Dominion.} Dominion is 30.9\% above its synthetic control (3,924~MW), but the fit before 2023 is poor at 4.2\%: no weighted average of other zones grew as fast as Dominion did even then (Figure~\ref{fig:dom}a). The placebo start date confirms it, with a gap of +10.3\% using pre-2023 data alone. The levels estimate therefore measures Dominion's long-running divergence, not an effect dated to 2023. The acceleration version fits well before 2023 (1.25\%) and finds a gap of 5.4\%, or 858~MW, ranking 2 of 18 ($p$ = 0.111). That is suggestive of a speed-up but does not meet a conventional threshold.
 
 \begin{figure}[H]
 \centering
@@ -180,11 +180,11 @@ PPL (Pennsylvania) & +1.54 & +0.29 & $-$1.25 & 0.433 & $-$1.42 & 4,832 \\
 \toprule
 Specification & Gap (\%) & MW & Leave-one-out MW & Pre-RMSPE (\%) & Ratio & Rank & $p$ \\
 \midrule
-AEP, levels & +15.1 & 2,261 & 2,152--2,494 & 0.96 & 8.7 & 1/18 & 0.056 \\
+AEP, levels & +15.1 & 2,261 & 2,152--2,495 & 0.96 & 8.7 & 1/18 & 0.056 \\
 AEP, acceleration & +15.2 & 2,283 & 2,184--2,424 & 0.96 & 8.8 & 1/18 & 0.056 \\
 AEP, placebo start 2021-01 & +0.0 &  &  &  &  & 8/18 & 0.444 \\
-Dominion, levels & +30.9 & 3,924 & 3,881--4,239 & 4.20 & 4.5 & 1/18 & 0.056 \\
-Dominion, acceleration & +5.4 & 859 & 749--1,206 & 1.25 & 3.2 & 2/18 & 0.111 \\
+Dominion, levels & +30.9 & 3,924 & 3,881--4,240 & 4.20 & 4.5 & 1/18 & 0.056 \\
+Dominion, acceleration & +5.4 & 858 & 748--1,203 & 1.25 & 3.2 & 2/18 & 0.111 \\
 Dominion, placebo start 2021-01 & +10.3 &  &  &  &  & 1/18 & 0.056 \\
 \bottomrule
 \end{tabular}
@@ -221,8 +221,8 @@ Dominion's share of PJM demand rose from 13.0\% to 17.1\%, and AEP's from 16.4\%
 \toprule
 Zone & Share 2019 & Latest & Break & Slope before & Slope after & Sup-$F$ & $p$ \\
 \midrule
-AEP & 16.40 & 17.76 & July 2024 & $-$0.04 & +0.87 & 387.7 & 0.001 \\
-Dominion & 12.96 & 17.07 & August 2024 & +0.52 & +0.85 & 38.0 & 0.002 \\
+AEP & 16.40 & 17.77 & July 2024 & $-$0.04 & +0.87 & 387.8 & 0.001 \\
+Dominion & 12.96 & 17.07 & August 2024 & +0.52 & +0.85 & 37.9 & 0.002 \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -246,14 +246,14 @@ Region & 2019--22 & 95\% CI & 2023 on & 95\% CI & Change & $p$ \\
 \midrule
 SPP (Central) & +1.17 & [+0.4, +1.9] & +3.91 & [+3.0, +4.8] & +2.74 & $<$0.001 \\
 PJM (Mid-Atlantic) & +0.52 & [$-$0.1, +1.1] & +2.90 & [+2.4, +3.4] & +2.38 & $<$0.001 \\
-ERCOT (Texas) & +4.68 & [+3.6, +5.8] & +6.39 & [+5.5, +7.2] & +1.70 & 0.053 \\
-MISO (Midwest) & +0.18 & [$-$0.5, +0.9] & +1.54 & [+0.7, +2.4] & +1.36 & 0.049 \\
-Tennessee Valley Authority & +0.81 & [$-$0.1, +1.7] & +1.78 & [+0.8, +2.8] & +0.97 & 0.273 \\
-NYISO (New York) & $-$0.09 & [$-$0.7, +0.5] & +0.51 & [$-$0.3, +1.3] & +0.59 & 0.340 \\
-Southern Company & +0.25 & [$-$0.8, +1.3] & +0.68 & [$-$0.4, +1.8] & +0.43 & 0.672 \\
-ISO-NE (New England) & $-$0.71 & [$-$1.4, +0.0] & $-$0.33 & [$-$1.3, +0.7] & +0.38 & 0.624 \\
-Duke Energy Carolinas & +0.87 & [$-$0.2, +1.9] & +1.10 & [+0.5, +1.7] & +0.23 & 0.749 \\
-CAISO (California) & +1.21 & [+0.6, +1.9] & +1.27 & [+0.6, +1.9] & +0.06 & 0.916 \\
+ERCOT (Texas) & +4.68 & [+3.6, +5.8] & +6.39 & [+5.5, +7.2] & +1.71 & 0.053 \\
+MISO (Midwest) & +0.18 & [$-$0.5, +0.9] & +1.55 & [+0.7, +2.4] & +1.37 & 0.048 \\
+Tennessee Valley Authority & +0.81 & [$-$0.1, +1.7] & +1.78 & [+0.8, +2.8] & +0.97 & 0.272 \\
+NYISO (New York) & $-$0.09 & [$-$0.7, +0.5] & +0.51 & [$-$0.3, +1.3] & +0.60 & 0.331 \\
+Southern Company & +0.25 & [$-$0.8, +1.3] & +0.69 & [$-$0.4, +1.8] & +0.44 & 0.664 \\
+ISO-NE (New England) & $-$0.71 & [$-$1.4, +0.0] & $-$0.32 & [$-$1.3, +0.7] & +0.39 & 0.615 \\
+Duke Energy Carolinas & +0.87 & [$-$0.2, +1.9] & +1.11 & [+0.5, +1.7] & +0.23 & 0.746 \\
+CAISO (California) & +1.21 & [+0.6, +1.9] & +1.27 & [+0.6, +1.9] & +0.07 & 0.911 \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -276,14 +276,14 @@ In PJM the marginal emission factor since 2023 is 0.424~t/MWh (95\% interval 0.4
 Region & Marginal 2019--22 & Marginal 2023 on & 95\% CI & $p$ (change) & Average \\
 \midrule
 PJM (Mid-Atlantic) & 0.481 & 0.424 & [0.420, 0.428] & $<$0.001 & 0.365 \\
-ERCOT (Texas) & 0.552 & 0.450 & [0.444, 0.457] & $<$0.001 & 0.316 \\
+ERCOT (Texas) & 0.552 & 0.450 & [0.443, 0.456] & $<$0.001 & 0.316 \\
 MISO (Midwest) & 0.679 & 0.628 & [0.623, 0.633] & $<$0.001 & 0.461 \\
-SPP (Central) & 0.596 & 0.574 & [0.568, 0.580] & $<$0.001 & 0.415 \\
+SPP (Central) & 0.597 & 0.574 & [0.568, 0.580] & $<$0.001 & 0.415 \\
 NYISO (New York) & 0.330 & 0.323 & [0.319, 0.326] & 0.005 & 0.233 \\
 ISO-NE (New England) & 0.358 & 0.302 & [0.298, 0.307] & $<$0.001 & 0.260 \\
-CAISO (California) & 0.235 & 0.148 & [0.142, 0.155] & $<$0.001 & 0.188 \\
-Southern Company & 0.506 & 0.507 & [0.502, 0.513] & 0.656 & 0.398 \\
-Tennessee Valley Authority & 0.287 & 0.221 & [0.216, 0.227] & $<$0.001 & 0.329 \\
+CAISO (California) & 0.235 & 0.148 & [0.141, 0.154] & $<$0.001 & 0.188 \\
+Southern Company & 0.506 & 0.507 & [0.501, 0.512] & 0.771 & 0.398 \\
+Tennessee Valley Authority & 0.287 & 0.221 & [0.215, 0.227] & $<$0.001 & 0.329 \\
 Duke Energy Carolinas & 0.411 & 0.391 & [0.384, 0.397] & $<$0.001 & 0.301 \\
 \bottomrule
 \end{tabular}
@@ -291,7 +291,7 @@ Duke Energy Carolinas & 0.411 & 0.391 & [0.384, 0.397] & $<$0.001 & 0.301 \\
 
 
 \subsection{Emissions from the additional load}\label{sec:emissions}
-Summing the acceleration estimates for the two zones gives 3,142~MW of demand that is new since 2023, or 27.5~TWh a year. At PJM's marginal factor that is 11.7~Mt of CO$_2$ a year, with a range of 10.8 to 13.6 from the leave-one-out refits and the interval on the marginal factor. Using the average factor would give 10.1~Mt. If all of Dominion's divergence from comparison zones is counted, including the part that predates 2023, the load is 6,185~MW and the emissions 23.0~Mt a year (Table~\ref{tab:emissions}).
+Summing the acceleration estimates for the two zones gives 3,141~MW of demand that is new since 2023, or 27.5~TWh a year. At PJM's marginal factor that is 11.7~Mt of CO$_2$ a year, with a range of 10.8 to 13.6 from the leave-one-out refits and the interval on the marginal factor. Using the average factor would give 10.1~Mt. If all of Dominion's divergence from comparison zones is counted, including the part that predates 2023, the load is 6,185~MW and the emissions 23.0~Mt a year (Table~\ref{tab:emissions}).
 
 \begin{table}[H]
 \centering\footnotesize
@@ -300,7 +300,7 @@ Summing the acceleration estimates for the two zones gives 3,142~MW of demand th
 \toprule
 Reading & AEP MW & Dominion MW & Total MW & TWh/yr & Mt CO$_2$/yr & Range & At average \\
 \midrule
-New since 2023 (acceleration) & 2,283 & 859 & 3,142 & 27.5 & 11.7 & 10.8--13.6 & 10.1 \\
+New since 2023 (acceleration) & 2,283 & 858 & 3,141 & 27.5 & 11.7 & 10.8--13.6 & 10.1 \\
 All divergence (levels) & 2,261 & 3,924 & 6,185 & 54.2 & 23.0 & 22.2--25.2 & 19.8 \\
 \bottomrule
 \end{tabular}
@@ -309,7 +309,7 @@ All divergence (levels) & 2,261 & 3,924 & 6,185 & 54.2 & 23.0 & 22.2--25.2 & 19.
 
 \section{Robustness}
 \begin{itemize}
-\item \textbf{Comparison pool.} Leave-one-out refits move the AEP estimate between 2,152 and 2,494~MW. No single comparison zone drives it.
+\item \textbf{Comparison pool.} Leave-one-out refits move the AEP estimate between 2,152 and 2,495~MW. No single comparison zone drives it.
 \item \textbf{Pre-existing trends.} The placebo start date separates the two zones cleanly: +0.0\% for AEP and +10.3\% for Dominion. This is why Dominion's headline number uses the acceleration version.
 \item \textbf{Contamination between zones.} Each zone of interest is removed from the other's comparison pool. Other zones may also host data centers, which would bias the estimates toward zero.
 \item \textbf{Load shape.} Load factor (mean over peak demand) has risen in both zones and fallen in the rest of PJM, consistent with added round-the-clock load. Baseload shows the same acceleration as mean demand (Table~\ref{tab:zones}).
