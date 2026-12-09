@@ -157,3 +157,35 @@ def run(zone_clean: pd.DataFrame, core: list[str], zones: dict[str, str]) -> dic
             for lvl in prof["thresholds"]}
         out["systems"][key] = prof
     return out
+
+
+SLIDER_MAX = {"PJM": 30000, "zone": 6000}
+
+
+def export_series(zone_clean: pd.DataFrame, core: list[str], zones: dict[str, str]) -> dict:
+    """The hours the website's what-if simulator needs, so it can recompute cuts in the browser.
+
+    For each area and weather year (shifted to today's load level), only hours whose load is
+    within the largest slider value of the strictest stress level are kept: no other hour can
+    ever be cut. Hours are stored as offsets from the year's first hour (UTC), delta-encoded.
+    """
+    pjm = zone_clean[core].sum(axis=1, min_count=len(core))
+    systems = {"PJM": (pjm, SLIDER_MAX["PJM"])}
+    for z in zones:
+        if z in zone_clean:
+            systems[z] = (zone_clean[z], SLIDER_MAX["zone"])
+    out = {"levels_pct_of_peak": list(LEVELS), "systems": {}}
+    for key, (load, dmax) in systems.items():
+        shifted, peak, ref = weather_years(load)
+        floor = peak * min(LEVELS) / 100 - dmax
+        years = {}
+        for y, s in shifted.items():
+            start = pd.Timestamp(f"{y}-01-01")
+            keep = s[s > floor]
+            offs = ((keep.index - start) / pd.Timedelta(hours=1)).astype(int).to_numpy()
+            years[str(y)] = {"hours_in_year": int(len(s)),
+                             "h": np.diff(offs, prepend=0).astype(int).tolist(),
+                             "mw": np.round(keep.to_numpy()).astype(int).tolist()}
+        out["systems"][key] = {"peak_mw": round(peak), "reference_year": ref, "max_added_mw": dmax,
+                               "years": years}
+    return out

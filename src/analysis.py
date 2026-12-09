@@ -569,6 +569,9 @@ def run(balance_path: Path = C.BALANCE_FILE, subregion_path: Path = C.SUBREGION_
 
     # ---- 8. how often would non-firm data center load be interrupted?
     interruptions = interruption.run(zone_clean, core, {z: C.HOT_ZONES[z] for z in hot})
+    if out_path is not None:
+        series = interruption.export_series(zone_clean, core, {z: C.HOT_ZONES[z] for z in hot})
+        (Path(out_path).parent / "flex_series.json").write_text(json.dumps(series, separators=(",", ":")))
 
     # ---- load factor (flat, round-the-clock load raises it)
     def load_factor(hourly: pd.Series) -> dict:
@@ -673,6 +676,8 @@ def run(balance_path: Path = C.BALANCE_FILE, subregion_path: Path = C.SUBREGION_
         "load_factor": load_factors, "emissions": emissions,
         "headline": headline, "latest_week_pjm": latest,
         "weather": weather_out, "interruption": interruptions,
+        "zone_index": {"months": month_labels(zm.index),
+                       "zones": {z: rl(rolling_index(zm[z]), 1) for z in core}},
     }
     if out_path is not None:
         out_path = Path(out_path)
