@@ -287,7 +287,7 @@ function drawCard(){
     <div><svg class="spark" id="spark" aria-label="Demand index, 12-month average, 2019 = 100"></svg><p class="hint">Demand, 12-month average, 2019 = 100. The vertical line is January 2023.</p></div>
     <dl>${rows.map(([a,b])=>`<dt>${a}</dt><dd class="num">${b}</dd>`).join("")}</dl>
     ${fx?`<p class="hint"><a href="#whatif">Try a data center in ${NAMES[z]}</a></p>`:`<p class="hint">Of the zones outside AEP and Dominion, none sped up by more than ${fmt(rest,1)} points.</p>`}`;
-  spark($("spark"),R.zone_index.zones[z]||[],R.zone_index.months);
+  if(R.zone_index)spark($("spark"),R.zone_index.zones[z]||[],R.zone_index.months);
 }
 
 /* ---------- simulator ---------- */
