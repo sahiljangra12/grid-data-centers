@@ -248,3 +248,126 @@ const whenReady = new Promise(res => {
 });
 Promise.all([whenReady, fReady]).then(() => requestAnimationFrame(startMotion));
 let fw = innerWidth; addEventListener("resize", () => { if (innerWidth === fw) return; fw = innerWidth; clearTimeout(drawForecast.t); drawForecast.t = setTimeout(drawForecast, 200); });
+
+/* ======================================================================
+   Self-explaining layer (NASA-style theme, December 2026)
+   ====================================================================== */
+const QUESTIONS = {
+  "zones.html": ["Question 1 of 7", "Where is demand growing fastest?"],
+  "twin.html": ["Question 2 of 7", "How much extra demand is there?"],
+  "timing.html": ["Question 3 of 7", "When did it start?"],
+  "regions.html": ["Question 4 of 7", "Is it happening outside PJM too?"],
+  "carbon.html": ["Question 5 of 7", "What does the new demand emit?"],
+  "flex.html": ["Question 6 of 7", "Could the grid take more if data centers flex?"],
+  "forecasts.html": ["Question 7 of 7", "Did the forecast load arrive?"],
+  "live.html": ["Live data", "What is the grid doing this week?"],
+  "report.html": ["Reference", "The full technical report"],
+  "next.html": ["Reference", "What has been done and what comes next"],
+};
+const HOWTO = {
+  "c-zones": "Each bar is one PJM zone. It shows how much faster (right) or slower (left) the zone's yearly demand grew after January 2023 than before, in percentage points. Look for bars far out on their own: those zones changed in a way the others did not.",
+  "c-zone-index": "Every line starts at 100 in 2019, so 120 means 20% more electricity than in 2019. Each point averages the 12 months before it, which cancels out summer and winter. The dotted line marks January 2023; watch which lines bend upward after it.",
+  "c-zone-base": "Same as the chart beside it, but only for the quietest hour of each month: the power that is still drawn at night in mild weather. Homes and offices switch off; data centers do not, so they show up here first.",
+  "c-loadfactor": "Load factor is average demand divided by peak demand. 100% would mean perfectly flat use around the clock. A rising line means the zone's demand is getting steadier, which is what round-the-clock data centers do.",
+  "c-scm": "The line is the gap between the real zone and its statistical twin, as a percent of demand. Near zero before 2023 means the twin was a good stand-in. The grey band is the range seen in zones with no boom; a line climbing far above it after 2023 is the estimated extra demand.",
+  "c-twin-lines": "The coloured line is the real zone; the dashed line is its twin, built from a weighted mix of other zones. Before 2023 the two should lie on top of each other. The space that opens between them after 2023 is the estimate.",
+  "c-placebo": "Every zone gets the same test, as if it were the one with data centers. The bar shows how much bigger its post-2023 gap is than its pre-2023 fit. A real effect should top this list; if many zones scored as high, the result would be chance.",
+  "c-share": "Each line is one zone's share of all PJM demand. A flat line means the zone grows at the same pace as PJM. A line that bends upward is taking a growing slice. Markers show the month the statistical test dates the bend.",
+  "c-share-raw": "The same shares month by month, without smoothing. It is noisier, so use it to check that the bends in the smoothed chart are real and not an artefact of averaging.",
+  "c-regions": "Each row is one U.S. grid region. The left dot is baseload growth per year before 2023, the right dot after. A long arrow to the right means the region's always-on demand sped up. Filled dots are statistically clear changes.",
+  "c-region-index": "Lines start at 100 in 2019; each is a region's quiet-hour (baseload) demand averaged over 12 months. Steeper lines mean faster growth in the demand that never switches off.",
+  "c-mef": "Two measures of carbon per megawatt-hour. Blue is the grid's average. Red is the marginal rate, the carbon from one extra megawatt-hour of demand, with its 95% uncertainty range. When red sits above blue, new load is dirtier than the average.",
+  "c-mix": "When demand rises by one megawatt-hour, which plants supply it? Each bar is a fuel's share of that response. Longer bars for gas and coal mean new load is mostly met by fossil plants.",
+  "c-genmix": "How PJM's total electricity was made each year, by fuel. This is the average mix, which is different from what answers extra demand (the chart above).",
+  "c-mix-compare": "The same response as above, before 2023 and after. A shift between the two bars shows whether the plants that answer new demand have changed.",
+  "c-flex": "How many hours a year a data center would be cut if it agreed to switch off when the grid is stressed, as more of it is added (left to right). Each line is a different definition of 'stressed'. A flat, low line means there is room to connect it.",
+  "c-flex-month": "When in the year the cuts would fall. Tall bars in summer months mean heat waves drive the stress.",
+  "c-flex-hour": "When in the day the cuts would start, in Eastern time. A peak in the late afternoon or evening matches when air conditioning and the evening peak meet.",
+  "c-fpaths": "The black line is what was actually metered each year. Every thin line is one January forecast, starting from the metered value of its own first year. Grey lines below the black line under-forecast; red lines carry large data center adjustments.",
+  "c-frto": "Each line is one January forecast, showing the megawatts PJM added for big new customers (mostly data centers) for each future year. The newest forecasts sit far above the older ones: the expected data center load has grown with every edition.",
+  "c-fevent": "Points show the zone's forecast error, compared with the forecast just before large adjustments began (set to zero). The grey band is what zones without adjustments looked like. Points outside the band before the dotted line mean the zone was already different.",
+  "c-fpreview": "Each dot is a zone. Left to right: how much data center load PJM added for 2026. Up and down: whether metered growth came in above (up) or below (down) the forecast. The grey strip is the normal range; red dots far below it fell short.",
+  "c-live": "Each colour is a type of power plant; the stack's height is total generation each hour over the last seven days. Watch solar swell at midday and gas fill the evening peak.",
+  "c-demand": "How much electricity PJM's customers used each hour. The daily wave is people waking, working and sleeping; weekends sit lower.",
+  "c-intensity": "Tonnes of CO2 for each megawatt-hour generated, hour by hour. It dips when solar, wind and nuclear make up more of the mix and rises when coal and gas ramp up.",
+};
+const TERMS = [
+  [/\bPJM\b/, "PJM: the grid operator that runs the power market from Chicago to Virginia, serving about 67 million people in 13 states and Washington, DC."],
+  [/\bbaseload\b/i, "Baseload: the demand that never switches off. Here, the quietest 5% of hours in a month."],
+  [/\bload factor\b/i, "Load factor: average demand divided by peak demand. Higher means flatter, round-the-clock use."],
+  [/\b(statistical twin|synthetic control|synthetic twin)\b/i, "Statistical twin (synthetic control): a weighted blend of other zones that moved in step with a zone before 2023, used to estimate what would have happened without the boom."],
+  [/\bplacebo\b/i, "Placebo test: running the same method on zones that had no boom. If the real result is not unusual among them, it is not evidence."],
+  [/\bmarginal\b/i, "Marginal: about the next unit. Marginal emissions are the CO2 from one extra megawatt-hour of demand, supplied by whichever plants ramp up."],
+  [/\bcapacity auction\b/i, "Capacity auction: PJM pays power plants to be available years ahead, buying enough for its own load forecast. Customers pay the bill."],
+  [/\b(large-load )?adjustments?\b/i, "Large-load adjustment: megawatts PJM adds to its forecast for specific new customers reported by utilities, mostly data centers."],
+  [/\bstructural break\b/i, "Structural break: the point in time where a trend changes slope. A statistical test finds the most likely month."],
+  [/\bpercentage points?\b/i, "Percentage points: the plain difference between two percentages. Growth going from 2% to 5% a year is a change of 3 percentage points."],
+  [/\bp\s?[=<]\s?0?\.\d+/, "p-value: how often a result this large would appear by chance if nothing had changed. Small values (below 0.05) mean chance is an unlikely explanation."],
+  [/\bMWh\b/, "MWh (megawatt-hour): electricity used by about 1,000 homes for an hour, roughly."],
+  [/\bGW\b/, "GW (gigawatt): 1,000 megawatts, roughly the output of one large power plant."],
+  [/\bEIA\b/, "EIA: the U.S. Energy Information Administration, the federal agency that publishes hourly grid data (Form EIA-930) used here."],
+  [/\b(nonfirm|non-firm)\b/i, "Non-firm service: a grid connection that the utility may cut back when the system is stressed, in exchange for connecting sooner."],
+];
+function selfExplain() {
+  const here = location.pathname.split("/").pop() || "index.html";
+  // 1. "Start here" in the top bar
+  const nav = document.querySelector(".nav");
+  if (nav && !nav.querySelector(".start")) {
+    const a = document.createElement("a");
+    a.className = "start"; a.href = "index.html#start"; a.innerHTML = "<span>Start here</span><i>→</i>";
+    nav.appendChild(a);
+  }
+  // 2. Question label in the hero
+  const q = QUESTIONS[here], crumbs = document.querySelector(".pagehead .crumbs");
+  if (q && crumbs && !crumbs.querySelector(".qn")) crumbs.innerHTML = `<span class="qn">${q[0]}</span>` + crumbs.innerHTML.replace(/Console/, "Home");
+  // 3. On this page
+  const heads = [...document.querySelectorAll("main section.block > h2, main section.block .text > h2, main section.block > div > h2")].filter(h => h.offsetParent !== null || true);
+  if (heads.length > 2 && !document.querySelector(".onpage")) {
+    const box = document.createElement("nav"); box.className = "onpage"; box.setAttribute("aria-label", "On this page");
+    box.innerHTML = "<b>On this page</b>" + heads.map((h, i) => {
+      if (!h.id) h.id = "s-" + (h.textContent.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) || i);
+      return `<a href="#${h.id}">${h.textContent.trim()}</a>`;
+    }).join("");
+    const anchor = document.querySelector("main .explain") || document.querySelector(".pagehead");
+    if (anchor) anchor.after(box);
+  }
+  // 4. How to read each chart
+  document.querySelectorAll(".chart[id]").forEach(c => {
+    const t = HOWTO[c.id]; if (!t || c.dataset.howto) return;
+    c.dataset.howto = 1;
+    const box = document.createElement("p"); box.className = "howto"; box.innerHTML = `<b>How to read it</b><span>${t}</span>`;
+    let at = c, prev = c.previousElementSibling;
+    while (prev && prev.classList.contains("controls")) { at = prev; prev = prev.previousElementSibling; }
+    at.before(box);
+  });
+  // 5. Hover definitions for jargon: first use on the page, in running text only
+  const used = new Set();
+  const nodes = document.querySelectorAll("main section.block p:not(.chart-title):not(.chart-sub):not(.howto), main .explain p, main .takeaway, main li");
+  nodes.forEach(p => {
+    if (p.closest(".howto,.onpage,.controls,table,.chart,.btns")) return;
+    TERMS.forEach(([re, def], k) => {
+      if (used.has(k)) return;
+      const walker = document.createTreeWalker(p, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement.closest("a,.term,b,strong,h2,h3") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+      let n;
+      while ((n = walker.nextNode())) {
+        const m = n.nodeValue.match(re);
+        if (!m) continue;
+        const after = n.splitText(m.index); after.splitText(m[0].length);
+        const span = document.createElement("span");
+        span.className = "term"; span.tabIndex = 0; span.dataset.def = def; span.textContent = after.nodeValue;
+        after.replaceWith(span); used.add(k); break;
+      }
+    });
+  });
+  document.addEventListener("pointermove", e => {
+    const t = e.target.closest && e.target.closest(".term");
+    if (t && typeof showTip === "function") showTip(t.dataset.def, e);
+  });
+  document.addEventListener("pointerout", e => { if (e.target.closest && e.target.closest(".term") && typeof hideTip === "function") hideTip(); });
+  document.addEventListener("focusin", e => {
+    const t = e.target.closest && e.target.closest(".term"); if (!t || typeof showTip !== "function") return;
+    const r = t.getBoundingClientRect(); showTip(t.dataset.def, { clientX: r.left, clientY: r.bottom, pageX: r.left + scrollX, pageY: r.bottom + scrollY });
+  });
+  document.addEventListener("focusout", e => { if (e.target.closest && e.target.closest(".term") && typeof hideTip === "function") hideTip(); });
+}
+selfExplain();
