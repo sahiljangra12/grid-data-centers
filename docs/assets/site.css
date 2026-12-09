@@ -342,3 +342,44 @@ footer{color:var(--ink-2)}
 .rv{opacity:1!important;transform:none!important}
 .explain{position:static;top:auto;margin:28px var(--pad) 0;box-shadow:none}
 .explain::before,.explain::after{display:none}
+
+/* ===== Control-room theme (December 2026): matches the console home page; overrides the blocks above ===== */
+:root{
+  --bg:#08131F; --ink:#DDE8F3; --ink-2:#9DB2C7; --ink-3:#6C8399; --line:#22405E; --panel:#0E1E30;
+  --band:#1C3550; --zero:#6C8399; --grid:#132A42; --hot:#F5A524; --cool:#45C4D9; --neutral:#54708A;
+  --display:Saira,system-ui,sans-serif; --body:Saira,system-ui,sans-serif; --pad:clamp(12px,2.4vw,28px);
+}
+html,body{background:var(--bg)}
+body{background:radial-gradient(1200px 600px at 70% -10%,#10314F 0,transparent 60%),var(--bg);background-attachment:fixed}
+h1,h2,h3{font-stretch:115%;font-weight:750}
+:focus-visible{outline:2px solid var(--hot)}
+.nav{position:sticky;top:0;background:#0A1828e6;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:14px var(--pad)}
+.mark{font-stretch:125%;font-weight:800;font-size:18px;color:var(--ink);display:inline-flex;align-items:center;gap:10px}
+.mark::before{content:"";width:9px;height:9px;border-radius:50%;background:#3DD68C;box-shadow:0 0 10px #3DD68C}
+.mark span{color:var(--hot)}
+.nav li a{font-stretch:90%;font-size:14.5px;color:var(--ink-2);background-image:linear-gradient(var(--hot),var(--hot))}
+.nav li a:hover,.nav li a[aria-current="page"]{color:var(--ink)}
+@media (max-width:1080px){.nav ul{background:#0A1828}}
+.pagehead,.pagehead.photo{border-bottom:1px solid var(--line);padding:clamp(28px,4vw,56px) var(--pad) 28px}
+.pagehead h1{font-size:clamp(34px,4.6vw,64px)}
+.crumbs a:hover{color:var(--hot)}
+section.block{margin:14px var(--pad);padding:clamp(22px,3vw,36px);border:1px solid var(--line);border-radius:6px;background:linear-gradient(180deg,#12273D,#0E1E30)}
+.explain{background:linear-gradient(90deg,#2A1D07,#0E1E30 70%);border:1px solid #5A3B0A;border-left:3px solid var(--hot);border-radius:6px;margin:14px var(--pad) 0}
+.explain .tag{color:var(--hot)}
+.controls button{border:1px solid #2E5578;color:var(--ink-2);background:#0C1C2E;border-radius:4px}
+.controls button[aria-pressed="true"]{background:var(--hot);color:#1A1204;border-color:var(--hot);font-weight:650}
+.btn{border:1px solid var(--hot);color:var(--ink);border-radius:5px}
+.btn:hover{background:var(--hot);color:#1A1204}
+table.plain th,table.plain td{border-bottom-color:var(--line)}
+table.plain tbody tr:hover{background:#173250}
+.stats{border-top-color:var(--line)}
+.prevnext{margin:14px var(--pad);border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#0E1E30}
+.prevnext a{font-stretch:112%}
+.prevnext a:hover,.prevnext a:focus-visible{color:#1A1204;background-image:linear-gradient(var(--hot),var(--hot))}
+.prevnext a.next{border-left-color:var(--line)}
+.cards a:hover,.cards a:focus-visible{color:#1A1204}
+.tip,#tip{background:#04101C;color:var(--ink);border:1px solid #2E5578}
+footer{color:var(--ink-3)}
+a{color:inherit}
+p a,li a,td a,.fine a{color:var(--cool)}
+section.block h2{font-size:clamp(26px,3vw,42px)}

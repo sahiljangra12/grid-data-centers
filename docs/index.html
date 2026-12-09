@@ -3,199 +3,227 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Grid / Data Centers: where data center load is landing on PJM</title>
-<meta name="description" content="A map of PJM's zones and a simulator for flexible data center load, from every hour of public grid data since 2019.">
+<title>Grid / Data Centers: PJM control view</title>
+<meta name="description" content="A control-room view of PJM: where data center load is landing, zone by zone, and a simulator for flexible data center load, from every hour of public grid data since 2019.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Saira:wdth,wght@50..125,300..800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#E9EEEA; --paper-2:#DDE4DF; --ink:#13233A; --ink-2:#3B4B60; --ink-3:#6B7A8A;
-  --line:#A9B5AE; --load:#B8125F; --load-soft:#E7A9C4; --twin:#3E7C98; --cool:#5C8FA8; --stress:#E3A008;
-  --pad:clamp(18px,4vw,56px);
+  --bg:#08131F; --panel:#0E1E30; --panel-2:#12273D; --edge:#22405E; --edge-2:#2E5578;
+  --ink:#DDE8F3; --ink-2:#9DB2C7; --ink-3:#6C8399;
+  --normal:#45C4D9; --dc:#F5A524; --alarm:#FF5D5D; --ok:#3DD68C;
+  --gap:14px; --pad:clamp(12px,2.4vw,28px);
 }
 *{box-sizing:border-box}
-html{background:var(--paper);color:var(--ink);font-family:Archivo,system-ui,sans-serif;font-stretch:100%;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
-body{margin:0}
-a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px}
-a:hover{color:var(--load)}
-:focus-visible{outline:3px solid var(--stress);outline-offset:2px}
+html{background:var(--bg);color:var(--ink);font-family:Saira,system-ui,sans-serif;font-stretch:100%;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+body{margin:0;background:radial-gradient(1200px 600px at 70% -10%,#10314F 0,transparent 60%),var(--bg);min-height:100vh}
+a{color:var(--normal);text-underline-offset:3px}
+a:hover{color:var(--dc)}
+:focus-visible{outline:2px solid var(--dc);outline-offset:2px}
 .num{font-variant-numeric:tabular-nums}
-h1,h2,h3{font-stretch:118%;font-weight:780;line-height:1.02;letter-spacing:-.01em;margin:0}
-h1{font-size:clamp(42px,6.4vw,104px);font-stretch:122%;font-weight:820;letter-spacing:-.02em}
-h2{font-size:clamp(30px,3.6vw,52px)}
-h3{font-size:21px;font-stretch:108%;font-weight:700}
+h1,h2,h3{margin:0;font-weight:700;line-height:1.05}
 p{margin:0}
 
-/* top bar */
-.bar{display:flex;align-items:baseline;gap:28px;padding:18px var(--pad);border-bottom:1.5px solid var(--ink)}
-.bar .mark{font-stretch:125%;font-weight:800;font-size:19px;text-decoration:none;margin-right:auto;letter-spacing:.01em}
-.bar .mark span{color:var(--load)}
-.bar nav{display:flex;gap:22px;flex-wrap:wrap;font-size:15px}
-.bar nav a{text-decoration:none}
-.bar nav a[aria-current]{text-decoration:underline}
-@media (max-width:760px){.bar{flex-wrap:wrap;gap:10px}.bar nav{gap:14px;font-size:14px}}
+/* header */
+.top{display:flex;align-items:center;gap:20px;padding:14px var(--pad);border-bottom:1px solid var(--edge);background:#0A1828cc;backdrop-filter:blur(8px);position:sticky;top:0;z-index:5}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);margin-right:auto}
+.brand b{font-stretch:125%;font-weight:800;font-size:18px;letter-spacing:.02em}
+.brand b span{color:var(--dc)}
+.lamp{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px #3DD68C22,0 0 12px var(--ok)}
+.top nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14.5px;font-stretch:90%}
+.top nav a{color:var(--ink-2);text-decoration:none}
+.top nav a:hover{color:var(--ink)}
+.top nav a[aria-current]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--dc)}
+@media (max-width:820px){.top{flex-wrap:wrap}.top nav{gap:12px;font-size:14px}}
 
-/* intro */
-.intro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end;padding:clamp(40px,6vw,84px) var(--pad) 36px;border-bottom:1.5px solid var(--ink)}
-@media (max-width:860px){.intro{grid-template-columns:1fr}}
-/* hero: the map */
-.hero{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(320px,1fr);border-bottom:1.5px solid var(--ink)}
-.mapwrap{position:relative;border-right:1.5px solid var(--ink);padding:24px var(--pad) 18px;display:flex;flex-direction:column;justify-content:center}
-.mapwrap svg{width:100%;height:auto;display:block;-webkit-mask-image:radial-gradient(ellipse 75% 70% at 50% 50%,#000 70%,transparent 100%);mask-image:radial-gradient(ellipse 75% 70% at 50% 50%,#000 70%,transparent 100%)}
-.state{fill:var(--paper);stroke:none}
-.state.pjm{fill:var(--paper-2)}
-.borders{fill:none;stroke:var(--line);stroke-width:.8}
+.wrap{padding:var(--gap) var(--pad) 40px;display:grid;gap:var(--gap)}
+.title{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:end;padding:22px 4px 10px}
+.title h1{font-stretch:118%;font-weight:780;font-size:clamp(34px,4.6vw,64px);letter-spacing:-.01em}
+.title p{color:var(--ink-2);font-size:16.5px;max-width:54ch}
+@media (max-width:860px){.title{grid-template-columns:1fr}}
+
+/* panels */
+.panel{background:linear-gradient(180deg,var(--panel-2),var(--panel));border:1px solid var(--edge);border-radius:6px;position:relative;min-width:0}
+.ph{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--edge);font-stretch:85%;font-weight:600;font-size:15px;color:var(--ink-2)}
+.ph .lamp{width:7px;height:7px;box-shadow:0 0 8px var(--ok)}
+.ph .lamp.amber{background:var(--dc);box-shadow:0 0 8px var(--dc)}
+.ph .lamp.red{background:var(--alarm);box-shadow:0 0 8px var(--alarm)}
+.ph small{margin-left:auto;font-weight:400;color:var(--ink-3);font-size:13px}
+.pb{padding:14px}
+
+/* status strip */
+.status{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gap)}
+.stat .pb{display:flex;flex-direction:column;gap:2px}
+.stat b{font-stretch:110%;font-weight:700;font-size:clamp(26px,2.6vw,36px);line-height:1.1}
+.stat b em{font-style:normal;font-size:.5em;font-weight:500;color:var(--ink-2);margin-left:4px}
+.stat span{font-size:13.5px;color:var(--ink-2)}
+.stat svg{width:100%;height:34px;margin-top:6px}
+.up{color:var(--dc)} .down{color:var(--normal)}
+@media (max-width:900px){.status{grid-template-columns:1fr 1fr}}
+
+/* main console */
+.console{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);gap:var(--gap)}
+@media (max-width:960px){.console{grid-template-columns:1fr}}
+#map-svg{width:100%;height:auto;display:block}
+.state{fill:#0F2236;stroke:none} .state.pjm{fill:#143150}
+.borders{fill:none;stroke:#27496C;stroke-width:.8}
 .zone{cursor:pointer}
-.zone circle.dot{stroke:var(--paper);stroke-width:1.5;transition:r .25s}
-.zone .ring{fill:none;stroke:var(--ink);stroke-width:2;opacity:0}
+.zone circle.dot{stroke:#08131F;stroke-width:1.5}
+.zone .ring{fill:none;stroke:var(--ink);stroke-width:1.5;opacity:0;stroke-dasharray:3 3}
 .zone[aria-pressed="true"] .ring{opacity:1}
-.zone:focus{outline:none}
-.zone:focus-visible .ring{opacity:1;stroke:var(--stress);stroke-width:3}
-.zone text{font-size:12px;font-weight:650;fill:var(--ink);pointer-events:none;paint-order:stroke;stroke:var(--paper-2);stroke-width:3px}
-.feeder{stroke:var(--ink-3);stroke-width:.8;stroke-dasharray:2 3}
-.pulse{fill:none;stroke:var(--load);stroke-width:1.5;opacity:0}
-@media (prefers-reduced-motion:no-preference){.pulse{animation:pulse 2.8s ease-out 1.2s 3}}
-@keyframes pulse{0%{opacity:.8;r:var(--r0)}100%{opacity:0;r:calc(var(--r0) * 2.6)}}
-.mapkey{display:flex;gap:26px;flex-wrap:wrap;align-items:center;font-size:13.5px;color:var(--ink-2);margin-top:6px}
-.ramp{display:inline-block;width:150px;height:10px;vertical-align:middle;margin:0 8px;background:linear-gradient(90deg,#2F6F8F,#9DB8C3 35%,#D9DCD9 50%,#E7A9C4 70%,#B8125F)}
-.mapnote{font-size:13px;color:var(--ink-3);margin-top:8px;max-width:70ch}
+.zone:focus{outline:none} .zone:focus-visible .ring{opacity:1;stroke:var(--dc)}
+.zone text{font-size:12px;font-weight:600;fill:var(--ink);pointer-events:none;paint-order:stroke;stroke:#0B1A2A;stroke-width:3px}
+.feeder{stroke:#3C6488;stroke-width:.8;stroke-dasharray:2 3}
+.pulse{fill:none;stroke:var(--dc);stroke-width:1.5;opacity:0}
+@media (prefers-reduced-motion:no-preference){.pulse{animation:pulse 3s ease-out infinite}.lamp{animation:blink 2.4s ease-in-out infinite}}
+@keyframes pulse{0%{opacity:.9;r:var(--r0)}100%{opacity:0;r:calc(var(--r0) * 2.4)}}
+@keyframes blink{50%{opacity:.45}}
+.mapkey{display:flex;gap:22px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--ink-2);padding:0 14px 12px}
+.ramp{display:inline-block;width:130px;height:8px;border-radius:4px;vertical-align:middle;margin:0 8px;background:linear-gradient(90deg,#45C4D9,#54708A 20%,#8A8C78 50%,#F5A524 70%,#FF6E3D)}
 
-.side{padding:28px var(--pad) 30px 34px;display:flex;flex-direction:column;gap:22px}
-.lede{font-size:19px;color:var(--ink-2);max-width:42ch}
-.card{display:flex;flex-direction:column;gap:12px}
-.card .who{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.card .who h3{font-size:26px}
-.card .who span{font-size:14px;color:var(--ink-3)}
-.card .say{font-size:16.5px;color:var(--ink-2)}
-.card dl{display:grid;grid-template-columns:1fr auto;gap:6px 16px;margin:0;font-size:15px}
-.card dt{color:var(--ink-2)} .card dd{margin:0;font-weight:650;text-align:right}
-.spark{width:100%;height:84px}
-.hint{font-size:13.5px;color:var(--ink-3)}
+/* zone card */
+.zc h2{font-stretch:112%;font-size:28px}
+.zc .sub{color:var(--ink-3);font-size:13.5px}
+.zc .say{color:var(--ink-2);font-size:15px;margin-top:10px}
+.spark{width:100%;height:90px;margin-top:10px}
+.meters{display:grid;gap:10px;margin-top:12px}
+.meter{display:grid;grid-template-columns:1fr auto;gap:2px 10px;font-size:14px}
+.meter span{color:var(--ink-2)} .meter b{font-weight:650;text-align:right}
+.meter i{grid-column:1/-1;height:5px;border-radius:3px;background:#1B3651;position:relative;overflow:hidden}
+.meter i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);background:var(--c,var(--dc));border-radius:3px}
+.hint{font-size:13px;color:var(--ink-3);margin-top:8px}
+
+/* leaderboard */
+.lead{display:grid;gap:3px}
+.lead button{all:unset;display:grid;grid-template-columns:180px 1fr 52px;white-space:nowrap;align-items:center;gap:10px;font-size:13.5px;padding:3px 6px;border-radius:4px;cursor:pointer;color:var(--ink-2)}
+.lead button:hover,.lead button[aria-pressed="true"]{background:#173250;color:var(--ink)}
+.lead button:focus-visible{outline:2px solid var(--dc)}
+.lead .bar{height:10px;position:relative}
+.lead .bar::before{content:"";position:absolute;top:0;bottom:0;left:var(--z);width:1px;background:var(--edge-2)}
+.lead .bar i{position:absolute;top:1px;bottom:1px;border-radius:2px}
+.lead b{text-align:right;font-weight:600}
+@media (max-width:520px){.lead button{grid-template-columns:96px 1fr 50px}}
 
 /* simulator */
-.sim{padding:64px var(--pad) 56px;border-bottom:1.5px solid var(--ink)}
-.sim header{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
-.sim header p{color:var(--ink-2);max-width:56ch}
-.controls{display:grid;grid-template-columns:auto 1fr auto;gap:18px 26px;align-items:center;margin-top:38px;padding:22px 0;border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line)}
-.controls label{font-weight:650;font-size:15px}
-.seg{display:inline-flex;border:1.5px solid var(--ink);justify-self:start}
-.seg button{font:inherit;font-size:15px;background:none;border:0;padding:8px 14px;color:var(--ink);cursor:pointer}
-.seg button+button{border-left:1.5px solid var(--ink)}
-.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
-input[type=range]{width:100%;accent-color:var(--load);height:28px}
-.amount{font-stretch:118%;font-weight:780;font-size:30px;min-width:6ch;text-align:right}
-@media (max-width:760px){.controls{grid-template-columns:1fr}.amount{text-align:left}.sim header{grid-template-columns:1fr}}
-
-.readout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(24px,5vw,80px);margin-top:36px}
-.big{font-stretch:125%;font-weight:820;font-size:clamp(64px,9vw,128px);line-height:.9;color:var(--load)}
-.big small{display:block;font-stretch:100%;font-weight:500;font-size:18px;color:var(--ink);margin-top:12px;line-height:1.4}
-.facts{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:18px 26px}
-.facts div{border-top:1px solid var(--line);padding-top:10px}
-.facts b{display:block;font-stretch:112%;font-size:26px;font-weight:750}
-.facts span{font-size:14px;color:var(--ink-2)}
-.raster-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:10px}
-.raster-head h3{font-size:19px}
+.sim{display:grid;grid-template-columns:minmax(280px,.85fr) minmax(0,1.6fr);gap:var(--gap)}
+@media (max-width:960px){.sim{grid-template-columns:1fr}}
+.ctl{display:grid;gap:16px}
+.ctl label{display:block;font-size:13.5px;color:var(--ink-2);margin-bottom:6px}
+.seg{display:inline-flex;border:1px solid var(--edge-2);border-radius:5px;overflow:hidden}
+.seg button{font:inherit;font-size:14px;background:#0C1C2E;border:0;padding:7px 12px;color:var(--ink-2);cursor:pointer}
+.seg button+button{border-left:1px solid var(--edge-2)}
+.seg button[aria-pressed="true"]{background:var(--dc);color:#1A1204;font-weight:650}
+input[type=range]{width:100%;accent-color:var(--dc)}
+.amount{font-stretch:115%;font-weight:750;font-size:30px;color:var(--dc)}
+.readouts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:4px}
+.ro{background:#0B1B2C;border:1px solid var(--edge);border-radius:5px;padding:10px 12px}
+.ro b{display:block;font-stretch:110%;font-weight:700;font-size:24px}
+.ro span{font-size:12.5px;color:var(--ink-2);line-height:1.3;display:block}
+.ro.main{grid-column:1/-1;display:flex;align-items:baseline;gap:14px;border-color:#5A3B0A;background:linear-gradient(90deg,#2A1D07,#0B1B2C 70%)}
+.ro.main b{font-size:clamp(44px,5vw,64px);color:var(--dc);line-height:1}
+.ro.main span{font-size:14.5px;color:var(--ink)}
 .years{display:flex;gap:6px;flex-wrap:wrap}
-.years button{font:inherit;font-size:14px;border:1px solid var(--line);background:none;padding:4px 9px;color:var(--ink);cursor:pointer}
-.years button[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:var(--paper)}
-.years button b{font-weight:700;color:var(--load)}
-.years button[aria-pressed="true"] b{color:var(--load-soft)}
-canvas{width:100%;display:block;background:var(--paper)}
-.raster-axis{display:flex;justify-content:space-between;font-size:12.5px;color:var(--ink-3);margin-top:4px}
-.raster-key{font-size:13.5px;color:var(--ink-2);margin-top:12px;display:flex;gap:20px;flex-wrap:wrap}
-.raster-key i{display:inline-block;width:12px;height:12px;vertical-align:-1px;margin-right:6px}
-.simnote{font-size:13.5px;color:var(--ink-3);margin-top:30px;max-width:80ch}
+.years button{font:inherit;font-size:13px;border:1px solid var(--edge-2);background:#0C1C2E;border-radius:4px;padding:3px 8px;color:var(--ink-2);cursor:pointer}
+.years button[aria-pressed="true"]{border-color:var(--dc);color:var(--ink)}
+.years button b{color:var(--dc);font-weight:650}
+canvas{width:100%;display:block;border-radius:4px}
+.raxis{display:flex;justify-content:space-between;font-size:12px;color:var(--ink-3);margin-top:4px}
+.rkey{font-size:12.5px;color:var(--ink-2);margin-top:10px;display:flex;gap:18px;flex-wrap:wrap}
+.rkey i{display:inline-block;width:11px;height:11px;border-radius:2px;vertical-align:-1px;margin-right:6px}
+.note{font-size:13px;color:var(--ink-3);margin-top:12px;max-width:90ch}
 
-/* findings */
-.find{padding:64px var(--pad);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr);gap:clamp(24px,5vw,80px);border-bottom:1.5px solid var(--ink)}
-.find ol{list-style:none;margin:0;padding:0}
-.find li{display:grid;grid-template-columns:minmax(150px,220px) 1fr;gap:22px;padding:20px 0;border-top:1px solid var(--line)}
-.find li:last-child{border-bottom:1px solid var(--line)}
-.find li b{font-stretch:118%;font-size:30px;font-weight:780;line-height:1.05}
-.find li p{color:var(--ink-2)}
-@media (max-width:860px){.hero,.find,.readout{grid-template-columns:1fr}.mapwrap{border-right:0;border-bottom:1.5px solid var(--ink);min-height:0}.find li{grid-template-columns:1fr;gap:6px}}
-.pages{padding:48px var(--pad) 64px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;border-bottom:1.5px solid var(--ink)}
-.pages a{display:block;padding:18px 20px 22px 0;border-top:1px solid var(--line);text-decoration:none}
-.pages a h3{font-size:19px;margin-bottom:6px}
-.pages a p{font-size:14.5px;color:var(--ink-2)}
-.pages a:hover h3{color:var(--load)}
-footer{padding:28px var(--pad) 48px;font-size:14px;color:var(--ink-2);display:flex;gap:28px;flex-wrap:wrap}
-.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--paper);font-size:13.5px;padding:8px 10px;max-width:260px;opacity:0;transition:opacity .12s;z-index:9}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.simgrid{display:grid;grid-template-columns:minmax(240px,.8fr) minmax(260px,.9fr) minmax(0,2fr);gap:18px;align-items:start}
+.simgrid .readouts{grid-template-columns:1fr 1fr}
+@media (max-width:1180px){.simgrid{grid-template-columns:1fr 1fr}.simgrid .rast{grid-column:1/-1}}
+@media (max-width:700px){.simgrid{grid-template-columns:1fr}}
+/* findings + pages */
+.lower{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:var(--gap)}
+@media (max-width:960px){.lower{grid-template-columns:1fr}}
+.find{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.find li{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:12px 0;border-top:1px solid var(--edge)}
+.find li:first-child{border-top:0}
+.find li b{font-stretch:112%;font-weight:700;font-size:22px;color:var(--dc);line-height:1.15}
+.find li p{color:var(--ink-2);font-size:14.5px}
+@media (max-width:560px){.find li{grid-template-columns:1fr;gap:4px}}
+.pages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}@media (max-width:860px){.pages{grid-template-columns:1fr 1fr}}
+.pages a{display:block;text-decoration:none;color:var(--ink);background:#0B1B2C;border:1px solid var(--edge);border-radius:5px;padding:10px 12px}
+.pages a:hover{border-color:var(--dc)}
+.pages a b{font-weight:650;font-size:15px;display:block}
+.pages a span{font-size:12.5px;color:var(--ink-2)}
+footer{padding:20px var(--pad) 40px;font-size:13px;color:var(--ink-3);display:flex;gap:24px;flex-wrap:wrap}
+.tip{position:fixed;pointer-events:none;background:#04101C;border:1px solid var(--edge-2);color:var(--ink);font-size:13px;padding:7px 9px;border-radius:4px;max-width:260px;opacity:0;transition:opacity .12s;z-index:9}
 </style>
 </head>
 <body>
-<header class="bar">
-  <a class="mark" href="./">Grid<span>/</span>Data Centers</a>
+<header class="top">
+  <a class="brand" href="./"><span class="lamp" aria-hidden="true"></span><b>Grid<span>/</span>Data Centers</b></a>
   <nav aria-label="Pages">
-    <a href="#map" aria-current="page">Map</a><a href="#whatif">What if</a><a href="#findings">Findings</a>
-    <a href="twin.html">Twin test</a><a href="carbon.html">Carbon</a><a href="forecasts.html">Forecasts</a><a href="report.html">Report</a>
+    <a href="./" aria-current="page">Console</a><a href="zones.html">Zones</a><a href="twin.html">Twin test</a><a href="timing.html">Timing</a><a href="carbon.html">Carbon</a><a href="flex.html">Interruptions</a><a href="forecasts.html">Forecasts</a><a href="live.html">Live grid</a><a href="report.html">Report</a>
   </nav>
 </header>
 
-<main>
-<section class="intro" aria-labelledby="h1">
-  <h1 id="h1">Data centers are bending PJM&rsquo;s grid</h1>
-  <p class="lede" id="lede">Two zones of America&rsquo;s largest grid have broken away from the other seventeen. This study measures by how much, from every hour of public grid data since 2019, and asks how much flexible data center load the grid could still take.</p>
-</section>
-<section class="hero" id="map" aria-label="Map of PJM zones">
-  <div class="mapwrap">
-    <svg id="map-svg" role="group" aria-label="PJM zones; select a zone to see its numbers"></svg>
-    <div class="mapkey"><span>Change in yearly demand growth since 2023<span class="ramp" aria-hidden="true"></span><span id="ramp-lab" class="num"></span></span><span>Circle area: average demand, latest 12 months</span></div>
-    <p class="mapnote">Each zone is drawn at its main cities, not its service territory. Click or tab to a zone.</p>
-  </div>
-  <div class="side">
-    <div class="card" id="card" aria-live="polite"></div>
-  </div>
-</section>
+<main class="wrap">
+  <section class="title" aria-labelledby="h1">
+    <h1 id="h1">Data centers are bending PJM&rsquo;s grid</h1>
+    <p>Two of PJM&rsquo;s nineteen zones have broken away from the rest. This console tracks it from every hour of public grid data since 2019, and lets you test how much flexible data center load the grid could still take.</p>
+  </section>
 
-<section class="sim" id="whatif" aria-labelledby="sim-h">
-  <header>
-    <h2 id="sim-h">Add a flexible data center and see when it gets cut</h2>
-    <p>Under non-firm service a data center gets power right away but is cut back when the grid is stressed. Pick where it connects and how big it is. The page replays seven real years of hourly demand, raised to today&rsquo;s level, and counts the cuts.</p>
-  </header>
-  <div class="controls">
-    <label id="area-l">Connects in</label>
-    <div class="seg" id="area" role="group" aria-labelledby="area-l"></div>
-    <span></span>
-    <label for="mw">Size, running around the clock</label>
-    <input type="range" id="mw" min="0" max="6000" step="100" value="2000">
-    <output class="amount num" id="mw-out" for="mw"></output>
-    <label id="rule-l">Grid counts as stressed above</label>
-    <div class="seg" id="rule" role="group" aria-labelledby="rule-l"></div>
-    <span></span>
-  </div>
-  <div class="readout">
-    <div>
-      <div class="big num" id="hours"></div>
-      <div class="facts" id="facts"></div>
+  <section class="status" aria-label="System status" id="status"></section>
+
+  <section class="console" aria-label="Zone map and zone detail">
+    <div class="panel">
+      <div class="ph"><span class="lamp amber"></span>Zone map: change in demand growth since 2023<small>Click a zone</small></div>
+      <div class="pb" style="padding:8px 8px 4px"><svg id="map-svg" role="group" aria-label="PJM zones; select a zone to see its numbers"></svg></div>
+      <div class="mapkey"><span>Slower<span class="ramp" aria-hidden="true"></span>faster (&minus;1.5 to +6 points a year)</span><span>Circle area: average demand</span><span>Zones drawn at their main cities</span></div>
     </div>
-    <div>
-      <div class="raster-head"><h3 id="raster-title"></h3><div class="years" id="years" role="group" aria-label="Weather year"></div></div>
-      <canvas id="raster" height="240" aria-label="Hours of the year, day by day, with cut hours marked"></canvas>
-      <div class="raster-axis"><span>Jan</span><span>Apr</span><span>Jul</span><span>Oct</span><span>Dec</span></div>
-      <div class="raster-key"><span><i style="background:var(--load)"></i>Hour with a cut</span><span><i style="background:#A9B5AE"></i>Close to the stress level (darker is closer)</span><span>Rows: hour of day, midnight at top (Eastern time)</span></div>
+    <div class="panel zc" id="card" aria-live="polite"></div>
+  </section>
+
+  <section class="console" aria-label="All zones and findings">
+    <div class="panel">
+      <div class="ph"><span class="lamp"></span>All zones: change in yearly growth after 2023<small>Percentage points</small></div>
+      <div class="pb"><div class="lead" id="lead" role="group" aria-label="Zones, sorted by change in growth"></div></div>
     </div>
-  </div>
-  <p class="simnote" id="simnote"></p>
-</section>
+    <div class="panel">
+      <div class="ph"><span class="lamp"></span>What the hourly data shows</div>
+      <div class="pb"><ol class="find" id="find-list"></ol><p class="hint">Demand is reported by zone, not by customer. The pattern fits data centers in place, timing and load shape, but the study does not observe them directly.</p></div>
+    </div>
+  </section>
 
-<section class="find" id="findings" aria-labelledby="find-h">
-  <div><h2 id="find-h">What the hourly data shows</h2><p style="margin-top:18px;color:var(--ink-2)">Demand is reported by zone, not by customer. The pattern fits data centers in place, timing and load shape, but the study does not observe them directly.</p></div>
-  <ol id="find-list"></ol>
-</section>
+  <section class="panel" id="whatif" aria-label="Simulator">
+    <div class="ph"><span class="lamp red"></span>Simulator: add a flexible data center and log the cuts<small id="sim-sub"></small></div>
+    <div class="pb simgrid">
+      <div class="ctl">
+        <div><label id="area-l">Connects in</label><div class="seg" id="area" role="group" aria-labelledby="area-l"></div></div>
+        <div><label for="mw">Size, running around the clock</label><div class="amount num" id="mw-out"></div><input type="range" id="mw" min="0" max="6000" step="100" value="2000"></div>
+        <div><label id="rule-l">Grid counts as stressed above</label><div class="seg" id="rule" role="group" aria-labelledby="rule-l"></div></div>
+        <p class="hint">Under non-firm service the data center is cut back whenever demand would pass the stress level. Seven real years of hourly demand, raised to today&rsquo;s level, are replayed in your browser.</p>
+      </div>
+      <div class="readouts" id="readouts"></div>
+      <div class="rast">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px"><span style="font-size:14px;color:var(--ink-2)" id="raster-title"></span><div class="years" id="years" role="group" aria-label="Weather year"></div></div>
+        <canvas id="raster" aria-label="Every hour of the year, day by day, with cut hours marked"></canvas>
+        <div class="raxis"><span>Jan</span><span>Apr</span><span>Jul</span><span>Oct</span><span>Dec</span></div>
+        <div class="rkey"><span><i style="background:var(--alarm)"></i>Hour with a cut</span><span><i style="background:#2B4A6A"></i>Close to the stress level</span><span>Rows: hour of day, midnight at top, Eastern time</span></div>
+      </div>
+    </div>
+    <p class="note pb" id="simnote" style="padding-top:0"></p>
+  </section>
 
-<nav class="pages" aria-label="Detailed pages">
-  <a href="zones.html"><h3>Zones</h3><p>Growth in every zone, before and after 2023.</p></a>
-  <a href="twin.html"><h3>Twin test</h3><p>Synthetic controls, placebo tests and the weather check.</p></a>
-  <a href="timing.html"><h3>Timing</h3><p>When each zone&rsquo;s share of the grid changed slope.</p></a>
-  <a href="carbon.html"><h3>Carbon</h3><p>What the next megawatt-hour emits, and why.</p></a>
-  <a href="flex.html"><h3>Interruptions</h3><p>The full tables behind the simulator.</p></a>
-  <a href="forecasts.html"><h3>Forecasts</h3><p>Did the load PJM forecast for data centers arrive?</p></a>
-  <a href="report.html"><h3>Report</h3><p>The technical write-up, typeset from the same data.</p></a>
-  <a href="live.html"><h3>Live grid</h3><p>The last seven days on PJM, hour by hour.</p></a>
-</nav>
+  <section class="panel" aria-label="Detailed pages">
+    <div class="ph"><span class="lamp"></span>Detailed pages</div>
+    <div class="pb pages">
+      <a href="zones.html"><b>Zones</b><span>Growth in every zone, before and after 2023</span></a>
+      <a href="twin.html"><b>Twin test</b><span>Synthetic controls, placebos, weather check</span></a>
+      <a href="timing.html"><b>Timing</b><span>When the trend bent</span></a>
+      <a href="regions.html"><b>Regions</b><span>Ten U.S. grids compared</span></a>
+      <a href="carbon.html"><b>Carbon</b><span>What the next megawatt-hour emits</span></a>
+      <a href="flex.html"><b>Interruptions</b><span>Full tables behind the simulator</span></a>
+      <a href="forecasts.html"><b>Forecasts</b><span>Did forecast load arrive?</span></a>
+      <a href="report.html"><b>Report</b><span>The LaTeX write-up</span></a>
+    </div>
+  </section>
 </main>
 <footer>
   <span>Study and code by Sahil, MSE Data Science, Johns Hopkins University.</span>
@@ -215,79 +243,107 @@ const sgn=(x,d=1)=>x==null?"n/a":(x>0?"+":x<0?"−":"")+fmt(Math.abs(x),d);
 const gw=mw=>mw>=1000?fmt(mw/1000,mw%1000?1:0)+" GW":fmt(mw)+" MW";
 const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 const NAMES={AE:"Atlantic City Electric",AEP:"AEP",AP:"Allegheny Power",ATSI:"FirstEnergy Ohio",BC:"Baltimore Gas and Electric",CE:"ComEd",DAY:"Dayton",DEOK:"Duke Ohio and Kentucky",DOM:"Dominion",DPL:"Delmarva",DUQ:"Duquesne",EKPC:"East Kentucky",JC:"Jersey Central",ME:"Met-Ed",PE:"PECO",PEP:"Pepco",PL:"PPL",PN:"Penelec",PS:"PSEG",RECO:"Rockland"};
-const WHERE={AE:"southern New Jersey",AEP:"Ohio, West Virginia and western Virginia",AP:"western Maryland and Pennsylvania",ATSI:"northern Ohio",BC:"Baltimore",CE:"Chicago",DAY:"Dayton, Ohio",DEOK:"Cincinnati",DOM:"Virginia, home of Data Center Alley",DPL:"Delaware and Maryland's Eastern Shore",DUQ:"Pittsburgh",EKPC:"eastern Kentucky",JC:"northern New Jersey",ME:"south-central Pennsylvania",PE:"Philadelphia",PEP:"Washington, DC",PL:"eastern Pennsylvania",PN:"western Pennsylvania",PS:"New Jersey",RECO:"northern New Jersey"};
+const WHERE={AE:"Southern New Jersey",AEP:"Ohio, West Virginia and western Virginia",AP:"Western Maryland and Pennsylvania",ATSI:"Northern Ohio",BC:"Baltimore",CE:"Chicago",DAY:"Dayton, Ohio",DEOK:"Cincinnati",DOM:"Virginia, home of Data Center Alley",DPL:"Delaware and Maryland’s Eastern Shore",DUQ:"Pittsburgh",EKPC:"Eastern Kentucky",JC:"Northern New Jersey",ME:"South-central Pennsylvania",PE:"Philadelphia",PEP:"Washington, DC",PL:"Eastern Pennsylvania",PN:"Western Pennsylvania",PS:"New Jersey",RECO:"Northern New Jersey"};
 let R,M,S,state={zone:"AEP",area:"DOM",mw:2000,rule:"100.0",year:null};
 
-/* ---------- colour ramp for change in growth (points) ---------- */
 function ramp(v){
-  const stops=[[-2,[47,111,143]],[-0.7,[157,184,195]],[0,[217,220,217]],[1.5,[231,169,196]],[5,[184,18,95]]];
+  const stops=[[-1.5,[69,196,217]],[0,[84,112,138]],[2.3,[138,140,120]],[3.5,[245,165,36]],[6,[255,110,61]]];
   if(v<=stops[0][0])return `rgb(${stops[0][1]})`;
   for(let i=1;i<stops.length;i++){if(v<=stops[i][0]){const [a,ca]=stops[i-1],[b,cb]=stops[i],t=(v-a)/(b-a);return `rgb(${ca.map((c,j)=>Math.round(c+(cb[j]-c)*t))})`;}}
   return `rgb(${stops[stops.length-1][1]})`;
+}
+function tip(html,e){const t=$("tip");t.innerHTML=html;t.style.opacity=1;t.style.left=Math.min(innerWidth-t.offsetWidth-8,e.clientX+14)+"px";t.style.top=(e.clientY+14)+"px";}
+function hideTip(){$("tip").style.opacity=0;}
+function selectZone(z){state.zone=z;document.querySelectorAll(".zone").forEach(n=>n.setAttribute("aria-pressed",n.dataset.z===z));document.querySelectorAll("#lead button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.z===z));drawCard();if(S.systems[z]&&z!==state.area){state.area=z;state.year=null;drawSim();}}
+
+/* ---------- status strip ---------- */
+function mini(svg,vals,color){svg.innerHTML="";const W=svg.clientWidth||200,H=34;svg.setAttribute("viewBox",`0 0 ${W} ${H}`);const v=vals.filter(x=>x!=null),lo=Math.min(...v),hi=Math.max(...v);
+  const d=vals.map((x,i)=>x==null?null:[2+(W-4)*i/(vals.length-1),H-3-(H-6)*(x-lo)/((hi-lo)||1)]).filter(Boolean).map((p,i)=>(i?"L":"M")+p[0].toFixed(1)+" "+p[1].toFixed(1)).join("");
+  el("path",{d,fill:"none",stroke:color,"stroke-width":1.6},svg);}
+function drawStatus(){
+  const L=R.latest_week_pjm,n=L.demand_mw.length,last=L.demand_mw[n-1],li=L.intensity[n-1],zt=R.zt,h=R.headline;
+  const avgI=L.intensity.reduce((a,b)=>a+b,0)/n;
+  const cells=[
+    ["PJM demand, latest hour",`${fmt(last/1000,1)}<em>GW</em>`,`Last 7 days, hour by hour`,L.demand_mw,"--normal"],
+    ["Carbon intensity, latest hour",`${fmt(li,2)}<em>t/MWh</em>`,`7-day average ${fmt(avgI,2)} t/MWh`,L.intensity,"--dc"],
+    ["New round-the-clock load since 2023",`${fmt(h.since_2023.extra_load_mw/1000,1)}<em>GW</em>`,`AEP ${gw(h.since_2023.by_zone_mw.AEP)}, Dominion ${gw(h.since_2023.by_zone_mw.DOM)}`,null],
+    ["CO₂ to serve it",`${fmt(h.since_2023.mt_co2_per_year,1)}<em>Mt a year</em>`,`At ${fmt(h.pjm_marginal_factor,2)} t per extra MWh`,null]];
+  $("status").innerHTML=cells.map(([t,b,s,v],i)=>`<div class="panel stat"><div class="ph"><span class="lamp${i>1?" amber":""}"></span>${t}</div><div class="pb"><b class="num">${b}</b><span>${s}</span>${v?`<svg id="mini${i}" aria-hidden="true"></svg>`:""}</div></div>`).join("");
+  cells.forEach(([,,,v,c],i)=>{if(v)mini($("mini"+i),v,css(c));});
 }
 
 /* ---------- map ---------- */
 function drawMap(){
   const svg=$("map-svg");svg.innerHTML="";svg.setAttribute("viewBox",`0 0 ${M.width} ${M.height}`);
+  const defs=el("defs",{},svg),f=el("filter",{id:"glow",x:"-50%",y:"-50%",width:"200%",height:"200%"},defs);
+  el("feGaussianBlur",{stdDeviation:6,result:"b"},f);const mg=el("feMerge",{},f);el("feMergeNode",{in:"b"},mg);el("feMergeNode",{in:"SourceGraphic"},mg);
   M.states.forEach(s=>el("path",{d:s.d,class:"state"+(s.pjm?" pjm":"")},svg));
   el("path",{d:M.borders,class:"borders"},svg);
   const zt=R.zt,maxMW=Math.max(...Object.values(zt).map(z=>z.latest_12m_mean_mw));
-  const order=Object.keys(zt).sort((a,b)=>zt[b].latest_12m_mean_mw-zt[a].latest_12m_mean_mw);const labels=[];
+  const order=Object.keys(zt).sort((a,b)=>zt[b].latest_12m_mean_mw-zt[a].latest_12m_mean_mw),labels=[];
   for(const z of order){
     const p=M.zones[z];if(!p)continue;const t=zt[z],r=5+30*Math.sqrt(t.latest_12m_mean_mw/maxMW);
     p.points.forEach(q=>{if(p.points.length>1)el("line",{x1:p.x,y1:p.y,x2:q.x,y2:q.y,class:"feeder"},svg);});
-    const g=el("g",{class:"zone",tabindex:0,role:"button","aria-pressed":z===state.zone,"aria-label":`${NAMES[z]}: growth changed ${sgn(t.mean.change_pct_points,1)} points`},svg);
+    const g=el("g",{class:"zone",tabindex:0,role:"button","data-z":z,"aria-pressed":z===state.zone,"aria-label":`${NAMES[z]}: growth changed ${sgn(t.mean.change_pct_points,1)} points`},svg);
     if(t.hot){const pu=el("circle",{cx:p.x,cy:p.y,r,class:"pulse"},g);pu.style.setProperty("--r0",r+"px");}
-    el("circle",{cx:p.x,cy:p.y,r,class:"dot",fill:ramp(t.mean.change_pct_points)},g);
+    el("circle",{cx:p.x,cy:p.y,r,class:"dot",fill:ramp(t.mean.change_pct_points),filter:t.hot?"url(#glow)":null,"fill-opacity":t.hot?1:.85},g);
     el("circle",{cx:p.x,cy:p.y,r:r+5,class:"ring"},g);
     labels.push({z,x:p.x,y:p.y,r,g});
-    const pick=()=>{state.zone=z;document.querySelectorAll(".zone").forEach(n=>n.setAttribute("aria-pressed",n===g));drawCard();if(R.interruption.systems[z]){state.area=z;drawSim();}};
-    g.addEventListener("click",pick);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pick();}});
+    g.addEventListener("click",()=>selectZone(z));g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();selectZone(z);}});
     g.addEventListener("pointermove",e=>tip(`<b>${NAMES[z]}</b><br>Growth ${sgn(t.mean.growth_before_pct,1)}% a year before 2023, ${sgn(t.mean.growth_after_pct,1)}% since`,e));
     g.addEventListener("pointerleave",hideTip);
   }
-  placeLabels(svg,labels);
-  $("ramp-lab").textContent="−2 to +5 points";
+  placeLabels(labels);
 }
-function placeLabels(svg,labels){
-  const boxes=labels.map(l=>({x0:l.x-l.r,x1:l.x+l.r,y0:l.y-l.r,y1:l.y+l.r})),placed=[];
-  const hit=b=>boxes.concat(placed).some(o=>b.x0<o.x1&&b.x1>o.x0&&b.y0<o.y1&&b.y1>o.y0);
-  for(const l of labels.sort((a,b)=>b.r-a.r)){
+function placeLabels(labels){
+  const boxes=labels.map(l=>({x0:l.x-l.r,x1:l.x+l.r,y0:l.y-l.r,y1:l.y+l.r,z:l.z})),placed=[];
+  for(const l of labels.slice().sort((a,b)=>b.r-a.r)){
     const w=l.z.length*8+4,h=13,cands=[[l.r+4,4,"start"],[-l.r-4,4,"end"],[0,-l.r-5,"middle"],[0,l.r+14,"middle"],[l.r+4,-l.r,"start"],[l.r+4,l.r+8,"start"],[-l.r-4,-l.r,"end"],[-l.r-4,l.r+8,"end"]];
     let pick=cands[0];
     for(const c of cands){const x0=c[2]==="start"?l.x+c[0]:c[2]==="end"?l.x+c[0]-w:l.x-w/2,b={x0,x1:x0+w,y0:l.y+c[1]-11,y1:l.y+c[1]-11+h};
-      const own=boxes.filter(o=>!(o.x0===l.x-l.r&&o.y0===l.y-l.r));if(!own.concat(placed).some(o=>b.x0<o.x1&&b.x1>o.x0&&b.y0<o.y1&&b.y1>o.y0)){pick=c;placed.push(b);break;}}
+      if(!boxes.filter(o=>o.z!==l.z).concat(placed).some(o=>b.x0<o.x1&&b.x1>o.x0&&b.y0<o.y1&&b.y1>o.y0)){pick=c;placed.push(b);break;}}
     const t=el("text",{x:l.x+pick[0],y:l.y+pick[1],"text-anchor":pick[2]},l.g);t.textContent=l.z;
   }
 }
-function tip(html,e){const t=$("tip");t.innerHTML=html;t.style.opacity=1;t.style.left=Math.min(innerWidth-t.offsetWidth-8,e.clientX+14)+"px";t.style.top=(e.clientY+14)+"px";}
-function hideTip(){$("tip").style.opacity=0;}
 
 /* ---------- zone card ---------- */
 function spark(svg,vals,months){
-  svg.innerHTML="";const W=svg.clientWidth||320,H=84;svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
+  svg.innerHTML="";const W=svg.clientWidth||320,H=90;svg.setAttribute("viewBox",`0 0 ${W} ${H}`);
   const pts=vals.map((v,i)=>[i,v]).filter(p=>p[1]!=null);if(pts.length<2)return;
-  const lo=Math.min(...pts.map(p=>p[1]),98),hi=Math.max(...pts.map(p=>p[1]),102),x=i=>4+(W-60)*(i-pts[0][0])/(pts[pts.length-1][0]-pts[0][0]),y=v=>H-8-(H-16)*(v-lo)/(hi-lo);
-  el("line",{x1:4,x2:W-56,y1:y(100),y2:y(100),stroke:css("--line"),"stroke-dasharray":"3 3"},svg);
-  const i23=months.indexOf("2023-01");if(i23>pts[0][0])el("line",{x1:x(i23),x2:x(i23),y1:6,y2:H-6,stroke:css("--ink-3"),"stroke-width":.8},svg);
-  el("path",{d:pts.map((p,k)=>(k?"L":"M")+x(p[0]).toFixed(1)+" "+y(p[1]).toFixed(1)).join(""),fill:"none",stroke:css("--load"),"stroke-width":2},svg);
+  const lo=Math.min(...pts.map(p=>p[1]),98),hi=Math.max(...pts.map(p=>p[1]),102),x=i=>4+(W-48)*(i-pts[0][0])/(pts[pts.length-1][0]-pts[0][0]),y=v=>H-8-(H-16)*(v-lo)/(hi-lo);
+  el("line",{x1:4,x2:W-44,y1:y(100),y2:y(100),stroke:css("--edge-2"),"stroke-dasharray":"3 3"},svg);
+  const i23=months.indexOf("2023-01");if(i23>pts[0][0]){el("line",{x1:x(i23),x2:x(i23),y1:6,y2:H-6,stroke:css("--ink-3"),"stroke-width":.8},svg);const t=el("text",{x:x(i23)+4,y:14,"font-size":11,fill:css("--ink-3")},svg);t.textContent="2023";}
+  const d=pts.map((p,k)=>(k?"L":"M")+x(p[0]).toFixed(1)+" "+y(p[1]).toFixed(1)).join("");
+  el("path",{d:d+`L${x(pts[pts.length-1][0])} ${H} L${x(pts[0][0])} ${H}Z`,fill:css("--dc"),opacity:.12},svg);
+  el("path",{d,fill:"none",stroke:css("--dc"),"stroke-width":2},svg);
   const last=pts[pts.length-1],t=el("text",{x:x(last[0])+6,y:y(last[1])+4,"font-size":13,"font-weight":700,fill:css("--ink")},svg);t.textContent=fmt(last[1],0);
 }
 function drawCard(){
   const z=state.zone,t=R.zt[z],sc=R.synthetic_control[z],wx=R.weather&&R.weather.synthetic_control[z],fx=R.interruption.systems[z];
-  const ch=t.mean.change_pct_points,rest=Math.max(...R.zone_trends.filter(q=>!q.hot).map(q=>q.mean.change_pct_points));
-  let say=`${WHERE[z]?WHERE[z][0].toUpperCase()+WHERE[z].slice(1):NAMES[z]}. Demand grew ${sgn(t.mean.growth_before_pct,1)}% a year in 2019–22 and ${sgn(t.mean.growth_after_pct,1)}% a year since.`;
+  const ch=t.mean.change_pct_points,maxCh=Math.max(...R.zone_trends.map(q=>q.mean.change_pct_points));
+  let say=`Demand grew ${sgn(t.mean.growth_before_pct,1)}% a year in 2019–22 and ${sgn(t.mean.growth_after_pct,1)}% a year since.`;
   if(t.hot&&sc)say+=` It sits ${fmt(sc.levels.recent_gap_pct,0)}% above a statistical twin built from other zones, rank ${sc.levels.rank} in placebo tests.`;
-  else say+=ch>1?` A modest speed-up, shared with much of the grid.`:` No sign of a break.`;
-  const rows=[["Recent average demand",gw(t.latest_12m_mean_mw)],["Change in yearly growth",sgn(ch,1)+" points"],["Change, p-value",t.mean.change_p_value<0.001?"< 0.001":fmt(t.mean.change_p_value,3)]];
-  if(sc){rows.push(["Beyond its own earlier trend",`${gw(sc.acceleration.recent_gap_mw)}, rank ${sc.acceleration.rank}`]);}
-  if(wx){rows.push(["Same, weather-normalised",`${gw(wx.acceleration.recent_gap_mw)}, rank ${wx.acceleration.rank}`]);}
-  if(fx){rows.push(["Room for flexible load at 0.5% cuts",gw(fx.headroom_mw["100.0"]["0.5"])]);}
-  $("card").innerHTML=`<div class="who"><h3>${NAMES[z]}</h3><span>Zone ${z}</span></div><p class="say">${say}</p>
-    <div><svg class="spark" id="spark" aria-label="Demand index, 12-month average, 2019 = 100"></svg><p class="hint">Demand, 12-month average, 2019 = 100. The vertical line is January 2023.</p></div>
-    <dl>${rows.map(([a,b])=>`<dt>${a}</dt><dd class="num">${b}</dd>`).join("")}</dl>
-    ${fx?`<p class="hint"><a href="#whatif">Try a data center in ${NAMES[z]}</a></p>`:`<p class="hint">Of the zones outside AEP and Dominion, none sped up by more than ${fmt(rest,1)} points.</p>`}`;
+  else say+=ch>1?" A modest speed-up, shared with much of the grid.":" No sign of a break.";
+  const m=(label,val,frac,color)=>`<div class="meter"><span>${label}</span><b class="num">${val}</b><i style="--w:${Math.max(2,Math.min(100,frac*100)).toFixed(0)}%;--c:${color||"var(--dc)"}"></i></div>`;
+  let meters=m("Change in yearly growth",sgn(ch,1)+" points",Math.max(0,ch)/maxCh,ramp(ch))+m("Average demand, latest 12 months",gw(t.latest_12m_mean_mw),t.latest_12m_mean_mw/R.zt.AEP.latest_12m_mean_mw,"var(--normal)");
+  if(sc)meters+=m("Above its own earlier trend",`${gw(sc.acceleration.recent_gap_mw)} (rank ${sc.acceleration.rank})`,sc.acceleration.recent_gap_mw/3000);
+  if(wx)meters+=m("Same, weather taken out",`${gw(wx.acceleration.recent_gap_mw)} (rank ${wx.acceleration.rank})`,wx.acceleration.recent_gap_mw/3000);
+  if(fx)meters+=m("Room for flexible load at 0.5% cuts",gw(fx.headroom_mw["100.0"]["0.5"]),fx.headroom_mw["100.0"]["0.5"]/6000,"var(--ok)");
+  $("card").innerHTML=`<div class="ph"><span class="lamp${t.hot?" amber":""}"></span>Zone detail<small>Zone ${z}</small></div><div class="pb">
+    <h2>${NAMES[z]}</h2><p class="sub">${WHERE[z]||""}</p><p class="say">${say}</p>
+    <svg class="spark" id="spark" aria-label="Demand, 12-month average, 2019 = 100"></svg><p class="hint" style="margin-top:2px">Demand, 12-month average, 2019 = 100.</p>
+    <div class="meters">${meters}</div>
+    ${fx?`<p class="hint"><a href="#whatif">Simulate a data center in ${NAMES[z]}</a></p>`:""}</div>`;
   if(R.zone_index)spark($("spark"),R.zone_index.zones[z]||[],R.zone_index.months);
+}
+
+/* ---------- leaderboard ---------- */
+function drawLead(){
+  const zs=R.zone_trends.slice().sort((a,b)=>b.mean.change_pct_points-a.mean.change_pct_points);
+  const lo=Math.min(-1,...zs.map(z=>z.mean.change_pct_points)),hi=Math.max(...zs.map(z=>z.mean.change_pct_points)),pc=v=>100*(v-lo)/(hi-lo);
+  $("lead").innerHTML=zs.map(z=>{const v=z.mean.change_pct_points,a=pc(Math.min(0,v)),b=pc(Math.max(0,v));
+    return `<button type="button" data-z="${z.zone}" aria-pressed="${z.zone===state.zone}"><span>${NAMES[z.zone]}</span><span class="bar" style="--z:${pc(0)}%"><i style="left:${a}%;width:${Math.max(.8,b-a)}%;background:${ramp(v)}"></i></span><b class="num">${sgn(v,1)}</b></button>`;}).join("");
+  document.querySelectorAll("#lead button").forEach(b=>b.addEventListener("click",()=>selectZone(b.dataset.z)));
 }
 
 /* ---------- simulator ---------- */
@@ -299,51 +355,44 @@ function decode(area){
 }
 function replay(yr,level,add){
   let hours=0,events=0,longest=0,run=0,lost=0,prev=-9;const cut=new Uint8Array(yr.hrs.length);
-  for(let i=0;i<yr.hrs.length;i++){const ex=yr.mw[i]+add-level;if(ex>0&&add>0){const c=Math.min(ex,add);lost+=c;hours++;cut[i]=1;
-      if(yr.hrs[i]===prev+1){run++;}else{events++;run=1;}longest=Math.max(longest,run);prev=yr.hrs[i];}}
+  for(let i=0;i<yr.hrs.length;i++){const ex=yr.mw[i]+add-level;if(ex>0&&add>0){lost+=Math.min(ex,add);hours++;cut[i]=1;
+      if(yr.hrs[i]===prev+1)run++;else{events++;run=1;}longest=Math.max(longest,run);prev=yr.hrs[i];}}
   return {hours,events,longest,lostPct:add>0?100*lost/(add*yr.n):0,cut};
 }
+function pressed(host,items,cur,on){host.innerHTML="";items.forEach(([k,l])=>{const b=document.createElement("button");b.type="button";b.textContent=l;b.setAttribute("aria-pressed",k===cur);b.onclick=()=>on(k);host.appendChild(b);});}
 function drawSim(){
-  const area=state.area,sys=S.systems[area],rel=R.interruption.systems[area];
-  const pressed=(host,items,cur,on)=>{host.innerHTML="";items.forEach(([k,l])=>{const b=document.createElement("button");b.type="button";b.textContent=l;b.setAttribute("aria-pressed",k===cur);b.onclick=()=>on(k);host.appendChild(b);});};
-  pressed($("area"),[["PJM","All of PJM"],["DOM","Dominion"],["AEP","AEP"]],area,k=>{state.area=k;drawSim();});
-  pressed($("rule"),[["100.0","100% of peak"],["97.5","97.5%"],["95.0","95%"]],state.rule,k=>{state.rule=k;drawSim();});
+  const area=state.area,sys=S.systems[area];
+  pressed($("area"),[["PJM","All of PJM"],["DOM","Dominion"],["AEP","AEP"]],area,k=>{state.area=k;state.year=null;drawSim();});
+  pressed($("rule"),[["100.0","100% of peak"],["97.5","97.5%"],["95.0","95%"]],state.rule,k=>{state.rule=k;state.year=null;drawSim();});
   const mw=$("mw");mw.max=sys.max_added_mw;mw.step=area==="PJM"?500:100;if(state.mw>sys.max_added_mw)state.mw=sys.max_added_mw;mw.value=state.mw;
   $("mw-out").textContent=gw(state.mw);
-  const level=sys.peak_mw*(+state.rule)/100,Y=decode(area),years=Object.keys(Y);
-  const res=years.map(y=>replay(Y[y],level,state.mw));
-  const avg=k=>res.reduce((s,r)=>s+r[k],0)/res.length;
-  const hours=avg("hours"),lostPct=avg("lostPct"),served=state.mw*8760*(1-lostPct/100)/1e6,mef=R.headline.pjm_marginal_factor;
-  $("hours").innerHTML=`${fmt(hours,0)}<small>hours a year with a cut, average of seven weather years${state.mw===0?"":""}</small>`;
-  $("facts").innerHTML=[
-    [fmt(avg("events"),1),"separate events a year"],
-    [fmt(Math.max(...res.map(r=>r.longest)))+" h","longest single event in any year"],
-    [fmt(lostPct,2)+"%","of its yearly energy lost to cuts"],
-    [fmt(Math.max(...res.map(r=>r.hours))),"hours in the worst weather year"],
-    [fmt(served,1)+" TWh","served a year"],
-    [fmt(served*mef,1)+" Mt","CO₂ a year at PJM’s marginal rate"]
-  ].map(([b,s])=>`<div><b class="num">${b}</b><span>${s}</span></div>`).join("");
+  const level=sys.peak_mw*(+state.rule)/100,Y=decode(area),years=Object.keys(Y),res=years.map(y=>replay(Y[y],level,state.mw));
+  const avg=k=>res.reduce((s,r)=>s+r[k],0)/res.length,hours=avg("hours"),lostPct=avg("lostPct"),served=state.mw*8760*(1-lostPct/100)/1e6;
+  $("sim-sub").textContent=`${gw(state.mw)} in ${area==="PJM"?"all of PJM":NAMES[area]}, stress above ${+state.rule}% of peak`;
+  $("readouts").innerHTML=`<div class="ro main"><b class="num">${fmt(hours,0)}</b><span>hours a year with a cut, average of seven weather years</span></div>`+[
+    [fmt(avg("events"),1),"separate events a year"],[fmt(Math.max(...res.map(r=>r.longest)))+" h","longest event, any year"],[fmt(Math.max(...res.map(r=>r.hours))),"hours in the worst year"],
+    [fmt(lostPct,2)+"%","of its energy lost"],[fmt(served,1)+" TWh","served a year"],[fmt(served*R.headline.pjm_marginal_factor,1)+" Mt","CO₂ a year, marginal rate"]
+  ].map(([b,s])=>`<div class="ro"><b class="num">${b}</b><span>${s}</span></div>`).join("");
   if(!state.year||!Y[state.year]){let w=0;res.forEach((r,i)=>{if(r.hours>=res[w].hours)w=i;});state.year=years[w];}
   const yb=$("years");yb.innerHTML="";years.forEach((y,i)=>{const b=document.createElement("button");b.type="button";b.setAttribute("aria-pressed",y===state.year);b.innerHTML=`${y} <b class="num">${res[i].hours}</b>`;b.title=`${res[i].hours} hours with cuts in ${y}'s weather`;b.onclick=()=>{state.year=y;drawSim();};yb.appendChild(b);});
-  $("raster-title").textContent=`The year with ${y_word(state.year)}’s weather, hour by hour`;
+  $("raster-title").textContent=`Every hour of a year with ${state.year}’s weather`;
   drawRaster(Y[state.year],res[years.indexOf(state.year)],level,state.mw,+state.year);
-  $("simnote").innerHTML=`Stress level ${gw(level)} (${+state.rule}% of the 2019–2025 peak of ${gw(sys.peak_mw)}). Each year is shifted to the ${sys.reference_year} average, keeping its weather-driven shape. In any hour where demand plus the data center would pass the level, the data center is cut by just enough to stay under it. Left out: prices, transmission limits, imports, new plants, on-site batteries and backup. A zone&rsquo;s past peak is only a proxy for its local limit. <a href="flex.html">Method and full tables</a>.`;
+  $("simnote").innerHTML=`Stress level ${gw(level)}: ${+state.rule}% of the 2019–2025 peak of ${gw(sys.peak_mw)}. Each year is shifted to the ${sys.reference_year} average, keeping its weather-driven shape; in any hour where demand plus the data center would pass the level, the data center is cut by just enough to stay under it. Left out: prices, transmission limits, imports, new plants, on-site batteries and backup. A zone&rsquo;s past peak is only a proxy for its local limit. <a href="flex.html">Method and full tables</a>.`;
 }
-const y_word=y=>y;
-function etParts(year,h){ /* hour offset from Jan 1 00:00 UTC -> Eastern day-of-year and hour, with U.S. daylight time */
-  const ms=Date.UTC(year,0,1)+h*3600e3,d=new Date(ms);
-  const m2=new Date(Date.UTC(year,2,1));const dstStart=Date.UTC(year,2,1+((7-m2.getUTCDay())%7)+7,7);
-  const n1=new Date(Date.UTC(year,10,1));const dstEnd=Date.UTC(year,10,1+((7-n1.getUTCDay())%7),6);
-  const off=(ms>=dstStart&&ms<dstEnd)?4:5,loc=new Date(ms-off*3600e3);
-  const doy=Math.floor((Date.UTC(loc.getUTCFullYear(),loc.getUTCMonth(),loc.getUTCDate())-Date.UTC(year,0,1))/864e5);
-  return [doy,loc.getUTCHours()];
+function etParts(year,h){
+  const ms=Date.UTC(year,0,1)+h*3600e3;
+  const m2=new Date(Date.UTC(year,2,1)),dstStart=Date.UTC(year,2,1+((7-m2.getUTCDay())%7)+7,7);
+  const n1=new Date(Date.UTC(year,10,1)),dstEnd=Date.UTC(year,10,1+((7-n1.getUTCDay())%7),6);
+  const loc=new Date(ms-((ms>=dstStart&&ms<dstEnd)?4:5)*3600e3);
+  return [Math.floor((Date.UTC(loc.getUTCFullYear(),loc.getUTCMonth(),loc.getUTCDate())-Date.UTC(year,0,1))/864e5),loc.getUTCHours()];
 }
 function drawRaster(yr,res,level,add,year){
-  const cv=$("raster"),W=cv.clientWidth||700,H=Math.round(W*0.34),dpr=devicePixelRatio||1;cv.width=W*dpr;cv.height=H*dpr;cv.style.height=H+"px";
-  const c=cv.getContext("2d");c.scale(dpr,dpr);c.fillStyle=css("--paper-2");c.fillRect(0,0,W,H);
-  const cw=W/366,ch=H/24,near=css("--line"),hot=css("--load");
+  const cv=$("raster"),W=cv.clientWidth||700,H=Math.round(Math.max(170,W*0.3)),dpr=devicePixelRatio||1;cv.width=W*dpr;cv.height=H*dpr;cv.style.height=H+"px";
+  const c=cv.getContext("2d");c.scale(dpr,dpr);c.fillStyle="#0A1828";c.fillRect(0,0,W,H);
+  c.strokeStyle="#16304A";c.lineWidth=1;for(let m=1;m<12;m++){const d=(Date.UTC(year,m,1)-Date.UTC(year,0,1))/864e5,x=Math.round(d*W/366)+.5;c.beginPath();c.moveTo(x,0);c.lineTo(x,H);c.stroke();}
+  const cw=W/366,ch=H/24,alarm=css("--alarm");
   for(let i=0;i<yr.hrs.length;i++){const [d,h]=etParts(year,yr.hrs[i]);if(d<0||d>365)continue;
-    if(res.cut[i]){c.fillStyle=hot;}else{const closeness=1-Math.min(1,(level-yr.mw[i])/Math.max(add,1)); c.fillStyle=closeness>0.66?"#A9B5AE":closeness>0.33?"#C3CCC6":"#D6DDD8";}
+    if(res.cut[i])c.fillStyle=alarm;else{const k=1-Math.min(1,(level-yr.mw[i])/Math.max(add,1));c.fillStyle=k>0.66?"#2B4A6A":k>0.33?"#1C3550":"#13283E";}
     c.fillRect(d*cw,h*ch,Math.max(1,cw),Math.max(1,ch));}
 }
 
@@ -351,22 +400,21 @@ function drawRaster(yr,res,level,add,year){
 function drawFindings(){
   const zt=R.zt,sc=R.synthetic_control,h=R.headline,wx=R.weather,fx=R.interruption.systems;
   const items=[
-    [`${gw(sc.AEP.levels.recent_gap_mw)}`,`AEP&rsquo;s demand above a statistical twin that tracked it within ${fmt(sc.AEP.levels.rmspe_pre_pct,1)}% for four years. It ranks ${sc.AEP.levels.rank} zones in placebo tests${wx?`, and still ranks ${wx.synthetic_control.AEP.levels.rank} with weather taken out`:""}. <a href="twin.html">Twin test</a>`],
-    [`${sgn(zt.DOM.mean.growth_before_pct,1)}% to ${sgn(zt.DOM.mean.growth_after_pct,1)}%`,`Dominion&rsquo;s yearly growth before and after 2023. Its lead began earlier, so only its speed-up counts as new: ${gw(sc.DOM.acceleration.recent_gap_mw)}${wx?`, or ${gw(wx.synthetic_control.DOM.acceleration.recent_gap_mw)} once weather is removed`:""}. Suggestive, not conclusive. <a href="zones.html">Zones</a>`],
-    [`${fmt(h.since_2023.mt_co2_per_year,1)} Mt CO₂`,`A year, to serve the ${gw(h.since_2023.extra_load_mw)} that is new since 2023. Each extra MWh in PJM emits ${fmt(h.pjm_marginal_factor,2)} t, ${fmt(h.marginal_vs_average_pct,0)}% more than the average MWh. <a href="carbon.html">Carbon</a>`],
-    [`${gw(fx.PJM.headroom_mw["100.0"]["0.5"])} vs ${gw(fx.DOM.headroom_mw["100.0"]["0.5"])}`,`Flexible data center load that fits at 0.5% cuts: across all of PJM, against inside Dominion (${gw(fx.AEP.headroom_mw["100.0"]["0.5"])} in AEP). System-wide room overstates what is available where the load lands. <a href="#whatif">Try it</a>`]
-  ];
+    [gw(sc.AEP.levels.recent_gap_mw),`AEP&rsquo;s demand above a statistical twin that tracked it within ${fmt(sc.AEP.levels.rmspe_pre_pct,1)}% for four years: rank ${sc.AEP.levels.rank} in placebo tests${wx?`, still ${wx.synthetic_control.AEP.levels.rank} with weather taken out`:""}. <a href="twin.html">Twin test</a>`],
+    [`${sgn(zt.DOM.mean.growth_before_pct,1)}% → ${sgn(zt.DOM.mean.growth_after_pct,1)}%`,`Dominion&rsquo;s yearly growth before and after 2023. Its lead began earlier, so only its speed-up counts as new: ${gw(sc.DOM.acceleration.recent_gap_mw)}${wx?`, ${gw(wx.synthetic_control.DOM.acceleration.recent_gap_mw)} with weather removed`:""}. <a href="zones.html">Zones</a>`],
+    [`${fmt(h.since_2023.mt_co2_per_year,1)} Mt CO₂`,`A year to serve the ${gw(h.since_2023.extra_load_mw)} that is new since 2023. Each extra MWh emits ${fmt(h.pjm_marginal_factor,2)} t, ${fmt(h.marginal_vs_average_pct,0)}% more than the average MWh. <a href="carbon.html">Carbon</a>`],
+    [`${gw(fx.PJM.headroom_mw["100.0"]["0.5"])} vs ${gw(fx.DOM.headroom_mw["100.0"]["0.5"])}`,`Flexible load that fits at 0.5% cuts: across PJM, against inside Dominion (${gw(fx.AEP.headroom_mw["100.0"]["0.5"])} in AEP). <a href="#whatif">Simulate it</a>`]];
   $("find-list").innerHTML=items.map(([b,p])=>`<li><b class="num">${b}</b><p>${p}</p></li>`).join("");
 }
 
-Promise.all(["./data/results.json","./data/map.json","./data/flex_series.json"].map(u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(u);return r.json();})))
+Promise.all(["data/results.json","data/map.json","data/flex_series.json"].map(u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(u);return r.json();})))
 .then(([r,m,s])=>{
   R=r;M=m;S=s;R.zt=Object.fromEntries(R.zone_trends.map(z=>[z.zone,z]));
-  drawMap();drawCard();drawSim();drawFindings();
+  drawStatus();drawMap();drawCard();drawLead();drawSim();drawFindings();
   $("updated").textContent=`Updated ${R.meta.generated_utc.slice(0,10)}; grid data through ${R.meta.data_end.slice(0,10)}.`;
   $("mw").addEventListener("input",e=>{state.mw=+e.target.value;state.year=null;drawSim();});
-  let w=innerWidth,tm;addEventListener("resize",()=>{if(innerWidth===w)return;w=innerWidth;clearTimeout(tm);tm=setTimeout(()=>{drawCard();drawSim();},150);});
-}).catch(e=>{console.error(e);document.querySelector("main").insertAdjacentHTML("afterbegin",'<p style="padding:24px var(--pad)">The data files did not load. Reload the page to try again.</p>');});
+  let w=innerWidth,tm;addEventListener("resize",()=>{if(innerWidth===w)return;w=innerWidth;clearTimeout(tm);tm=setTimeout(()=>{drawStatus();drawCard();drawSim();},150);});
+}).catch(e=>{console.error(e);document.querySelector("main").insertAdjacentHTML("afterbegin",'<p style="padding:12px">The data files did not load. Reload the page to try again.</p>');});
 </script>
 </body>
 </html>
