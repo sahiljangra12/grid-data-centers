@@ -405,7 +405,7 @@ function drawWeather(){
 const PAGES=[["index.html","Overview"],["zones.html","Zones"],["twin.html","Twin test"],["timing.html","Timing"],["regions.html","Regions"],["carbon.html","Carbon"],["flex.html","Interruptions"],["forecasts.html","Forecasts"],["live.html","Live grid"],["report.html","Report"],["next.html","Roadmap"]];
 function buildNav(){
   const here=(location.pathname.split("/").pop()||"index.html"),nav=document.createElement("nav");nav.className="nav";nav.setAttribute("aria-label","Pages");
-  nav.innerHTML=`<a class="mark" href="index.html">Grid<span>/</span>Data Centers</a><button class="menu" aria-expanded="false" aria-controls="navlist">Menu</button><ul id="navlist">`+PAGES.map(([h,l])=>`<li><a href="${h}"${h===here?' aria-current="page"':""}>${l}</a></li>`).join("")+`<li><a href="https://github.com/sahiljangra12/grid-data-centers">Code</a></li></ul>`;
+  nav.innerHTML=`<a class="mark" href="./">Grid<span>/</span>Data Centers</a><button class="menu" aria-expanded="false" aria-controls="navlist">Menu</button><ul id="navlist">`+PAGES.map(([h,l])=>`<li><a href="${h}"${h===here?' aria-current="page"':""}>${l}</a></li>`).join("")+`<li><a href="https://github.com/sahiljangra12/grid-data-centers">Code</a></li></ul>`;
   document.body.prepend(nav);const b=nav.querySelector(".menu");b.addEventListener("click",()=>{const o=nav.classList.toggle("open");b.setAttribute("aria-expanded",o);});
   const i=PAGES.findIndex(p=>p[0]===here),pn=document.querySelector(".prevnext");
   if(pn&&i>=0){const a=PAGES[i-1],c=PAGES[i+1];pn.innerHTML=(a?`<a href="${a[0]}"><small>Previous</small>${a[1]}</a>`:"<span></span>")+(c?`<a class="next" href="${c[0]}"><small>Next</small>${c[1]}</a>`:"<span></span>");}

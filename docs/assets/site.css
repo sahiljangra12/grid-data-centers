@@ -296,3 +296,49 @@ html:not(.js) .rv{opacity:1;transform:none}
 @media (max-width:700px){.explain{top:0;margin-top:18px}.pagehead.photo .credit{bottom:10px}}
 @media (min-width:1200px){.cards a:last-child:nth-child(4n+1){grid-column:1/-1;min-height:200px}}
 @media (min-width:621px) and (max-width:980px){.cards a:last-child:nth-child(2n+1){grid-column:1/-1}}
+
+/* ===== System-map theme (December 2026): one look for the whole site, matching the home page ===== */
+:root{
+  --bg:#E9EEEA; --ink:#13233A; --ink-2:#3B4B60; --ink-3:#6B7A8A; --line:#A9B5AE; --panel:#DDE4DF;
+  --band:#CFD8D2; --zero:#6B7A8A; --grid:#D3DBD5; --hot:#B8125F; --cool:#3E7C98; --neutral:#9AA7A0;
+  --display:Archivo,system-ui,sans-serif; --body:Archivo,system-ui,sans-serif; --pad:clamp(18px,4vw,56px);
+}
+html,body{background:var(--bg)}
+body{font-stretch:100%}
+h1,h2,h3{text-transform:none;letter-spacing:-.01em;font-stretch:118%;font-weight:780}
+h3{letter-spacing:0;font-stretch:108%;font-weight:700}
+:focus-visible{outline:3px solid #E3A008}
+/* top bar like the home page: in the flow, ruled, never over a photo */
+.nav{position:sticky;top:0;background:var(--bg);border-bottom:1.5px solid var(--ink);padding:16px var(--pad)}
+.mark{font-stretch:125%;font-weight:800;letter-spacing:.01em;text-transform:none;font-size:19px}
+.mark span{color:var(--hot);margin:0}
+.nav li a{font-family:var(--body);text-transform:none;letter-spacing:0;font-size:15px;font-weight:500}
+.nav li a[aria-current="page"]{background-size:100% 1.5px}
+.nav .menu{color:var(--ink);border-color:var(--ink)}
+@media (max-width:1080px){.nav ul{background:var(--bg)}}
+/* page heads without photographs */
+.pagehead,.pagehead.photo{min-height:0;padding:clamp(40px,6vw,80px) var(--pad) 36px;border-bottom:1.5px solid var(--ink);display:block}
+.pagehead.photo::before,.pagehead.photo::after,.pagehead .ph,.pagehead .credit,.scrollcue{display:none!important}
+.pagehead.photo h1,.pagehead.photo p{text-shadow:none}
+.pagehead h1{font-size:clamp(40px,5.6vw,84px);max-width:18ch}
+.crumbs,.crumbs a{text-transform:none;letter-spacing:0;color:var(--ink-3)}
+.explain{background:var(--panel);border-color:var(--line)}
+.explain .tag{text-transform:none;letter-spacing:0;color:var(--hot);font-weight:700}
+section.block{border-bottom:1.5px solid var(--ink);padding:clamp(48px,8vh,96px) var(--pad)}
+.chart-title,.tablecap{font-family:var(--body);text-transform:none;letter-spacing:0;font-weight:700;font-stretch:108%}
+table.plain thead th{font-family:var(--body);text-transform:none;letter-spacing:0;font-size:13.5px;font-weight:600}
+table.plain tbody tr:hover{background:var(--panel)}
+.controls button{font-family:var(--body);text-transform:none;letter-spacing:0;font-size:15px;color:var(--ink);border:1.5px solid var(--ink)}
+.controls button[aria-pressed="true"]{color:var(--bg);background:var(--ink)}
+.btn{font-family:var(--body);text-transform:none;letter-spacing:0;border:1.5px solid var(--ink)}
+.stats b{font-stretch:112%;font-weight:750}
+.prevnext{border-bottom:1.5px solid var(--ink)}
+.prevnext a{font-family:var(--display);text-transform:none;letter-spacing:-.01em;font-stretch:118%;font-weight:780}
+.prevnext a small{font-family:var(--body);text-transform:none;letter-spacing:0;font-stretch:100%}
+.prevnext a:hover,.prevnext a:focus-visible{color:var(--bg)}
+.cards a:hover,.cards a:focus-visible{color:var(--bg)}
+.tip,#tip{background:var(--ink);color:var(--bg)}
+footer{color:var(--ink-2)}
+.rv{opacity:1!important;transform:none!important}
+.explain{position:static;top:auto;margin:28px var(--pad) 0;box-shadow:none}
+.explain::before,.explain::after{display:none}
