@@ -28,13 +28,13 @@
 {\small Whiting School of Engineering, Johns Hopkins University, Baltimore, MD, USA\par}
 {\small\texttt{sfnu1@jh.edu}\par}
 \vspace{0.8em}
-{\small November 2026 \quad$\cdot$\quad Data through 2026-12-08, results generated 2026-12-07\par}
+{\small December 2026 \quad$\cdot$\quad Data through 2026-12-09, results generated 2026-12-09\par}
 \end{center}
 
 \vspace{0.6em}
 \begin{center}\textbf{Abstract}\end{center}
 \begin{quote}\small
-Has the build-out of data centers since 2023 left a measurable mark on U.S.\ electricity demand, and what does serving it emit? This report uses 2.1 million hourly records from EIA Form~930, covering 10 balancing authorities and 19 load zones of the PJM Interconnection, from 2019-01-01 to 2026-12-08. Two zones separate from the rest. In the AEP zone (Ohio and Appalachia), yearly demand growth moved from $-$0.8\% to +5.5\%. A synthetic control that tracked the zone within 0.96\% before 2023 is now 15.1\% below it, a gap of 2,261~MW that ranks 1 of 18 zones in placebo tests. The Dominion zone (Virginia) is 30.9\% above its control, but that divergence predates 2023; its speed-up beyond its earlier trend is 858~MW and is not statistically conclusive. Structural break tests date the change to July 2024 in AEP and August 2024 in Dominion. In PJM, one more MWh of demand adds 0.424~t of CO$_2$, 16\% more than the average MWh. Serving the load that is new since 2023 emits about 11.7~Mt of CO$_2$ a year. Demand is observed by zone, not by customer, so attribution to data centers is circumstantial.
+Has the build-out of data centers since 2023 left a measurable mark on U.S.\ electricity demand, and what does serving it emit? This report uses 2.1 million hourly records from EIA Form~930, covering 10 balancing authorities and 19 load zones of the PJM Interconnection, from 2019-01-01 to 2026-12-09. Two zones separate from the rest. In the AEP zone (Ohio and Appalachia), yearly demand growth moved from $-$0.8\% to +5.5\%. AEP now runs 15.1\% above a synthetic control that tracked it within 0.96\% before 2023, a gap of 2,261~MW that ranks 1 of 18 zones in placebo tests. The Dominion zone (Virginia) is 30.9\% above its control, but that divergence predates 2023; its speed-up beyond its earlier trend is 858~MW and is not statistically conclusive. Structural break tests date the change to July 2024 in AEP and August 2024 in Dominion. In PJM, one more MWh of demand adds 0.424~t of CO$_2$, 16\% more than the average MWh. Serving the load that is new since 2023 emits about 11.7~Mt of CO$_2$ a year. Both results survive controlling for each zone's temperature, though Dominion's speed-up weakens. A pilot simulation of non-firm (interruptible) service finds that about 23~GW of flat new load could be added across PJM while losing at most 0.5\% of its energy to cuts, but only 3.6~GW inside Dominion and 1.8~GW inside AEP. Demand is observed by zone, not by customer, so attribution to data centers is circumstantial.
 \end{quote}
 \noindent{\small\textbf{Keywords:} electricity demand; data centers; synthetic control; structural break; marginal emissions; PJM; EIA-930}
 
@@ -64,7 +64,7 @@ PJM is the natural place to look. It is the largest U.S.\ grid operator, it cont
 \section{Data}
 
 \subsection{Source}
-All data comes from the U.S.\ Energy Information Administration's Form EIA-930, the Hourly Electric Grid Monitor \cite{eia930}, downloaded as six-month bulk files. Two tables are used: the balance table (hourly demand, net generation and generation by energy source for each balancing authority) and the subregion table (hourly demand for zones within the larger authorities). The sample runs from 2019-01-01 to 2026-12-08. Ten balancing authorities are kept: PJM, ERCOT, MISO, SPP, NYISO, ISO-NE, CAISO, Southern Company, TVA and Duke Energy Carolinas. EIA's anomaly-adjusted columns are used where they exist.
+All data comes from the U.S.\ Energy Information Administration's Form EIA-930, the Hourly Electric Grid Monitor \cite{eia930}, downloaded as six-month bulk files. Two tables are used: the balance table (hourly demand, net generation and generation by energy source for each balancing authority) and the subregion table (hourly demand for zones within the larger authorities). The sample runs from 2019-01-01 to 2026-12-09. Ten balancing authorities are kept: PJM, ERCOT, MISO, SPP, NYISO, ISO-NE, CAISO, Southern Company, TVA and Duke Energy Carolinas. EIA's anomaly-adjusted columns are used where they exist.
 
 \subsection{Cleaning}
 The feed contains occasional reporting errors, including zeros and values several orders of magnitude too large. Hourly demand is cleaned in three steps. Values at or below zero are removed. Values more than 2.5 times, or less than 0.4 times, the median of the surrounding week (a centered 169-hour window) are removed. Gaps of up to six hours are filled by linear interpolation. A month is used only if at least 90\% of its hours are present. In PJM zones the filter removes well under 0.01\% of hours, except in the small Rockland zone, which is dropped for incomplete coverage. That leaves 19 zones.
@@ -278,11 +278,11 @@ Region & Marginal 2019--22 & Marginal 2023 on & 95\% CI & $p$ (change) & Average
 PJM (Mid-Atlantic) & 0.481 & 0.424 & [0.420, 0.428] & $<$0.001 & 0.365 \\
 ERCOT (Texas) & 0.552 & 0.450 & [0.443, 0.456] & $<$0.001 & 0.316 \\
 MISO (Midwest) & 0.679 & 0.628 & [0.623, 0.633] & $<$0.001 & 0.461 \\
-SPP (Central) & 0.597 & 0.574 & [0.568, 0.580] & $<$0.001 & 0.415 \\
+SPP (Central) & 0.597 & 0.574 & [0.567, 0.580] & $<$0.001 & 0.415 \\
 NYISO (New York) & 0.330 & 0.323 & [0.319, 0.326] & 0.005 & 0.233 \\
 ISO-NE (New England) & 0.358 & 0.302 & [0.298, 0.307] & $<$0.001 & 0.260 \\
 CAISO (California) & 0.235 & 0.148 & [0.141, 0.154] & $<$0.001 & 0.188 \\
-Southern Company & 0.506 & 0.507 & [0.501, 0.512] & 0.771 & 0.398 \\
+Southern Company & 0.506 & 0.507 & [0.501, 0.512] & 0.782 & 0.398 \\
 Tennessee Valley Authority & 0.287 & 0.221 & [0.215, 0.227] & $<$0.001 & 0.329 \\
 Duke Energy Carolinas & 0.411 & 0.391 & [0.384, 0.397] & $<$0.001 & 0.301 \\
 \bottomrule
@@ -311,10 +311,27 @@ All divergence (levels) & 2,261 & 3,924 & 6,185 & 54.2 & 23.0 & 22.2--25.2 & 19.
 \begin{itemize}
 \item \textbf{Comparison pool.} Leave-one-out refits move the AEP estimate between 2,152 and 2,495~MW. No single comparison zone drives it.
 \item \textbf{Pre-existing trends.} The placebo start date separates the two zones cleanly: +0.0\% for AEP and +10.3\% for Dominion. This is why Dominion's headline number uses the acceleration version.
+\item \textbf{Weather.} Comparison zones share most of a zone's weather, but zones differ in how strongly they respond to it. Each zone's monthly demand was fitted on 2019--22 only, with month effects, a trend and cooling and heating degree days (base 65\,$^\circ$F, ERA5 reanalysis via Open-Meteo, data through 2026-12-03) at its main load centres, then put back on normal weather. On the weather-normalised series AEP is 14.9\% above its control (rank 1 of 18) and 13.8\% beyond its own trend. Dominion's level gap is 29.9\%, but its acceleration falls to 3.9\% (rank 3 of 18, $p$ = 0.167). The change in yearly growth after 2023 becomes +5.14 points in AEP, +1.36 in Dominion and +0.33 in the rest of PJM (+1.20 unadjusted): part of the post-2023 rise everywhere, and much of Dominion's, was weather (Table~\ref{tab:weather}).
 \item \textbf{Contamination between zones.} Each zone of interest is removed from the other's comparison pool. Other zones may also host data centers, which would bias the estimates toward zero.
 \item \textbf{Load shape.} Load factor (mean over peak demand) has risen in both zones and fallen in the rest of PJM, consistent with added round-the-clock load. Baseload shows the same acceleration as mean demand (Table~\ref{tab:zones}).
 \item \textbf{Estimator checks.} On a synthetic grid with a planted 10\% a year effect and a planted marginal factor, the code recovers both within tolerance and finds nothing in zones with no planted effect. These tests run before every weekly refresh.
 \end{itemize}
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{Synthetic control on measured and on weather-normalised monthly demand.}\label{tab:weather}
+\begin{tabular}{lrrrrrr}
+\toprule
+Specification & Gap & Rank & Gap, weather-norm. & MW & Rank & $p$ \\
+\midrule
+AEP, against comparison zones & +15.1 & 1 of 18 & +14.9 & 2,239 & 1 of 18 & 0.056 \\
+AEP, beyond own trend & +15.2 & 1 of 18 & +13.8 & 2,094 & 1 of 18 & 0.056 \\
+Dominion, against comparison zones & +30.9 & 1 of 18 & +29.9 & 3,762 & 1 of 18 & 0.056 \\
+Dominion, beyond own trend & +5.4 & 2 of 18 & +3.9 & 611 & 3 of 18 & 0.167 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
 
 \section{Limitations}\label{sec:limits}
 \begin{itemize}
@@ -327,10 +344,37 @@ All divergence (levels) & 2,261 & 3,924 & 6,185 & 54.2 & 23.0 & 22.2--25.2 & 19.
 \item \textbf{Behind-the-meter supply.} Data centers with on-site generation do not appear in zonal demand.
 \end{itemize}
 
+\section{Interruptions under non-firm service}\label{sec:flex}
+One proposal for connecting data centers faster is non-firm service: the load is served at once but is cut back when the grid is stressed. Whether developers accept it depends on how often, how long and when the cuts come. A pilot simulation measures this on metered load. Each year from 2019 to 2025 is replayed as a weather year on today's load level: its hourly demand is shifted so its mean equals the 2025 mean, keeping its weather-driven shape. Flat non-firm load is added, and in any hour where the total would exceed a stress level it is cut by just enough to bring the total back. The stress level is 100\%, 97.5\% or 95\% of the 2019--2025 peak (after removing isolated one-hour spikes). This follows the curtailment-enabled headroom idea of Norris et al.\ \cite{norris2025}, applied here also at the zone level.
+
+Across PJM, about 23~GW can be added at 0.5\% energy loss, the same order as the 18~GW Norris et al.\ report for PJM from 2016--2024 data. For 10~GW the cuts come 16 hours a year in 4.0 events, 96\% of them in June to August. Inside the zones the room is far smaller: 3.6~GW in Dominion and 1.8~GW in AEP. A 2~GW non-firm load in Dominion would be cut 26 hours a year in 7.6 events, the longest 8 hours, with 79\% of cut hours in summer and 16\% in winter; in AEP, 154 hours (Figure~\ref{fig:flex}, Table~\ref{tab:flex}).
+
+The pilot leaves out prices, transmission limits and imports, new generation, on-site storage and backup, and growth in other load. A zone's own past peak is only a proxy for its local limit, since zones import power. The useful conclusion is comparative: system-wide headroom overstates what is available where data centers cluster. Replacing the load-based trigger with the curtailment rules used in grid models is the natural next step.
+
+\begin{figure}[t]\centering
+\includegraphics[width=\linewidth]{figures/fig7_flex.pdf}
+\caption{Hours per year in which flat non-firm load would be cut, against the amount added, for three stress rules. Average over seven weather years (2019--2025) at today's load level.}\label{fig:flex}
+\end{figure}
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{Curtailment-enabled headroom: flat non-firm load (GW) that loses at most the stated share of its yearly energy, stress at 100\% of the 2019--2025 peak unless noted; and cuts per year for one example size, averaged over seven weather years.}\label{tab:flex}
+\begin{tabular}{lrrrrrl}
+\toprule
+Area & Peak, GW & 0.25\% & 0.5\% & 1\% & 0.5\% (95\% rule) & Example: hours, events, longest \\
+\midrule
+All of PJM & 159.8 & 17.5 & 23.0 & 29.5 & 11.0 & 10.0 GW: 16 h, 4.0 ev., max 8 h \\
+Dominion zone & 25.0 & 2.9 & 3.6 & 4.5 & 1.8 & 2.0 GW: 26 h, 7.6 ev., max 8 h \\
+AEP zone & 23.7 & 1.2 & 1.8 & 2.5 & 0.0 & 2.0 GW: 154 h, 29.7 ev., max 32 h \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
 \section{Next step: did the forecast load arrive?}\label{sec:next}
 PJM's capacity auctions clear against its load forecast, which has been revised sharply upward for data centers. Analysts argue that the forecasts are inflated by speculative requests \cite{gridstrategies}. The natural follow-up to this report is to test that against metered demand: compare each January forecast, by zone and horizon, with the load that was later metered, and compare zones whose forecasts carry a data center adjustment with zones whose forecasts do not.
 
-The data for that study are now assembled: all eight PJM Load Forecast Reports from 2019 to 2026 have been parsed (9{,}116 values) and matched to cleaned EIA-930 metered energy, giving 532 forecast--outcome pairs across 19 zones and seven vintages. An earlier feasibility check (22 November 2026) compared one year's levels and read a small gap as the forecast load having arrived. That reading was premature: EIA and PJM draw some zone boundaries differently (East Kentucky runs about 16\% apart in every year before data centers mattered), so the study compares each zone with itself across vintages. Through 2025 the data-center adjustment is concentrated in two zones, Dominion and AEP, so inference will be by randomization over zones. The hypotheses, outcome, sample rules and inference method are fixed in advance in a research plan and a stage 2 addendum, both on the project website. No estimate has been made yet.
+The data for that study are now assembled: all eight PJM Load Forecast Reports from 2019 to 2026 have been parsed (9{,}116 values) and matched to cleaned EIA-930 metered energy, giving 532 forecast--outcome pairs across 19 zones and seven vintages. An earlier feasibility check (22 November 2026) compared one year's levels and read a small gap as the forecast load having arrived. That reading was premature: EIA and PJM draw some zone boundaries differently (East Kentucky runs about 16\% apart in every year before data centers mattered), so the study compares each zone with itself across vintages. Through 2025 the data-center adjustment is concentrated in two zones, Dominion and AEP, so inference will be by randomization over zones. The hypotheses, outcome, sample rules and inference method are fixed in advance in a research plan and a stage 2 addendum, both on the project website. First estimates, through 2025 and with a 2026 preview, are in a separate report on the project website.
 
 \section{Reproducibility}\label{sec:repro}
 The pipeline is a downloader, the analysis, a test suite and the script that builds this report. It needs no API key and runs in about two minutes on a standard GitHub Actions runner, which re-executes it every Monday. Random seeds are fixed. This report is regenerated by \texttt{report/build\_report.py} from the same results file the website reads, so the two cannot disagree. Code: \url{https://github.com/sahiljangra12/grid-data-centers}. Website: \url{https://sahiljangra12.github.io/grid-data-centers/}.
@@ -349,6 +393,7 @@ The pipeline is a downloader, the analysis, a test suite and the script that bui
 \bibitem{meeks2026} Meeks, R., Pless, J., Qi, Z., and Wang, Z. (2026). Who pays for growth? Evidence from data centers and the grid. MIT CEEPR Working Paper.
 \bibitem{muller2026} Muller, N.~Z. (2026). Measuring the impact of data centers in the United States economy: Monetary damage from air pollution and greenhouse gas emissions. NBER Working Paper 35100.
 \bibitem{neweywest} Newey, W.~K., and West, K.~D. (1987). A simple, positive semi-definite, heteroskedasticity and autocorrelation consistent covariance matrix. \emph{Econometrica}, 55(3).
+\bibitem{norris2025} Norris, T.~H., Profeta, T., Patino-Echeverri, D., and Cowie-Haskell, A. (2025). Rethinking load growth: Assessing the potential for integration of large flexible loads in US power systems. Nicholas Institute for Energy, Environment \& Sustainability, Duke University, NI R 25-01.
 \bibitem{pjmaccuracy} PJM Interconnection (2026). 2026 PJM load forecast accuracy report.
 \bibitem{rana2026} Rana, V., Kaps, C., and Netessine, S. (2026). The cost of intelligence: Impacts of AI data centers on US electricity prices. SSRN Working Paper.
 \bibitem{silerevans} Siler-Evans, K., Azevedo, I.~L., and Morgan, M.~G. (2012). Marginal emissions factors for the U.S.\ electricity system. \emph{Environmental Science \& Technology}, 46(9).

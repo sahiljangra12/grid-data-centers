@@ -12,6 +12,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import analysis as A  # noqa: E402
 import fetch_data as F  # noqa: E402
 import synthetic  # noqa: E402
+import interruption as I  # noqa: E402
+import weather as W  # noqa: E402
 
 
 @pytest.fixture(scope="module")
@@ -20,7 +22,8 @@ def results(tmp_path_factory):
     bal, sub = synthetic.make()
     bal.to_parquet(d / "bal.parquet")
     sub.to_parquet(d / "sub.parquet")
-    return A.run(d / "bal.parquet", d / "sub.parquet", d / "results.json", n_boot=99), d
+    return A.run(d / "bal.parquet", d / "sub.parquet", d / "results.json", n_boot=99,
+                 weather_path=None), d
 
 
 def test_output_is_valid_json(results):
@@ -96,3 +99,37 @@ def test_balance_parser_handles_commas_and_renamed_columns(tmp_path):
     assert df["gen_coal"].iloc[0] == 21000
     assert df["gen_natural_gas"].iloc[0] == 31000  # two spellings merged
     assert df["utc"].iloc[0] == pd.Timestamp("2099-01-01 06:00")
+
+
+def test_interruption_replay_known_answer():
+    # 1000 MW all year, except two 3-hour spells at 1200 MW: peak 1200.
+    idx = pd.date_range("2021-01-01", periods=8760, freq="h")
+    load = pd.Series(1000.0, index=idx)
+    load.iloc[100:103] = 1200.0
+    load.iloc[5000:5003] = 1200.0
+    res = I.replay(load, level=1200.0, added_mw=50.0)
+    assert res["hours"] == 6 and res["events"] == 2 and res["longest_h"] == 3
+    assert res["energy_lost_pct"] == pytest.approx(100 * 6 / 8760)
+    # Added load bigger than the gap to the level is cut only by the excess.
+    res = I.replay(load, level=1100.0, added_mw=150.0)
+    assert res["hours"] == 8760
+    assert res["max_cut_mw"] == pytest.approx(150.0)
+
+
+def test_weather_normalisation_recovers_planted_effect():
+    rng = np.random.default_rng(3)
+    months = pd.date_range("2019-01-01", "2025-12-01", freq="MS")
+    cdd = pd.Series(np.where(months.month.isin([6, 7, 8]), 300, 20) + rng.normal(0, 60, len(months)),
+                    index=months).clip(lower=0)
+    hdd = pd.Series(np.where(months.month.isin([12, 1, 2]), 800, 100) + rng.normal(0, 80, len(months)),
+                    index=months).clip(lower=0)
+    load = np.exp(10 + 0.05 * cdd / 100 + 0.02 * hdd / 100 + rng.normal(0, 0.003, len(months)))
+    load = pd.Series(load, index=months)
+    fit = W.fit_zone(load, cdd, hdd, pd.Timestamp("2023-01-01"))
+    assert fit["b_cdd"] == pytest.approx(0.05, abs=0.01)
+    assert fit["b_hdd"] == pytest.approx(0.02, abs=0.01)
+    dd = {"cdd": cdd.to_frame("Z"), "hdd": hdd.to_frame("Z")}
+    adj, _ = W.normalise(load.to_frame("Z"), dd, pd.Timestamp("2023-01-01"))
+    # Once weather is taken out, what is left is (almost) the calendar-month pattern only.
+    resid = np.log(adj["Z"]) - np.log(adj["Z"]).groupby(months.month).transform("mean")
+    assert resid.std() < 0.01

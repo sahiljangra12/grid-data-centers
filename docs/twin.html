@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=4">
+<link rel="stylesheet" href="assets/site.css?v=5">
 </head>
 <body>
 <main>
@@ -41,14 +41,21 @@
 <section class="block detail"><h2>Could it be chance?</h2>
 <p>Run the same method on a zone where nothing special happened and it will still show some gap after 2023. The test statistic is the size of a zone&rsquo;s error after 2023 relative to its error before. With <span data-v="d.n_donors|0"></span> comparison zones, a zone that has the largest ratio of all gets a p-value of <span data-v="d.min_p|3"></span>, which is the smallest this design can produce.</p>
 <div><p class="chart-title">Post-2023 error relative to pre-2023 error</p><p class="chart-sub">Each PJM zone treated in turn as if it were the one under study.</p><div class="chart" id="c-placebo"></div></div><p class="tablecap">Weights in the synthetic twin</p><p class="chart-sub">For the zone and comparison selected above. Weights are non-negative and sum to one.</p><div class="tablewrap"><table class="plain" id="tbl-weights"></table></div><p class="tablecap">All specifications</p><p class="chart-sub">Leave-one-out drops each comparison zone with real weight and refits. The placebo start date uses only pre-2023 data and pretends the build-out began two years early; a gap there means the zone was already diverging.</p><div class="tablewrap"><table class="plain" id="tbl-robust"></table></div></section>
+<section class="block detail"><h2>Does weather explain it?</h2>
+<p>Comparing each zone with neighbours that share its weather already removes most of the weather. But zones differ in how strongly they respond to heat and cold, and Virginia&rsquo;s summers and winters in 2023&ndash;2025 were not the same as 2019&ndash;2022. So the whole test is re-run on weather-normalised demand.</p>
+<p class="takeaway" id="t-weather"></p>
+<p>How: for each zone, monthly demand is fitted on 2019&ndash;22 months only, with month effects, a trend, and the month&rsquo;s cooling and heating degree days (base 65&nbsp;&deg;F) at the zone&rsquo;s main cities. Each month is then put back on normal weather by removing the zone&rsquo;s estimated response to that month&rsquo;s departure from its 2019&ndash;22 average. Temperatures are daily means from the ERA5 reanalysis, through the Open-Meteo archive.</p>
+<p class="tablecap">Synthetic control, as measured and weather-normalised</p><div class="tablewrap"><table class="plain" id="tbl-weather"></table></div>
+<p class="tablecap">Change in yearly growth after 2023</p><p class="chart-sub">Percentage points; the same piecewise trend model as on the Zones page.</p><div class="tablewrap"><table class="plain" id="tbl-weather-trend"></table></div>
+<p class="tablecap">Each zone&rsquo;s response to temperature</p><p class="chart-sub">Estimated on 2019&ndash;22 months. A degree day is one degree of daily mean temperature above (cooling) or below (heating) 65&nbsp;&deg;F.</p><div class="tablewrap"><table class="plain" id="tbl-weather-coef"></table></div></section>
 </main>
 <div class="prevnext"></div>
 <footer>
   <p>Study and code by Sahil, MSE Data Science, Johns Hopkins University. Data: U.S. Energy Information Administration, Form EIA-930, public domain.</p>
   <p id="f-updated"></p>
 </footer>
-<script src="assets/site.js?v=4"></script>
-<script src="assets/enhance.js?v=4"></script>
+<script src="assets/site.js?v=5"></script>
+<script src="assets/enhance.js?v=5"></script>
 <script defer src="https://sahiljangra12.github.io/ask/ask.js" data-site="Grid / Data Centers" data-claude="on"></script>
 </body>
 </html>

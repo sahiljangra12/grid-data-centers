@@ -34,7 +34,7 @@ function hoverLayer(svg,x0,x1,y0,y1,n,xOf,onMove){
 function pressGroup(host,items,current,onPick){host.innerHTML="";items.forEach(([key,label])=>{const b=document.createElement("button");b.type="button";b.textContent=label;b.setAttribute("aria-pressed",key===current);b.addEventListener("click",()=>onPick(key));host.appendChild(b);});}
 function roll12(a){return a.map((_,i)=>{if(i<11)return null;let s=0,n=0;for(let j=i-11;j<=i;j++){if(a[j]!=null){s+=a[j];n++;}}return n>=11?s/n:null;});}
 
-let R=null;const state={scmZone:"AEP",scmKind:"levels",mefRegion:"PJM"};
+let R=null;const state={scmZone:"AEP",scmKind:"levels",mefRegion:"PJM",flexSys:"DOM"};
 
 /* ---------- hero ---------- */
 function drawHero(){
@@ -349,8 +349,60 @@ function drawLiveDetail(){
   lineChart("c-demand",{labels:L.hours_utc,height:320,series:[{name:"Demand",color:css("--cool"),values:L.demand_mw}],yfmt:v=>fmt(v/1000,0)+" GW",xfmt:h=>df.format(d(h)),tipTitle:h=>tf.format(d(h))+" ET"});
 }
 
+
+/* ---------- interruptions (non-firm data center load) ---------- */
+const FLEX_NAMES={PJM:"All of PJM",DOM:"Dominion zone",AEP:"AEP zone"};
+const LVL=[["100.0","Above 100% of peak","--hot"],["97.5","Above 97.5% of peak","--cool"],["95.0","Above 95% of peak","--ink-3"]];
+const gwl=mw=>mw>=1000?fmt(mw/1000,mw%1000?1:0)+" GW":fmt(mw)+" MW";
+function drawFlex(){
+  const I=R.interruption;if(!I||!has("c-flex"))return;
+  pressGroup($("flex-sys"),Object.keys(I.systems).map(k=>[k,FLEX_NAMES[k]||k]),state.flexSys,k=>{state.flexSys=k;drawFlex();});
+  const sy=I.systems[state.flexSys],th=sy.thresholds,nShow=sy.added_mw.length-1,labs=sy.added_mw.slice(0,nShow).map(gwl);
+  $("flex-title").textContent=`${FLEX_NAMES[state.flexSys]}: hours cut per year as non-firm load is added`;
+  lineChart("c-flex",{labels:labs,dots:true,endLabels:true,ymin:0,height:380,series:LVL.map(([k,n,c])=>({name:n.replace("Above ",""),color:css(c),values:th[k].rows.slice(0,nShow).map(r=>r.hours_mean)})),yfmt:v=>fmt(v,0)+" h",tipTitle:l=>"Added non-firm load: "+l});
+  legend("flex-legend",LVL.map(([,n,c])=>["Stress when load is "+n.toLowerCase(),css(c)]));
+  const mid=th["100.0"].rows[2];
+  $("flex-stats").innerHTML=[
+    [fmt(mid.hours_mean,0)+" h","a year with cuts, for "+gwl(mid.added_mw)+" of non-firm load (stress above 100% of peak)"],
+    [fmt(mid.events_mean,1),"separate events a year; longest single event "+fmt(mid.longest_h_max)+" hours"],
+    [fmt(mid.energy_lost_pct_mean,2)+"%","of the data center&rsquo;s yearly energy lost to cuts"],
+    [gwl(sy.headroom_mw["100.0"]["0.5"]),"can be added while losing at most 0.5% of its energy"]
+  ].map(([b,t])=>`<div><b class="num">${b}</b><span>${t}</span></div>`).join("");
+  const P=I.systems.PJM,D=I.systems.DOM,A=I.systems.AEP,h=(x)=>x.headroom_mw["100.0"]["0.5"];
+  $("t-flex").innerHTML=`Across all of PJM, about <strong>${gwl(h(P))}</strong> of flat non-firm load could be added while losing at most 0.5% of its yearly energy. Inside the zones where data centers are actually being built, the room is much smaller: <strong>${gwl(h(D))} in Dominion and ${gwl(h(A))} in AEP</strong>, by the same rule. System-wide headroom overstates what is available where the load lands.`;
+  $("t-flex-fine").innerHTML=`Stress levels: ${LVL.map(([k,n])=>n.replace("Above ","")+" = "+fmt(th[k].level_mw/1000,1)+" GW").join("; ")}, for ${FLEX_NAMES[state.flexSys]}. Seven weather years (${sy.years[0]}&ndash;${sy.years[sy.years.length-1]}), each shifted to the ${sy.reference_year} average of ${fmt(sy.reference_mean_mw/1000,1)} GW.`;
+  const order=["PJM","DOM","AEP"].filter(k=>I.systems[k]);
+  table("tbl-headroom",["Area","Peak 2019–25","0.25% lost (100%)","0.5% lost (100%)","1% lost (100%)","0.5% lost (97.5%)","0.5% lost (95%)"],order.map(k=>{const x=I.systems[k],hm=x.headroom_mw;return [FLEX_NAMES[k],fmt(x.peak_mw/1000,1)+" GW",gwl(hm["100.0"]["0.25"]),gwl(hm["100.0"]["0.5"]),gwl(hm["100.0"]["1.0"]),gwl(hm["97.5"]["0.5"]),gwl(hm["95.0"]["0.5"])];}));
+  const tm=sy.timing,months=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  $("flex-month-title").textContent=`By month, for ${gwl(tm.added_mw)} of non-firm load`;
+  barsH("c-flex-month",months.map((m,i)=>({label:m,value:tm.by_month[i],hot:tm.by_month[i]===Math.max(...tm.by_month)})),{fmt:v=>fmt(v,Number.isInteger(v)?0:1)+" h"});
+  lineChart("c-flex-hour",{labels:[...Array(24).keys()].map(String),height:300,ymin:0,series:[{name:"Hours",color:css("--hot"),values:tm.by_hour}],yfmt:v=>fmt(v,1)+" h",xfmt:l=>l+":00",tipTitle:l=>l+":00 to "+(+l+1)+":00 ET"});
+  const peakH=tm.by_hour.indexOf(Math.max(...tm.by_hour));
+  $("t-flex-when").innerHTML=`For ${gwl(tm.added_mw)} of non-firm load in ${FLEX_NAMES[state.flexSys]}, <strong>${fmt(tm.summer_share_pct,0)}% of cut hours fall in June to August</strong> and ${fmt(tm.winter_share_pct,0)}% in December to February. The busiest hour is ${peakH}:00 Eastern. Cuts cluster on hot afternoons and early evenings, and on the coldest winter mornings, which is when the grid is tightest.`;
+  table("tbl-flex",["Added non-firm load","Stress rule","Hours a year","Worst year, hours","Events a year","Longest event, hours","Energy lost","Energy lost, worst year"],
+    LVL.flatMap(([k,n])=>th[k].rows.map(r=>[gwl(r.added_mw),n.replace("Above ",""),fmt(r.hours_mean,1),fmt(r.hours_max),fmt(r.events_mean,1),fmt(r.longest_h_max),fmt(r.energy_lost_pct_mean,2)+"%",fmt(r.energy_lost_pct_max,2)+"%"])));
+}
+
+/* ---------- weather controls (twin page) ---------- */
+function drawWeather(){
+  const Wx=R.weather;if(!Wx||!has("tbl-weather"))return;const sc=R.synthetic_control,out=[];
+  for(const z of Object.keys(sc))for(const k of ["levels","acceleration"]){const a=sc[z][k],b=(Wx.synthetic_control[z]||{})[k];if(!a||!b)continue;
+    out.push([`${SHORT[z]}, ${k==="levels"?"against comparison zones":"beyond own earlier trend"}`,sign(a.recent_gap_pct,1)+"%",a.rank,sign(b.recent_gap_pct,1)+"%",fmt(b.recent_gap_mw)+" MW",b.rank,b.placebo_p_value.toFixed(3)]);}
+  table("tbl-weather",["Specification","Gap, as measured","Rank","Gap, weather-normalised","Extra MW, weather-normalised","Rank","p-value"],out);
+  const tr=Wx.trends,zt=R.zt,rest=R.regions.PJM_REST;
+  table("tbl-weather-trend",["Area","Change in growth, as measured (points)","Change in growth, weather-normalised (points)"],
+    [["DOM","Dominion"],["AEP","AEP"]].map(([z,n])=>[n,sign(zt[z].mean.change_pct_points,2),sign((tr[z]||{}).change_pct_points,2)]).concat(tr.PJM_REST&&rest?[["Rest of PJM",sign(rest.mean_trend.change_pct_points,2),sign(tr.PJM_REST.change_pct_points,2)]]:[]));
+  const co=Wx.coefficients;
+  table("tbl-weather-coef",["Zone","Load change per 100 cooling degree days","Per 100 heating degree days","R², with weather","R², without"],Object.keys(co).map(z=>[ZONE_NAMES[z]||z,sign(co[z].pct_per_100_cdd,1)+"%",sign(co[z].pct_per_100_hdd,1)+"%",fmt(co[z].r2,3),fmt(co[z].r2_without_weather,3)]));
+  const a=Wx.synthetic_control.AEP,d=Wx.synthetic_control.DOM,d0=sc.DOM.acceleration;
+  const domTxt=d.acceleration.recent_gap_pct<d0.recent_gap_pct-0.5
+    ?`but its speed-up beyond its own trend shrinks from ${fmt(d0.recent_gap_pct,1)}% to ${fmt(d.acceleration.recent_gap_pct,1)}% (rank ${d.acceleration.rank}, p = ${d.acceleration.placebo_p_value.toFixed(2)}): part of Dominion&rsquo;s apparent acceleration was weather.`
+    :`and its speed-up beyond its own trend is ${fmt(d.acceleration.recent_gap_pct,1)}% (rank ${d.acceleration.rank}, p = ${d.acceleration.placebo_p_value.toFixed(2)}), close to the unadjusted ${fmt(d0.recent_gap_pct,1)}%.`;
+  $("t-weather").innerHTML=`${a.levels.rank.startsWith("1 ")?"AEP&rsquo;s result does not depend on weather":"Weather changes AEP&rsquo;s result"}: with each zone&rsquo;s own temperature taken out, AEP sits <strong>${fmt(a.levels.recent_gap_pct,0)}% above its twin (rank ${a.levels.rank})</strong>, and ${fmt(a.acceleration.recent_gap_pct,0)}% beyond its own earlier trend (rank ${a.acceleration.rank}). Dominion&rsquo;s level gap is ${fmt(d.levels.recent_gap_pct,0)}% (rank ${d.levels.rank}), ${domTxt}`;
+}
+
 /* ---------- navigation and start-up ---------- */
-const PAGES=[["index.html","Overview"],["zones.html","Zones"],["twin.html","Twin test"],["timing.html","Timing"],["regions.html","Regions"],["carbon.html","Carbon"],["forecasts.html","Forecasts"],["live.html","Live grid"],["report.html","Report"],["next.html","Roadmap"]];
+const PAGES=[["index.html","Overview"],["zones.html","Zones"],["twin.html","Twin test"],["timing.html","Timing"],["regions.html","Regions"],["carbon.html","Carbon"],["flex.html","Interruptions"],["forecasts.html","Forecasts"],["live.html","Live grid"],["report.html","Report"],["next.html","Roadmap"]];
 function buildNav(){
   const here=(location.pathname.split("/").pop()||"index.html"),nav=document.createElement("nav");nav.className="nav";nav.setAttribute("aria-label","Pages");
   nav.innerHTML=`<a class="mark" href="index.html">Grid<span>/</span>Data Centers</a><button class="menu" aria-expanded="false" aria-controls="navlist">Menu</button><ul id="navlist">`+PAGES.map(([h,l])=>`<li><a href="${h}"${h===here?' aria-current="page"':""}>${l}</a></li>`).join("")+`<li><a href="https://github.com/sahiljangra12/grid-data-centers">Code</a></li></ul>`;
@@ -360,7 +412,7 @@ function buildNav(){
 }
 function drawAll(){
   if(has("heroArt"))drawHero();if(has("c-zones"))drawZones();if(has("c-scm"))drawSCM();if(has("c-share"))drawShare();if(has("c-regions"))drawRegions();if(has("c-mef"))drawMEF();if(has("c-live"))drawLive();
-  drawZoneDetail();if(has("c-twin-lines")||has("tbl-robust"))drawTwinDetail();drawTimingDetail();drawRegionDetail();drawCarbonDetail();drawLiveDetail();
+  drawZoneDetail();if(has("c-twin-lines")||has("tbl-robust"))drawTwinDetail();drawTimingDetail();drawRegionDetail();drawCarbonDetail();drawLiveDetail();drawFlex();drawWeather();
 }
 if(new URLSearchParams(location.search).has("print"))document.documentElement.classList.add("light");
 buildNav();
@@ -368,7 +420,7 @@ fetch("data/results.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(
   R=j;R.zt=Object.fromEntries(R.zone_trends.map(z=>[z.zone,z]));
   const bas=Object.keys(R.meta.cleaning.balancing_authorities).filter(k=>R.regions[k]);
   R.d={n_zones:R.zone_trends.length,n_regions:bas.length,n_sig:bas.filter(k=>R.regions[k].baseload_trend.change_p_value<0.05&&R.regions[k].baseload_trend.change_pct_points>0).length,
-    min_p:1/(R.synthetic_control.AEP.levels.n_donors+1),rest_max:Math.max(...R.zone_trends.filter(z=>!z.hot).map(z=>z.mean.change_pct_points)),n_donors:R.synthetic_control.AEP.levels.n_donors};
+    min_p:1/(R.synthetic_control.AEP.levels.n_donors+1),flex_pjm:R.interruption?R.interruption.systems.PJM.headroom_mw["100.0"]["0.5"]:null,flex_dom:R.interruption&&R.interruption.systems.DOM?R.interruption.systems.DOM.headroom_mw["100.0"]["0.5"]:null,flex_aep:R.interruption&&R.interruption.systems.AEP?R.interruption.systems.AEP.headroom_mw["100.0"]["0.5"]:null,rest_max:Math.max(...R.zone_trends.filter(z=>!z.hot).map(z=>z.mean.change_pct_points)),n_donors:R.synthetic_control.AEP.levels.n_donors};
   fillText();resolveVals();drawAll();document.documentElement.classList.add("ready");
   let w=innerWidth,timer;addEventListener("resize",()=>{if(innerWidth===w)return;w=innerWidth;clearTimeout(timer);timer=setTimeout(drawAll,180);});
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(drawAll);

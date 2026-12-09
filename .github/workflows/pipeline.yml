@@ -30,6 +30,9 @@ jobs:
         run: python -m pytest -q
       - name: Download EIA-930 data
         run: python src/fetch_data.py
+      - name: Download zone temperatures (Open-Meteo)
+        continue-on-error: true
+        run: python src/fetch_weather.py
       - name: Run analysis
         run: python src/analysis.py
       - name: Build the technical report (LaTeX)
@@ -42,7 +45,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/processed/fetch_log.json docs/data docs/report.pdf report
+          git add data/processed/fetch_log.json data/weather docs/data docs/report.pdf report
           if git diff --cached --quiet; then
             echo "No changes"
           else

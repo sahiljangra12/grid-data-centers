@@ -10,6 +10,8 @@ Methods
   4. Synthetic control  Dominion zone vs. a weighted mix of other PJM zones, placebo inference
   5. Marginal emissions  hourly first-difference regressions with HAC errors, by region and year
   6. Marginal fuel mix   which fuels move when generation moves
+  7. Weather controls    synthetic control and trends re-run on weather-normalised load (weather.py)
+  8. Interruptions       how often non-firm data center load would be cut (interruption.py)
 """
 from __future__ import annotations
 
@@ -26,6 +28,8 @@ from scipy.optimize import minimize
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import config as C  # noqa: E402
+import interruption  # noqa: E402
+import weather as W  # noqa: E402
 
 warnings.filterwarnings("ignore", category=FutureWarning)
 
@@ -453,7 +457,8 @@ def yearly_mix(g: pd.DataFrame) -> dict:
 
 # ----------------------------------------------------------------------------- main
 def run(balance_path: Path = C.BALANCE_FILE, subregion_path: Path = C.SUBREGION_FILE,
-        out_path: Path | None = C.RESULTS_FILE, n_boot: int = 999) -> dict:
+        out_path: Path | None = C.RESULTS_FILE, n_boot: int = 999,
+        weather_path: Path | None = C.WEATHER_FILE) -> dict:
     bal = pd.read_parquet(balance_path)
     sub = pd.read_parquet(subregion_path)
     bal["utc"] = pd.to_datetime(bal["utc"])
@@ -535,6 +540,35 @@ def run(balance_path: Path = C.BALANCE_FILE, subregion_path: Path = C.SUBREGION_
             "rank": fake["rank"], "p_value": fake["placebo_p_value"]}
         scm_all[z] = {"levels": raw,
                       "acceleration": synthetic_control(zm[core], z, detrend=True, exclude=excl)}
+
+    # ---- 7. weather controls: same synthetic control and trends on weather-normalised load
+    weather_out = None
+    if weather_path is not None and Path(weather_path).exists():
+        wx = pd.read_csv(weather_path, parse_dates=["date"])
+        dd = W.monthly_degree_days(wx)
+        zm_w, coefs = W.normalise(zm[core], dd, T0)
+        if all(z in zm_w for z in hot) and zm_w.shape[1] >= 10:
+            w_scm, w_trend = {}, {}
+            for z in hot:
+                excl = tuple(h for h in hot if h != z)
+                w_scm[z] = {"levels": synthetic_control(zm_w, z, exclude=excl),
+                            "acceleration": synthetic_control(zm_w, z, detrend=True, exclude=excl)}
+                w_trend[z] = piecewise_trend(zm_w[z])
+            rest_w = zm_w[[c for c in zm_w.columns if c not in hot]].sum(axis=1, min_count=1)
+            w_trend["PJM_REST"] = piecewise_trend(rest_w)
+            weather_out = {
+                "source": "Open-Meteo historical weather API (ERA5 reanalysis); daily mean temperature at each zone's main load centres",
+                "base_f": 65, "data_end": str(wx["date"].max().date()),
+                "coefficients": {z: {"pct_per_100_cdd": r(100 * c["b_cdd"], 2),
+                                     "pct_per_100_hdd": r(100 * c["b_hdd"], 2),
+                                     "r2": r(c["r2"], 3), "r2_without_weather": r(c["r2_without_weather"], 3)}
+                                 for z, c in coefs.items()},
+                "synthetic_control": w_scm, "trends": w_trend,
+                "zones_used": list(zm_w.columns),
+            }
+
+    # ---- 8. how often would non-firm data center load be interrupted?
+    interruptions = interruption.run(zone_clean, core, {z: C.HOT_ZONES[z] for z in hot})
 
     # ---- load factor (flat, round-the-clock load raises it)
     def load_factor(hourly: pd.Series) -> dict:
@@ -638,6 +672,7 @@ def run(balance_path: Path = C.BALANCE_FILE, subregion_path: Path = C.SUBREGION_
         "synthetic_control": scm_all,
         "load_factor": load_factors, "emissions": emissions,
         "headline": headline, "latest_week_pjm": latest,
+        "weather": weather_out, "interruption": interruptions,
     }
     if out_path is not None:
         out_path = Path(out_path)
@@ -674,6 +709,21 @@ def summarize(res: dict) -> None:
             print(f"  {k:5s} MEF {c['before']} -> {c['after']} (p={c['p_value']}); "
                   f"AEF latest {v['by_year'][-1]['average_intensity']}; mix after {v['marginal_mix_after']}")
     print(f"Load factor: {res['load_factor']}")
+    w = res.get("weather")
+    if w:
+        for z, both in w["synthetic_control"].items():
+            for kind, s in both.items():
+                if s:
+                    print(f"WEATHER SCM {z} {kind}: gap {s['recent_gap_pct']}% = {s['recent_gap_mw']} MW, "
+                          f"p={s['placebo_p_value']} rank {s['rank']}, pre-RMSPE {s['rmspe_pre_pct']}%")
+        print(f"WEATHER trends: { {k: (v or {}).get('change_pct_points') for k, v in w['trends'].items()} }")
+        print(f"WEATHER coefs: {w['coefficients']}")
+    for k, v in res["interruption"]["systems"].items():
+        print(f"INTERRUPT {k}: peak {v['peak_mw']}, headroom {v['headroom_mw']}")
+        for lvl, t in v["thresholds"].items():
+            print("   ", lvl, [(row['added_mw'], row['hours_mean'], row['events_mean'], row['longest_h_max'],
+                               row['energy_lost_pct_mean']) for row in t['rows']])
+        print("    timing", v["timing"])
     print(f"Headline: {h}")
 
 

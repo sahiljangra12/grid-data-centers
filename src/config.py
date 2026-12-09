@@ -10,6 +10,7 @@ BALANCE_FILE = PROCESSED_DIR / "balance_hourly.parquet"
 SUBREGION_FILE = PROCESSED_DIR / "subregion_hourly.parquet"
 FETCH_LOG = PROCESSED_DIR / "fetch_log.json"
 RESULTS_FILE = SITE_DATA_DIR / "results.json"
+WEATHER_FILE = ROOT / "data" / "weather" / "zone_weather_daily.csv"
 
 START_YEAR = 2019
 

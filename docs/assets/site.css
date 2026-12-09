@@ -294,3 +294,5 @@ html:not(.js) .rv{opacity:1;transform:none}
 #tbl-frob td:last-child,#tbl-frob th:last-child{text-align:left;padding-left:22px}
 @media (min-width:1200px){.cards{grid-template-columns:repeat(4,1fr)}}
 @media (max-width:700px){.explain{top:0;margin-top:18px}.pagehead.photo .credit{bottom:10px}}
+@media (min-width:1200px){.cards a:last-child:nth-child(4n+1){grid-column:1/-1;min-height:200px}}
+@media (min-width:621px) and (max-width:980px){.cards a:last-child:nth-child(2n+1){grid-column:1/-1}}

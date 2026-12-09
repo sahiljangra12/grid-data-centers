@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interruptions | Grid / Data Centers</title>
+<meta name="description" content="How often a non-firm (interruptible) data center in PJM, Dominion or AEP would have been cut off, replaying seven years of metered load.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Cpath d='M4 22h8l6-4 10-10' fill='none' stroke='%23d95926' stroke-width='3'/%3E%3Cpath d='M4 22h8l6-1 10-2' fill='none' stroke='%233987e5' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=5">
+</head>
+<body>
+<main>
+<header class="pagehead" data-photo="pylon-up"><p class="crumbs"><a href="index.html">Overview</a> / Interruptions</p><h1>How often would a flexible data center be cut off?</h1><p>One proposal for connecting data centers faster is non-firm service: they get power right away, but agree to be cut back when the grid is stressed. Whether developers accept that depends on how often, how long and when the cuts come. This page measures it on metered load.</p><p class="fine" style="margin-top:14px">A pilot added in December 2026. The method is deliberately simple; its limits are listed at the bottom.</p></header>
+<aside class="explain"><span class="tag">In plain words</span><div><p>Imagine a new data center that runs flat out around the clock, but promises to switch off whenever demand on the grid gets close to the highest level the grid has ever served. We replay seven real years of hourly weather-driven demand (2019&ndash;2025), raised to today&rsquo;s level, and count the hours it would have had to switch off.</p><p>We do this for PJM as a whole, and then for the two zones where data centers are clustering, Dominion and AEP. The answer is very different between the two.</p></div></aside>
+
+<section class="block">
+  <div class="split">
+    <div class="text">
+      <h2>System-wide, cuts are rare. Locally, they are not.</h2>
+      <p class="takeaway" id="t-flex"></p>
+      <p>The line shows the hours per year that the non-firm load would be cut, averaged over seven weather years, as more of it is added. The three lines are three rules for when the grid counts as stressed: above 100%, 97.5% or 95% of the highest hourly load served in 2019&ndash;2025.</p>
+      <p class="fine" id="t-flex-fine"></p>
+    </div>
+    <div>
+      <div class="controls" id="flex-sys" role="group" aria-label="Area"></div>
+      <p class="chart-title" id="flex-title"></p>
+      <p class="chart-sub">Hours per year with any cut, average of seven weather years. The largest amount tested is in the table below.</p>
+      <div class="chart" id="c-flex"></div>
+      <div class="legend-row" id="flex-legend"></div>
+      <div class="stats" id="flex-stats"></div>
+    </div>
+  </div>
+</section>
+
+<section class="block detail"><h2>How much can be added?</h2>
+<p>A useful single number is <em>curtailment-enabled headroom</em>: the most flat non-firm load that can be added while losing no more than a set share of its yearly energy. Norris and colleagues at Duke (2025) estimated about 18&nbsp;GW for PJM at 0.5%, using 2016&ndash;2024 data. Our PJM-wide figure, <span data-v="d.flex_pjm|gw0"></span>&nbsp;GW, is in the same range; it is somewhat higher partly because PJM&rsquo;s June 2025 heat-wave peak, the highest in our data, sets the stress level. That agreement is a useful check. The new part is the zone-level figures, where the data centers actually are.</p>
+<p class="tablecap">Headroom: non-firm load that loses at most this share of its energy</p><p class="chart-sub">Megawatts. Stress rule in brackets, as a share of the 2019&ndash;2025 peak.</p>
+<div class="tablewrap"><table class="plain" id="tbl-headroom"></table></div><p class="fine" style="margin-top:14px">0&nbsp;MW means that on today&rsquo;s load, the zone already passes that stress level so often that even a small non-firm load would lose more than the limit.</p></section>
+
+<section class="block detail"><h2>When the cuts come</h2>
+<p id="t-flex-when"></p>
+<div class="split">
+<div><p class="chart-title" id="flex-month-title">By month</p><p class="chart-sub">Hours of cuts per year in each month.</p><div class="chart" id="c-flex-month"></div></div>
+<div><p class="chart-title">By hour of day</p><p class="chart-sub">Hours of cuts per year starting in each hour, Eastern time.</p><div class="chart" id="c-flex-hour"></div></div>
+</div></section>
+
+<section class="block detail"><h2>The full table</h2>
+<p>For the area selected above, at each amount of added non-firm load and each stress rule. An event is a run of consecutive hours with a cut. &ldquo;Worst year&rdquo; is the weather year with the most hours.</p>
+<div class="tablewrap"><table class="plain" id="tbl-flex"></table></div></section>
+
+<section class="block detail"><h2>How it is done, and what it leaves out</h2>
+<p><b>Load.</b> Hourly EIA-930 demand for PJM and its zones, cleaned as on the other pages. Isolated one-hour spikes more than 8% above both neighbouring hours are treated as metering errors before the peak is taken.</p>
+<p><b>Today&rsquo;s level, seven weathers.</b> Each year from 2019 to 2025 is shifted up or down so its average matches <span data-v="interruption.systems.PJM.reference_year|raw"></span>, keeping that year&rsquo;s hour-to-hour pattern. Data center load is flat, so the shift is additive.</p>
+<p><b>The rule.</b> New non-firm load runs flat. In any hour where the total would pass the stress level, it is cut by just enough to bring the total back to that level.</p>
+<p><b>Left out.</b> Prices, transmission limits inside a zone, imports between zones, new power plants, on-site batteries and backup generators, and growth in other load. A zone&rsquo;s own past peak is only a proxy for its local limit: zones import power, so their true limit depends on the transmission network. This is a &ldquo;today&rsquo;s grid, today&rsquo;s weather&rdquo; baseline, not a forecast.</p>
+
+<p class="fine" style="margin-top:20px">Reference: T. H. Norris, T. Profeta, D. Patino-Echeverri and A. Cowie-Haskell (2025), <a href="https://nicholasinstitute.duke.edu/publications/rethinking-load-growth">Rethinking Load Growth: Assessing the Potential for Integration of Large Flexible Loads in US Power Systems</a>, Nicholas Institute, Duke University.</p>
+</section>
+</main>
+<div class="prevnext"></div>
+<footer>
+  <p>Study and code by Sahil, MSE Data Science, Johns Hopkins University. Data: U.S. Energy Information Administration, Form EIA-930, public domain.</p>
+  <p id="f-updated"></p>
+</footer>
+<script src="assets/site.js?v=5"></script>
+<script src="assets/enhance.js?v=5"></script>
+<script defer src="https://sahiljangra12.github.io/ask/ask.js" data-site="Grid / Data Centers" data-claude="on"></script>
+</body>
+</html>

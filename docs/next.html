@@ -9,11 +9,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=4">
+<link rel="stylesheet" href="assets/site.css?v=5">
 </head>
 <body>
 <main>
-<header class="pagehead" data-photo="powerlines-va"><p class="crumbs"><a href="index.html">Overview</a> / Roadmap</p><h1>Roadmap</h1><p>From measuring what has already happened on the grid to testing what the forecasts promised, one planned stage at a time.</p></header>
+<header class="pagehead" data-photo="powerlines-va"><p class="crumbs"><a href="index.html">Overview</a> / Roadmap</p><h1>Roadmap</h1><p>From measuring what has already happened on the grid, to testing what the forecasts promised, to asking how flexible new load could be. One planned stage at a time.</p></header>
 <aside class="explain"><span class="tag">In plain words</span><div><p>What this project has done, in what order, and what comes next. Each stage was planned before it was run.</p><p>The forecast study re-runs every month with new EIA data, and with each new PJM forecast every January.</p></div></aside>
 <section class="block detail"><h2>Stages of the project</h2>
 <p class="takeaway">Each step was written down before it was run, and the forecast study re-runs itself as new data arrive.</p>
@@ -22,7 +22,10 @@
 <li class="done"><span class="when">22 November 2026</span><h3>Forecast study: plan and feasibility</h3><p>A literature check found the open question: does the load PJM forecasts for data centers actually arrive? Hypotheses, outcome and design fixed in a <a href="forecast-plan.pdf">research plan</a>.</p></li>
 <li class="done"><span class="when">1 December 2026</span><h3>Data and rules</h3><p>All eight PJM reports parsed and matched to metered load; sample, treatment and inference rules fixed in an <a href="forecast-addendum.pdf">addendum</a> before any comparison.</p></li>
 <li class="done"><span class="when">1 December 2026</span><h3>Estimates, robustness and a 2026 preview</h3><p>Through 2025 the forecast load arrived; in 2026, AEP and PPL are falling short. <a href="forecasts.html">Results</a> &middot; <a href="forecast-report.pdf">report</a></p></li>
+<li class="done"><span class="when">9 December 2026</span><h3>Weather controls</h3><p>Every zone&rsquo;s demand re-run on weather-normalised data. AEP&rsquo;s result holds; part of Dominion&rsquo;s speed-up was weather. <a href="twin.html">Twin test</a></p></li>
+<li class="done"><span class="when">9 December 2026</span><h3>Interruptions: a first pilot</h3><p>How often a non-firm (interruptible) data center would be cut off, system-wide and inside Dominion and AEP. Plenty of room across PJM, far less where data centers cluster. <a href="flex.html">Interruptions</a></p></li>
 <li class="now"><span class="when">Monthly</span><h3>Automatic refresh</h3><p>The pipeline re-downloads PJM and EIA data on the 3rd of each month and updates the 2026 preview, the charts and the report.</p></li>
+<li><span class="when">Next</span><h3>Interruptions with real grid rules</h3><p>Replace the simple load trigger with the curtailment rules and transmission limits used in grid models, ideally with researchers who build them, and add prices.</p></li>
 <li><span class="when">January 2027</span><h3>The full-year 2026 test</h3><p>Twelve months of metered 2026 load replace the preview, and PJM&rsquo;s 2027 forecast is added.</p></li>
 <li><span class="when">January 2028</span><h3>The first test with many adjusted zones</h3><p>Once 2027 load is metered, five zones carry large adjustments, and seven by 2028. The comparison gains real statistical power.</p></li>
 </ol>
@@ -41,8 +44,8 @@
   <p>Study and code by Sahil, MSE Data Science, Johns Hopkins University. Data: U.S. Energy Information Administration, Form EIA-930, public domain.</p>
   <p id="f-updated"></p>
 </footer>
-<script src="assets/site.js?v=4"></script>
-<script src="assets/enhance.js?v=4"></script>
+<script src="assets/site.js?v=5"></script>
+<script src="assets/enhance.js?v=5"></script>
 <script defer src="https://sahiljangra12.github.io/ask/ask.js" data-site="Grid / Data Centers" data-claude="on"></script>
 </body>
 </html>

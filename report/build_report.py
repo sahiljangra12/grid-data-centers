@@ -160,6 +160,26 @@ def fig_share():
     plt.close(fig)
 
 
+def fig_flex():
+    I = R["interruption"]["systems"]
+    keys = [k for k in ("PJM", "DOM", "AEP") if k in I]
+    fig, axes = plt.subplots(1, len(keys), figsize=(6.4, 2.5), sharey=False)
+    names = {"PJM": "All of PJM", "DOM": "Dominion zone", "AEP": "AEP zone"}
+    styles = (("100.0", HOT, "100% of peak"), ("97.5", COOL, "97.5%"), ("95.0", GREY, "95%"))
+    for ax, k in zip(axes, keys):
+        sy = I[k]
+        x = [a / 1000 for a in sy["added_mw"]][:-1]
+        for lvl, c, lab in styles:
+            y = [r["hours_mean"] for r in sy["thresholds"][lvl]["rows"]][:-1]
+            ax.plot(x, y, "o-", color=c, lw=1.3, ms=3, label=lab)
+        ax.set_title(names[k], fontsize=9)
+        ax.set_xlabel("Added non-firm load, GW")
+    axes[0].set_ylabel("Hours cut per year")
+    axes[0].legend(fontsize=7, loc="upper left")
+    fig.savefig(FIG / "fig7_flex.pdf")
+    plt.close(fig)
+
+
 def fig_regions():
     keys = sorted(BAS, key=lambda k: R["regions"][k]["baseload_trend"]["growth_after_pct"])
     fig, ax = plt.subplots(figsize=(6.0, 3.2))
@@ -309,6 +329,37 @@ def tab_emissions():
                  "tab:emissions", r"\footnotesize")
 
 
+def tab_flex():
+    I = R["interruption"]["systems"]
+    names = {"PJM": "All of PJM", "DOM": "Dominion zone", "AEP": "AEP zone"}
+    rows = []
+    for k in ("PJM", "DOM", "AEP"):
+        if k not in I:
+            continue
+        sy = I[k]
+        hm = sy["headroom_mw"]
+        mid = sy["thresholds"]["100.0"]["rows"][2]
+        rows.append([names[k], num(sy["peak_mw"] / 1000, 1), num(hm["100.0"]["0.25"] / 1000, 1),
+                     num(hm["100.0"]["0.5"] / 1000, 1), num(hm["100.0"]["1.0"] / 1000, 1),
+                     num(hm["95.0"]["0.5"] / 1000, 1),
+                     f"{num(mid['added_mw'] / 1000, 1)} GW: {num(mid['hours_mean'], 0)} h, {num(mid['events_mean'], 1)} ev., max {mid['longest_h_max']} h"])
+    return table("lrrrrrl", r"Area & Peak, GW & 0.25\% & 0.5\% & 1\% & 0.5\% (95\% rule) & Example: hours, events, longest",
+                 rows, "Curtailment-enabled headroom: flat non-firm load (GW) that loses at most the stated share of its yearly energy, stress at 100\\% of the 2019--2025 peak unless noted; and cuts per year for one example size, averaged over seven weather years.",
+                 "tab:flex", r"\footnotesize")
+
+
+def tab_weather():
+    W = R["weather"]["synthetic_control"]
+    rows = []
+    for z, name in (("AEP", "AEP"), ("DOM", "Dominion")):
+        for kind, lab in (("levels", "against comparison zones"), ("acceleration", "beyond own trend")):
+            a, b = SC[z][kind], W[z][kind]
+            rows.append([f"{name}, {lab}", sgn(a["recent_gap_pct"], 1), a["rank"], sgn(b["recent_gap_pct"], 1),
+                         num(b["recent_gap_mw"]), b["rank"], f"{b['placebo_p_value']:.3f}"])
+    return table("lrrrrrr", r"Specification & Gap & Rank & Gap, weather-norm. & MW & Rank & $p$", rows,
+                 "Synthetic control on measured and on weather-normalised monthly demand.", "tab:weather", r"\footnotesize")
+
+
 # ----------------------------------------------------------------------------- text
 def build_tex() -> str:
     n_zones, n_reg = len(R["zone_trends"]), len(BAS)
@@ -358,6 +409,32 @@ def build_tex() -> str:
         "TAB_ZONES": tab_zones(), "TAB_SCM": tab_scm(), "TAB_WEIGHTS": tab_weights(), "TAB_BREAK": tab_break(),
         "TAB_REGIONS": tab_regions(), "TAB_MEF": tab_mef(), "TAB_EMISSIONS": tab_emissions(),
     }
+    wx, fx = R.get("weather"), R["interruption"]["systems"]
+    wsc = wx["synthetic_control"]
+    v.update({
+        "WX_A_GAP": num(wsc["AEP"]["levels"]["recent_gap_pct"], 1), "WX_A_RANK": wsc["AEP"]["levels"]["rank"],
+        "WX_AA_GAP": num(wsc["AEP"]["acceleration"]["recent_gap_pct"], 1),
+        "WX_D_GAP": num(wsc["DOM"]["levels"]["recent_gap_pct"], 1),
+        "WX_DA_GAP": num(wsc["DOM"]["acceleration"]["recent_gap_pct"], 1), "WX_DA_RANK": wsc["DOM"]["acceleration"]["rank"],
+        "WX_DA_P": f"{wsc['DOM']['acceleration']['placebo_p_value']:.3f}",
+        "WX_DT": sgn(wx["trends"]["DOM"]["change_pct_points"], 2), "WX_AT": sgn(wx["trends"]["AEP"]["change_pct_points"], 2),
+        "WX_RT": sgn(wx["trends"]["PJM_REST"]["change_pct_points"], 2),
+        "REST_T": sgn(R["regions"]["PJM_REST"]["mean_trend"]["change_pct_points"], 2),
+        "WX_END": wx["data_end"], "TAB_WEATHER": tab_weather(), "TAB_FLEX": tab_flex(),
+        "FX_PJM": num(fx["PJM"]["headroom_mw"]["100.0"]["0.5"] / 1000, 0),
+        "FX_DOM": num(fx["DOM"]["headroom_mw"]["100.0"]["0.5"] / 1000, 1),
+        "FX_AEP": num(fx["AEP"]["headroom_mw"]["100.0"]["0.5"] / 1000, 1),
+        "FX_REF": str(fx["PJM"]["reference_year"]),
+        "FX_D2_H": num(fx["DOM"]["thresholds"]["100.0"]["rows"][2]["hours_mean"], 0),
+        "FX_D2_E": num(fx["DOM"]["thresholds"]["100.0"]["rows"][2]["events_mean"], 1),
+        "FX_D2_L": str(fx["DOM"]["thresholds"]["100.0"]["rows"][2]["longest_h_max"]),
+        "FX_A2_H": num(fx["AEP"]["thresholds"]["100.0"]["rows"][2]["hours_mean"], 0),
+        "FX_P10_H": num(fx["PJM"]["thresholds"]["100.0"]["rows"][2]["hours_mean"], 0),
+        "FX_P10_E": num(fx["PJM"]["thresholds"]["100.0"]["rows"][2]["events_mean"], 1),
+        "FX_D_SUM": num(fx["DOM"]["timing"]["summer_share_pct"], 0),
+        "FX_D_WIN": num(fx["DOM"]["timing"]["winter_share_pct"], 0),
+        "FX_P_SUM": num(fx["PJM"]["timing"]["summer_share_pct"], 0),
+    })
     tex = (OUT / "report_template.tex").read_text()
     for k, val in v.items():
         tex = tex.replace(f"<<{k}>>", val)
@@ -369,7 +446,7 @@ def build_tex() -> str:
 
 def main() -> int:
     FIG.mkdir(parents=True, exist_ok=True)
-    for f in (fig_zones, fig_aep, fig_dom, fig_share, fig_regions, fig_mef):
+    for f in (fig_zones, fig_aep, fig_dom, fig_share, fig_regions, fig_mef, fig_flex):
         f()
     (OUT / "report.tex").write_text(build_tex())
     if shutil.which("pdflatex") is None:
