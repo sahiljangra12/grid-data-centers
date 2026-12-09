@@ -58,8 +58,8 @@ def fetch_point(lat: float, lon: float, start: str, end: str) -> pd.DataFrame:
         try:
             r = requests.get(URL, params=params, headers=HEADERS, timeout=120)
             if r.status_code == 429:
-                time.sleep(60 * (attempt + 1))
-                continue
+                # Daily limit reached: keep the cached file and try again next run.
+                raise RuntimeError("Open-Meteo rate limit reached")
             r.raise_for_status()
             d = r.json()["daily"]
             return pd.DataFrame({"date": pd.to_datetime(d["time"]),
@@ -83,7 +83,11 @@ def main() -> int:
         return 0
     rows = []
     for zone, points in ZONE_POINTS.items():
-        frames = [fetch_point(lat, lon, start, end) for _, lat, lon in points]
+        try:
+            frames = [fetch_point(lat, lon, start, end) for _, lat, lon in points]
+        except RuntimeError as exc:
+            print(f"Stopping early, cached weather kept: {exc}")
+            return 0
         z = pd.concat(frames).groupby("date", as_index=False).mean()
         z.insert(0, "zone", zone)
         rows.append(z)

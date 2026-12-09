@@ -32,6 +32,7 @@ jobs:
         run: python src/fetch_data.py
       - name: Download zone temperatures (Open-Meteo)
         continue-on-error: true
+        timeout-minutes: 10
         run: python src/fetch_weather.py
       - name: Run analysis
         run: python src/analysis.py
